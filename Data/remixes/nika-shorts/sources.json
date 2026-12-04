@@ -1,0 +1,143 @@
+{
+  "excludeVideoIds": ["SkDlCBnBDQE", "TbQaoJtENTw"],
+  "sourceVideoIds": [
+    "8WYS42G1WNI"
+  ],
+  "matchTerms": [
+    "saraperchetiamo",
+    "четыре стены",
+    "lovesong"
+  ],
+  "manualVideoIds": [
+    "9Qaak4dbv_U",
+    "D6xQ3DVtS1I",
+    "junXhszZq58",
+    "r1av8U40EP0",
+    "t6uT1HtQGDo",
+    "h9PaUSf_TZ8",
+    "nl4r0SsaN5I",
+    "3bPsjHyt0g4",
+    "7Iou0sRgW0A",
+    "CqDm3eCThOY",
+    "uQ6Qf9nXTX0",
+    "8fXRWc4P96k",
+    "aP4lJEFThUI",
+    "w_a-e8Fg28c",
+    "PiguNL2M3NA",
+    "ev3qcpFon38",
+    "v-UoLZ8lO7o",
+    "HX8HrNiB9Rw",
+    "6HFfAvsooRo",
+    "bebU87jp4-A",
+    "NZ2ulugEgcE",
+    "ENgf_YaDNc8",
+    "ktDFBknCf38"
+  ],
+  "classifications": {
+    "9Qaak4dbv_U": {
+      "category": "translation",
+      "sourceVideoId": "8WYS42G1WNI",
+      "song": "Sarà perché ti amo"
+    },
+    "D6xQ3DVtS1I": {
+      "category": "translation",
+      "sourceVideoId": "8WYS42G1WNI",
+      "song": "Sarà perché ti amo"
+    },
+    "junXhszZq58": {
+      "category": "translation",
+      "sourceVideoId": "8WYS42G1WNI",
+      "song": "Sarà perché ti amo"
+    },
+    "r1av8U40EP0": {
+      "category": "translation",
+      "sourceVideoId": "8WYS42G1WNI",
+      "song": "Sarà perché ti amo"
+    },
+    "t6uT1HtQGDo": {
+      "category": "translation",
+      "sourceVideoId": "8WYS42G1WNI",
+      "song": "Sarà perché ti amo"
+    },
+    "h9PaUSf_TZ8": {
+      "category": "cover",
+      "song": "Четыре стены"
+    },
+    "nl4r0SsaN5I": {
+      "category": "cover",
+      "song": "Lovesong"
+    },
+    "3bPsjHyt0g4": {
+      "category": "cover"
+    },
+    "7Iou0sRgW0A": {
+      "category": "cover"
+    },
+    "CqDm3eCThOY": {
+      "category": "cover"
+    },
+    "uQ6Qf9nXTX0": {
+      "category": "cover"
+    },
+    "8fXRWc4P96k": {
+      "category": "cover"
+    },
+    "aP4lJEFThUI": {
+      "category": "cover"
+    },
+    "w_a-e8Fg28c": {
+      "category": "cover"
+    },
+    "PiguNL2M3NA": {
+      "category": "cover"
+    },
+    "ev3qcpFon38": {
+      "category": "cover"
+    },
+    "v-UoLZ8lO7o": {
+      "category": "cover"
+    },
+    "HX8HrNiB9Rw": {
+      "category": "cover"
+    },
+    "6HFfAvsooRo": {
+      "category": "cover"
+    },
+    "bebU87jp4-A": {
+      "category": "cover"
+    },
+    "NZ2ulugEgcE": {
+      "category": "cover"
+    },
+    "ENgf_YaDNc8": {
+      "category": "cover"
+    },
+    "ktDFBknCf38": {
+      "category": "cover"
+    }
+  },
+  "categoryRules": [
+    {
+      "category": "translation",
+      "sourceVideoId": "8WYS42G1WNI",
+      "song": "Sarà perché ti amo",
+      "terms": [
+        "saraperchetiamo"
+      ]
+    },
+    {
+      "category": "cover",
+      "song": "Четыре стены",
+      "terms": [
+        "четыре стены"
+      ]
+    },
+    {
+      "category": "cover",
+      "song": "Lovesong",
+      "terms": [
+        "lovesong"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Аналитика ремиксов — Brodyaga</title>
+  <link rel="icon" href="icon-192.png">
+  <script src="site-settings.js"></script>
+  <link rel="stylesheet" href="css/site-fonts.css?v=2">
+  <link rel="stylesheet" href="css/site-themes.css">
+  <link rel="stylesheet" href="css/site-common.css?v=12">
+  <link rel="stylesheet" href="css/remixes.css">
+</head>
+<body>
+<main class="wrap shorts-page">
+<nav aria-label="Разделы Brodyaga"><a class="outline" href="audio.html">Аудиотека</a></nav>
+<section class="shorts-section rank-section">
+<div class="sectionhead"><div><div class="eyebrow">Аналитика Shorts</div><h1>Ремиксы</h1><p>Статистика, авторы и рейтинги роликов на песни Ники Моисеевой.</p></div></div>
+<div class="rank-projects-label">Выбрать проект</div><div class="rank-projects" id="rank-projects" aria-label="Проекты"></div>
+<h2 id="rank-song">Песня</h2><p id="rank-load-error" class="rank-load-error" role="status" hidden></p>
+<div class="rank-data-status"><strong id="rank-updated">Загрузка статистики…</strong><span id="rank-freshness" hidden>Ожидает обновления (данные старше суток)</span></div>
+<div class="rank-stats" aria-label="Общая статистика">
+<div><strong id="rank-videos">-</strong><span>Shorts</span></div><div><strong id="rank-authors">-</strong><span>Авторов</span></div><div><strong id="rank-views">-</strong><span>Просмотров</span></div><div><strong id="rank-best">-</strong><span id="rank-best-label">Лучший ролик</span><a id="rank-best-link" target="_blank" rel="noopener noreferrer" hidden>Лучший ролик</a></div>
+</div>
+<details class="rank-metric-help"><summary>Как считаются просмотры?</summary><p>Всего — просмотры с публикации. За 24 часа и за 7 дней — прирост к указанной дате сбора статистики. Для более новых роликов — все просмотры с публикации. Знак ≈ означает, что использован снимок, близкий к началу периода (до 2 часов для суток и до 12 часов для недели). Если подходящего снимка нет, показывается «Нет данных». В среднем за сутки — все просмотры, делённые на возраст ролика в днях (минимум одни сутки).</p></details>
+<div class="rank-mode" aria-label="Вид рейтинга"><button class="outline" id="rank-mode-new" aria-pressed="true">Новые</button><button class="outline" id="rank-mode-authors" aria-pressed="false">Авторы</button><button class="outline" id="rank-mode-videos" aria-pressed="false">Ролики</button></div>
+<section id="rank-new-section" class="rank-new-section" hidden><h2>Новые ролики</h2><div id="rank-new-list" class="rank-clips"></div></section>
+<div id="rank-catalog-section" hidden>
+<div class="rank-intro"><h2 id="rank-heading">Авторы</h2><p id="rank-description">Авторы упорядочены по алфавиту.</p></div>
+<div class="shorts-controls"><div class="search"><span aria-hidden="true">⌕</span><input type="search" id="rank-search" placeholder="Найти автора" aria-label="Найти автора"></div><label class="shorts-sort">Сортировка роликов: <select id="rank-sort"><option value="views">По всем просмотрам</option><option value="views24h">За 24 часа</option><option value="views7d">За 7 дней</option><option value="viewsPerDay">В среднем за сутки</option><option value="likes">По лайкам</option><option value="likeRate">По доле лайков</option></select></label></div>
+<label class="shorts-sort" id="rank-category-control" hidden>Категория: <select id="rank-category"><option value="">Все категории</option></select></label>
+<p id="rank-count" class="shorts-count" role="status">Загрузка рейтинга…</p><div id="rank-list"></div>
+<div id="rank-pagination" class="rank-pagination" hidden></div>
+</div>
+<div class="shorts-footer"><a class="outline" id="rank-create" target="_blank" rel="noopener noreferrer" hidden>Снять свой Shorts</a></div>
+</section></main>
+<script src="js/remix-metrics.js?v=2"></script>
+<script src="js/remixes.js?v=11"></script>
+</body></html>

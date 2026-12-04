@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "song": "Казачка",
+  "updatedAt": null,
+  "sourceVideoIds": [],
+  "discoveredVideoIds": ["SkDlCBnBDQE", "TbQaoJtENTw"],
+  "excludedChannelVideos": [],
+  "unavailableVideoIds": [],
+  "stats": {
+    "videoCount": 2,
+    "authorCount": null,
+    "views": null,
+    "viewsKnownCount": 0
+  },
+  "authors": [],
+  "videos": [
+    {"id": "SkDlCBnBDQE", "title": "Ремикс — Казачка", "views": null, "likes": null},
+    {"id": "TbQaoJtENTw", "title": "Ремикс — Казачка", "views": null, "likes": null}
+  ]
+}

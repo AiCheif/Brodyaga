@@ -1,0 +1,47 @@
+{
+  "defaultProject": "new-song",
+  "defaultUpdateProject": "paren-udaloy",
+  "releaseProject": "new-song",
+  "projects": [
+    {
+      "id": "new-song",
+      "title": "Новая песня",
+      "sources": "Data/remixes/new-song/sources.json",
+      "ranking": "Data/remixes/new-song/ranking.json",
+      "history": "Data/remixes/new-song/history.json",
+      "coverVideoId": "4_LbOZCFSVM",
+      "shortsVideoId": "4_LbOZCFSVM"
+    },
+    {
+      "id": "paren-udaloy",
+      "title": "Парень удалой",
+      "sources": "Data/remixes/paren-udaloy/sources.json",
+      "ranking": "Data/remixes/paren-udaloy/ranking.json",
+      "history": "Data/remixes/paren-udaloy/history.json",
+      "coverVideoId": "ihHUpuzonco",
+      "shortsVideoId": "ihHUpuzonco"
+    },
+    {
+      "id": "nika-shorts",
+      "title": "Ремиксы на Shorts Ники",
+      "sources": "Data/remixes/nika-shorts/sources.json",
+      "ranking": "Data/remixes/nika-shorts/ranking.json",
+      "history": "Data/remixes/nika-shorts/history.json",
+      "coverVideoId": "8WYS42G1WNI",
+      "categories": {
+        "translation": "Переводы",
+        "cover": "Каверы",
+        "talk": "Разговорные ролики",
+        "other": "Прочее"
+      }
+    },
+    {
+      "id": "kazachka",
+      "title": "Казачка",
+      "sources": "Data/remixes/kazachka/sources.json",
+      "ranking": "Data/remixes/kazachka/ranking.json",
+      "history": "Data/remixes/kazachka/history.json",
+      "coverVideoId": "SkDlCBnBDQE"
+    }
+  ]
+}
