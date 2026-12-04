@@ -1,6 +1,9 @@
 .audio-page{padding:36px 0 48px;min-height:60vh}
 .audio-page h1{font-size:clamp(38px,6vw,64px);line-height:1.1;margin:8px 0 12px}
 .audio-page-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.audio-page-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.audio-page-controls #app-install{font-size:13px;min-height:40px;padding:8px 12px}
+#app-install-help{font-size:13px;margin-bottom:12px;max-width:100%}
 .audio-theme-control{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px}
 .audio-theme-control select{max-width:100%;min-height:40px}
 @media(max-width:480px){.audio-theme-control{margin-bottom:8px}.audio-page-heading{gap:0 12px}}

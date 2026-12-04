@@ -1,0 +1,35 @@
+const CACHE = 'brodyaga-shell-v1';
+const SHELL = [
+  './audio.html', './manifest.webmanifest', './site-settings.js',
+  './css/site-fonts.css?v=2', './css/site-themes.css', './css/site-common.css?v=12',
+  './css/audio-player.css?v=13', './css/site-video-player.css?v=1',
+  './js/site-video-player.js?v=1', './js/audio-player.js?v=10', './js/app-install.js?v=1',
+  './icon-192.png', './icon-512.png', './icon-180.png', './icon-maskable.png',
+  './fonts/cormorant-normal-cyrillic.woff2', './fonts/cormorant-normal-latin.woff2',
+  './fonts/manrope-normal-cyrillic.woff2', './fonts/manrope-normal-latin.woff2'
+];
+self.addEventListener('install', event => {
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
+});
+self.addEventListener('activate', event => {
+  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('brodyaga-shell-') && key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim()));
+});
+self.addEventListener('fetch', event => {
+  const url = new URL(event.request.url);
+  if (event.request.method !== 'GET' || url.origin !== self.location.origin || !url.href.startsWith(self.registration.scope)) return;
+  event.respondWith((async () => {
+    try {
+      const response = await fetch(event.request);
+      if (response.ok) {
+        const cache = await caches.open(CACHE);
+        await cache.put(event.request, response.clone());
+      }
+      return response;
+    } catch (error) {
+      const cached = await caches.match(event.request);
+      if (cached) return cached;
+      if (event.request.mode === 'navigate') return caches.match('./audio.html');
+      return Response.error();
+    }
+  })());
+});
