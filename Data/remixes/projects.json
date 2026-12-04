@@ -5,7 +5,7 @@
   "projects": [
     {
       "id": "new-song",
-      "title": "Новая песня",
+      "title": "Окаянная",
       "sources": "Data/remixes/new-song/sources.json",
       "ranking": "Data/remixes/new-song/ranking.json",
       "history": "Data/remixes/new-song/history.json",
@@ -38,6 +38,7 @@
     {
       "id": "kazachka",
       "title": "Казачка",
+      "hidden": true,
       "sources": "Data/remixes/kazachka/sources.json",
       "ranking": "Data/remixes/kazachka/ranking.json",
       "history": "Data/remixes/kazachka/history.json",

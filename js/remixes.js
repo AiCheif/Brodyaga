@@ -41,7 +41,7 @@
   async function init(){
     try {
       const registryResponse=await fetch('./Data/remixes/projects.json',{cache:'no-cache'});if(!registryResponse.ok)throw new Error('projects');
-      const registry=await registryResponse.json(),projects=registry.projects||[];
+      const registry=await registryResponse.json(),projects=(registry.projects||[]).filter(p=>!p.hidden);
       const requested=new URLSearchParams(location.search).get('song');
       const project=projects.find(p=>p.id===requested)||projects.find(p=>p.id===registry.defaultProject)||projects[0];
       if(!project)throw new Error('project');
