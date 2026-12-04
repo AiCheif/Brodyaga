@@ -19,10 +19,11 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <link rel="stylesheet" href="css/site-themes.css">
   <link rel="stylesheet" href="css/site-common.css?v=12">
-  <link rel="stylesheet" href="css/audio-player.css?v=13">
+  <link rel="stylesheet" href="css/audio-player.css?v=14">
   <link rel="stylesheet" href="css/site-video-player.css?v=1">
   <script src="js/site-video-player.js?v=1" defer></script>
-  <script src="js/audio-player.js?v=10" defer></script>
+  <script src="js/analytics.js?v=1" defer></script>
+  <script src="js/audio-player.js?v=11" defer></script>
   <script src="js/app-install.js?v=1" defer></script>
 </head>
 <body>
@@ -50,6 +51,12 @@
     </div>
   </div>
   <p id="app-install-help" role="status" hidden></p>
+  <div class="analytics-preference" id="analytics-preference" hidden>
+    <span>Разрешить Google Analytics собирать статистику использования плеера?</span>
+    <button type="button" class="outline" id="analytics-allow">Разрешить</button>
+    <button type="button" class="outline" id="analytics-deny">Нет, спасибо</button>
+  </div>
+  <button type="button" id="analytics-settings" hidden>Настройки статистики</button>
   <div class="audio-modes" role="group" aria-label="Вид аудиотеки"><button id="audio-mode-songs" aria-pressed="true">Песни</button><button id="audio-mode-streams" aria-pressed="false">Эфиры</button></div>
   <div class="audio-searchbar">
     <input id="audio-search" type="search" placeholder="Поиск песен, исполнителей и дат эфиров" aria-label="Поиск песен">

@@ -38,7 +38,7 @@
   const representatives=()=>groups.map(g=>g[0]);
   const newest=(a,b)=>b.date.localeCompare(a.date)||Number(b.startSeconds||0)-Number(a.startSeconds||0);
   function updateFavorites(){ $('favorites').textContent=`♡ Избранное${favorites.size?` (${favorites.size})`:''}`;const active=favorites.has(currentId());$('now-heart').setAttribute('aria-pressed',String(active));$('now-heart').setAttribute('aria-label',active?'Удалить исполнение из избранного':'Добавить исполнение в избранное');const likedSongs=new Set(tracks.filter(t=>favorites.has(t.id)).map(songKey));for(const row of $('list').querySelectorAll('[data-song-key]')){const heart=row.querySelector('.audio-heart');heart.classList.toggle('has-liked-version',likedSongs.has(row.dataset.songKey));heart.title=favorites.has(row.dataset.id)?'Это исполнение в избранном':likedSongs.has(row.dataset.songKey)?'Другое исполнение в избранном':'Добавить это исполнение в избранное';} }
-  function toggleFavorite(id){if(!id)return;if(favorites.has(id))favorites.delete(id);else favorites.add(id);store.set('favorites',[...favorites]);for(const el of document.querySelectorAll('#audio-list .audio-track,#audio-versions-items .audio-track'))if(el.dataset.id===id)el.querySelector('.audio-heart').setAttribute('aria-pressed',String(favorites.has(id)));updateFavorites();if($('favorites').getAttribute('aria-pressed')==='true')render();}
+  function toggleFavorite(id){if(!id)return;if(favorites.has(id))favorites.delete(id);else favorites.add(id);window.BrodyagaAnalytics?.event(favorites.has(id)?'audio_favorite_add':'audio_favorite_remove',{track_id:id});store.set('favorites',[...favorites]);for(const el of document.querySelectorAll('#audio-list .audio-track,#audio-versions-items .audio-track'))if(el.dataset.id===id)el.querySelector('.audio-heart').setAttribute('aria-pressed',String(favorites.has(id)));updateFavorites();if($('favorites').getAttribute('aria-pressed')==='true')render();}
   $('now-heart').onclick=()=>toggleFavorite(currentId());
   const cover=$('cover');cover.onerror=()=>{if(!cover.src.endsWith('/icon-192.png'))cover.src='icon-192.png';};
   const mobilePlayer=window.matchMedia('(max-width:800px)'),expandPlayer=$('expand-player'),collapsePlayer=$('collapse');let playerExpanded=false, inertElements=[];
@@ -130,7 +130,7 @@
   function playTrack(i,{autoplay=true,position=0,record=true}={}) {
     if (i < 0 || i >= queue.length) return;
     clearTimeout(retryTimer);retryTimer=0;retryAttempts=0;retryPosition=position;wantsPlayback=autoplay;if(record&&index>=0&&index!==i)history.push(index);
-    index = i; const t = queue[i]; dock.hidden = false; document.body.classList.add('audio-playing');
+    index = i; const t = queue[i]; window.BrodyagaAnalytics?.track(t); dock.hidden = false; document.body.classList.add('audio-playing');
     remaining.delete(i);pendingSeek=Math.max(0,position);setLoading(autoplay);
     $('title').textContent = t.title; $('meta').textContent = [t.artist, date(t.date)].filter(Boolean).join(' · ');
     $('queue').textContent = `≡ ${i+1} / ${queue.length}`;videoLink($('video'),t);cover.src=/^[\w-]{11}$/.test(t.videoId)?`https://i.ytimg.com/vi/${t.videoId}/mqdefault.jpg`:'icon-192.png';updateFavorites();renderQueue(); audio.src = base + '/audio/' + encodeURIComponent(t.id); $('error').textContent=''; playbackState();if(autoplay)resume();store.set('last',{id:t.id,position});
