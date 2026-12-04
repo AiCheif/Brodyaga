@@ -26,6 +26,7 @@
 <details class="rank-metric-help"><summary>Как считаются просмотры?</summary><p>Всего — просмотры с публикации. За 24 часа и за 7 дней — прирост к указанной дате сбора статистики. Для более новых роликов — все просмотры с публикации. Знак ≈ означает, что использован снимок, близкий к началу периода (до 2 часов для суток и до 12 часов для недели). Если подходящего снимка нет, показывается «Нет данных». В среднем за сутки — все просмотры, делённые на возраст ролика в днях (минимум одни сутки).</p></details>
 <div class="rank-mode" aria-label="Вид рейтинга"><button class="outline" id="rank-mode-new" aria-pressed="true">Новые</button><button class="outline" id="rank-mode-authors" aria-pressed="false">Авторы</button><button class="outline" id="rank-mode-videos" aria-pressed="false">Ролики</button></div>
 <section id="rank-new-section" class="rank-new-section" hidden><h2>Новые ролики</h2><div id="rank-new-list" class="rank-clips"></div></section>
+  <section id="rank-pending-section" class="rank-new-section" hidden><h2>Ожидают статистику</h2><p>Ролики добавлены в отслеживание. Просмотры пока не включены в общий итог.</p><div id="rank-pending-list" class="rank-clips"></div></section>
 <div id="rank-catalog-section" hidden>
 <div class="rank-intro"><h2 id="rank-heading">Авторы</h2><p id="rank-description">Авторы упорядочены по алфавиту.</p></div>
 <div class="shorts-controls"><div class="search"><span aria-hidden="true">⌕</span><input type="search" id="rank-search" placeholder="Найти автора" aria-label="Найти автора"></div><label class="shorts-sort">Сортировка роликов: <select id="rank-sort"><option value="views">По всем просмотрам</option><option value="views24h">За 24 часа</option><option value="views7d">За 7 дней</option><option value="viewsPerDay">В среднем за сутки</option><option value="likes">По лайкам</option><option value="likeRate">По доле лайков</option></select></label></div>
@@ -36,5 +37,5 @@
 <div class="shorts-footer"><a class="outline" id="rank-create" target="_blank" rel="noopener noreferrer" hidden>Снять свой Shorts</a></div>
 </section></main>
 <script src="js/remix-metrics.js?v=2"></script>
-<script src="js/remixes.js?v=11"></script>
+<script src="js/remixes.js?v=12"></script>
 </body></html>

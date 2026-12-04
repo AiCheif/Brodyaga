@@ -56,6 +56,16 @@
       if(project.shortsVideoId){$('rank-create').href=videoURL(project.shortsVideoId);$('rank-create').hidden=false;}
       const response=await fetch(`./${project.ranking}`,{cache:'no-cache'});if(!response.ok)throw new Error('ranking');
       const data=await response.json();const videos=data.videos||[],byId=new Map(videos.map(v=>[v.id,v]));
+      let pending=[];
+      try {
+        const sourceResponse=await fetch(`./${project.sources}`,{cache:'no-cache'});
+        if(sourceResponse.ok){
+          const source=await sourceResponse.json();
+          const skip=new Set([...byId.keys(),...(source.excludeVideoIds||[]),...(data.unavailableVideoIds||[]),...(data.excludedChannelVideos||[]).map(v=>v.id)]);
+          pending=[...new Set(source.manualVideoIds||[])].filter(id=>!skip.has(id)).map(id=>({id,title:'Shorts — ожидает статистику'}));
+        }
+      }catch{}
+      $('rank-pending-list').replaceChildren(...pending.map(clip));
       let groups=[];
       try{const response=await fetch('./Data/remixes/authors.json',{cache:'no-cache'});if(response.ok)groups=(await response.json()).authors||[];}catch{}
       const authors=mergeAuthors(data.authors||[],groups,byId);
@@ -94,6 +104,7 @@
       }
       function switchMode(next){
         mode=next;page=1;$('rank-search').value='';
+        $('rank-pending-section').hidden=mode!=='new'||!pending.length;
         $('rank-category-control').hidden=mode!=='videos'||!project.categories;
         for(const key of ['new','authors','videos'])$('rank-mode-'+key).setAttribute('aria-pressed',String(key===mode));
         $('rank-new-section').hidden=mode!=='new';
