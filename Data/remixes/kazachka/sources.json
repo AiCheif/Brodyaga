@@ -1,5 +1,17 @@
 {
   "sourceVideoIds": [],
-  "matchTerms": ["казачка"],
-  "manualVideoIds": ["SkDlCBnBDQE", "TbQaoJtENTw"]
+  "matchTerms": [
+    "казачка"
+  ],
+  "manualVideoIds": [
+    "SkDlCBnBDQE",
+    "TbQaoJtENTw"
+  ],
+  "excludeVideoIds": [
+    "dFbSvzCXnGA",
+    "OhFcMdEj9uI",
+    "-TJpPheSgrc",
+    "TSbaXgcfUXg",
+    "UdnUcOM0Lpg"
+  ]
 }

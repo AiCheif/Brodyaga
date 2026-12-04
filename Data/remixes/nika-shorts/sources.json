@@ -1,5 +1,8 @@
 {
-  "excludeVideoIds": ["SkDlCBnBDQE", "TbQaoJtENTw"],
+  "excludeVideoIds": [
+    "SkDlCBnBDQE",
+    "TbQaoJtENTw"
+  ],
   "sourceVideoIds": [
     "8WYS42G1WNI"
   ],
@@ -31,7 +34,12 @@
     "bebU87jp4-A",
     "NZ2ulugEgcE",
     "ENgf_YaDNc8",
-    "ktDFBknCf38"
+    "ktDFBknCf38",
+    "dFbSvzCXnGA",
+    "OhFcMdEj9uI",
+    "-TJpPheSgrc",
+    "TSbaXgcfUXg",
+    "UdnUcOM0Lpg"
   ],
   "classifications": {
     "9Qaak4dbv_U": {
@@ -114,6 +122,21 @@
     },
     "ktDFBknCf38": {
       "category": "cover"
+    },
+    "dFbSvzCXnGA": {
+      "category": "talk"
+    },
+    "OhFcMdEj9uI": {
+      "category": "talk"
+    },
+    "-TJpPheSgrc": {
+      "category": "talk"
+    },
+    "TSbaXgcfUXg": {
+      "category": "talk"
+    },
+    "UdnUcOM0Lpg": {
+      "category": "talk"
     }
   },
   "categoryRules": [
