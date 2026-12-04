@@ -6,7 +6,7 @@
 @media(max-width:480px){.audio-theme-control{margin-bottom:8px}.audio-page-heading{gap:0 12px}}
 .audio-page [hidden],.audio-dock[hidden]{display:none!important}
 .audio-dock [hidden]{display:none!important}
-.audio-searchbar{position:sticky;top:var(--audio-header-height,58px);z-index:21;display:flex;gap:8px;align-items:center;margin-top:22px;padding:8px 0;background:var(--bg)}
+.audio-searchbar{position:sticky;top:var(--audio-header-height,58px);z-index:21;display:flex;gap:8px;align-items:center;margin-top:22px;background:transparent;border-radius:10px}
 .audio-searchbar input{flex:1;min-width:0;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:12px}
 .audio-searchbar select{max-width:42%;min-width:0;padding:10px}
 .audio-filters,.audio-actions{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
