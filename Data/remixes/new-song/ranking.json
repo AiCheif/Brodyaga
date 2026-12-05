@@ -1,7 +1,7 @@
 {
     "schemaVersion":  1,
     "song":  "Окаянная",
-    "updatedAt":  "2026-12-04T21:26:54.0783780Z",
+    "updatedAt":  "2026-12-05T07:24:39.8978091Z",
     "sourceVideoIds":  [
                            "4_LbOZCFSVM"
                        ],
@@ -17,6 +17,7 @@
                                "22ZzoYOkw_k",
                                "2OWMEF0ai4A",
                                "3FgNTV8VrtA",
+                               "3HsXgGLTuyw",
                                "47ML9c1__Ao",
                                "4BUM0Cq5TGk",
                                "4LChNtTuFb0",
@@ -24,6 +25,7 @@
                                "4RDR64S5er0",
                                "4Wg48OebmsY",
                                "5eX0MWHlwcY",
+                               "5oI_V_9JJg0",
                                "6-0OLoo6eHQ",
                                "6BlPNrJxJko",
                                "6onDXDQeg-4",
@@ -36,6 +38,7 @@
                                "9I8LOXajQD8",
                                "acK8x13zzn4",
                                "aVLmDpPr4QQ",
+                               "ayOYkcZZi9U",
                                "B_Rt0xwy6no",
                                "BaAaDpeCzAc",
                                "BlHe-hQ9HJo",
@@ -66,22 +69,28 @@
                                "GMIG6jMYKnM",
                                "gmroJFq1Z10",
                                "gmWXw1FaTgk",
+                               "gV6lSqaVmTk",
                                "gYMZuwt1YI4",
                                "gzR5qvqSmx8",
+                               "HaqRe0WZU1M",
                                "h-FlIsbhgtc",
+                               "HW6nEIeRrbE",
                                "I_CGORxAlkI",
                                "ib9O3zZ7kG0",
                                "iC_TEBNz_eI",
                                "IFdzgA-NKbY",
                                "iNi1V5RNoT4",
                                "iOuCAc2dTWk",
+                               "IrjRJ7qVB_g",
                                "ivwBjAdayhY",
                                "JaD7dq-4Et0",
                                "jdOSCoheWtQ",
+                               "jF3e3o9LZSU",
                                "Jj3la4eM1VU",
                                "jJH8FaHj3lc",
                                "JogSaBgJkrc",
                                "Jr1q3yMEo74",
+                               "K0rAyYb_Y4o",
                                "K0rqfyfmO30",
                                "K1Kl_Dix4UY",
                                "K5YG1kjUVu0",
@@ -91,6 +100,7 @@
                                "kOeIlkDWOL0",
                                "KOUJn5-JLwQ",
                                "kPMrycgYEIY",
+                               "kUym30DYIjU",
                                "KW21_kckmq4",
                                "l3D-svRy9t4",
                                "l6ZaSZmeJP4",
@@ -101,6 +111,7 @@
                                "M7cGQqgqmr4",
                                "mAEnr79MOlc",
                                "Mebzc-GvxQQ",
+                               "-mEY-oSHYQY",
                                "mhToIo8-sWY",
                                "mIw7AOLz9rQ",
                                "MQcAvZsHpkw",
@@ -112,10 +123,12 @@
                                "n9Wy7I1Q9wk",
                                "NcWlw9XyizU",
                                "Ni6mACF8q1o",
+                               "njv_hDbRkys",
                                "NMc0l-G55Uo",
                                "NmQ1r8LM348",
                                "NvGm79tK4Io",
                                "o4de3kFXaAU",
+                               "oEumsgC0NXk",
                                "Og1AcWlHA-c",
                                "OlS9hsGCq14",
                                "oy02uSvje3o",
@@ -168,16 +181,19 @@
                                "WntLGT-rtDk",
                                "WvF4dLFchd4",
                                "wxo4m0wC_OM",
+                               "xMeEXkECH0k",
                                "xT8suVHviSI",
                                "xvY8oC6eVVI",
                                "Xzpq9h3V2MQ",
                                "y0AC0u0jWz8",
+                               "y8W6CJot7Dc",
                                "Yv66ll328B0",
                                "yzBiCucQ8ZE",
                                "z1aiZMpk8NM",
                                "Z1XoPp8RBVY",
                                "zb9hFgZ0rXo",
                                "ZCUcduw4baA",
+                               "zGqm7HeQ2_Q",
                                "zPifUdVTP24",
                                "ZvmZqBLgD1Q"
                            ],
@@ -226,16 +242,16 @@
     "stats":  {
                   "inputEntries":  11,
                   "sourceUniqueVideos":  11,
-                  "previouslyKnownVideos":  190,
+                  "previouslyKnownVideos":  206,
                   "channelMatches":  0,
-                  "uniqueInputVideos":  174,
+                  "uniqueInputVideos":  190,
                   "unavailableVideos":  0,
                   "excludedArtistVideos":  0,
                   "excludedChannelVideos":  10,
-                  "videoCount":  174,
+                  "videoCount":  190,
                   "authorCount":  18,
-                  "views":  96415,
-                  "viewsKnownCount":  174
+                  "views":  99144,
+                  "viewsKnownCount":  190
               },
     "unavailableVideoIds":  [
 
@@ -246,11 +262,11 @@
                         "name":  "michael shtibelman",
                         "url":  "https://www.youtube.com/channel/UCuaQlv1Zv9iXaKcp1VBH7Bg",
                         "avatar":  "https://yt3.ggpht.com/ytc/AIdro_nrD6xtozGaOg0PImEQ864qPbgdF-mm20fqOoQ1rpAKCCAr=s88-c-k-c0x00ffffff-no-rj",
-                        "videoCount":  20,
-                        "views":  13574,
-                        "viewsKnownCount":  20,
-                        "likes":  188,
-                        "likesKnownCount":  20,
+                        "videoCount":  21,
+                        "views":  13986,
+                        "viewsKnownCount":  21,
+                        "likes":  190,
+                        "likesKnownCount":  21,
                         "bestVideoId":  "tDD8jgyJPWk",
                         "videoIds":  [
                                          "tDD8jgyJPWk",
@@ -259,9 +275,9 @@
                                          "y0AC0u0jWz8",
                                          "tHizIg8vaO8",
                                          "EG45U1wTxP0",
+                                         "4LChNtTuFb0",
                                          "JogSaBgJkrc",
                                          "zb9hFgZ0rXo",
-                                         "4LChNtTuFb0",
                                          "aVLmDpPr4QQ",
                                          "0EbgrCMUbrQ",
                                          "mhToIo8-sWY",
@@ -272,7 +288,8 @@
                                          "pFKQfjcOupk",
                                          "bvx1B8eEOwQ",
                                          "LOP4LJ608rI",
-                                         "CqutSFiSaI4"
+                                         "CqutSFiSaI4",
+                                         "xMeEXkECH0k"
                                      ],
                         "rank":  1
                     },
@@ -282,7 +299,7 @@
                         "url":  "https://www.youtube.com/channel/UCXImmg9vRj-knL5EgeqTPeg",
                         "avatar":  "https://yt3.ggpht.com/gCZT44aeMTTdwrL1bu39VPcRoclVJkf5WCUoOF2ZRLDNnu5ISkTFOEJpg7zt0wENiQ9eki5O=s88-c-k-c0x00ffffff-no-rj",
                         "videoCount":  16,
-                        "views":  12858,
+                        "views":  12871,
                         "viewsKnownCount":  16,
                         "likes":  104,
                         "likesKnownCount":  16,
@@ -295,15 +312,15 @@
                                          "83jFuQpzbkQ",
                                          "t6MWeTC3aAY",
                                          "rElntnTtlVs",
-                                         "qJTOB7Hysxc",
                                          "v6Ko-Czuhvo",
+                                         "qJTOB7Hysxc",
                                          "47ML9c1__Ao",
                                          "fXcmfjJYaog",
                                          "WvF4dLFchd4",
                                          "Pilj9WTiekU",
                                          "VyrD1nZ4DsA",
-                                         "9Ck99h7cpDk",
-                                         "gYMZuwt1YI4"
+                                         "gYMZuwt1YI4",
+                                         "9Ck99h7cpDk"
                                      ],
                         "rank":  2
                     },
@@ -312,11 +329,11 @@
                         "name":  "Вероника Е",
                         "url":  "https://www.youtube.com/channel/UCqCy2cu2RYvnpVDvVZ46oTQ",
                         "avatar":  "https://yt3.ggpht.com/f3PZ311RgWuFUapPrg1pw4yp_VSBbu1eQTJKZE677cNlYlSsFPQvMaICAcWdsXRC6vtr2hxWA8I=s88-c-k-c0x00ffffff-no-rj",
-                        "videoCount":  20,
-                        "views":  11439,
-                        "viewsKnownCount":  20,
-                        "likes":  104,
-                        "likesKnownCount":  20,
+                        "videoCount":  23,
+                        "views":  11464,
+                        "viewsKnownCount":  23,
+                        "likes":  108,
+                        "likesKnownCount":  23,
                         "bestVideoId":  "9I8LOXajQD8",
                         "videoIds":  [
                                          "9I8LOXajQD8",
@@ -336,9 +353,12 @@
                                          "wxo4m0wC_OM",
                                          "KW21_kckmq4",
                                          "ib9O3zZ7kG0",
-                                         "TnL3yLPyVHA",
+                                         "ayOYkcZZi9U",
                                          "ckFqrZIcA9o",
-                                         "BaAaDpeCzAc"
+                                         "TnL3yLPyVHA",
+                                         "BaAaDpeCzAc",
+                                         "y8W6CJot7Dc",
+                                         "zGqm7HeQ2_Q"
                                      ],
                         "rank":  3
                     },
@@ -347,11 +367,11 @@
                         "name":  "Александр О",
                         "url":  "https://www.youtube.com/channel/UC-LO8VPdb2ZCENweVguDDHA",
                         "avatar":  "https://yt3.ggpht.com/nrHszFBeGf-FaF_B-vNtva60AHyheYxcX2KsjxHZk09YwkHeQDWBcGYmBmsu5BdXqkQy3ReV5w=s88-c-k-c0x00ffffff-no-rj",
-                        "videoCount":  16,
-                        "views":  8192,
-                        "viewsKnownCount":  16,
-                        "likes":  229,
-                        "likesKnownCount":  16,
+                        "videoCount":  18,
+                        "views":  8341,
+                        "viewsKnownCount":  18,
+                        "likes":  238,
+                        "likesKnownCount":  18,
                         "bestVideoId":  "K5YG1kjUVu0",
                         "videoIds":  [
                                          "K5YG1kjUVu0",
@@ -369,20 +389,54 @@
                                          "CvTJeJ41bVY",
                                          "GMIG6jMYKnM",
                                          "6BlPNrJxJko",
-                                         "km10CLx80AA"
+                                         "3HsXgGLTuyw",
+                                         "km10CLx80AA",
+                                         "oEumsgC0NXk"
                                      ],
                         "rank":  4
+                    },
+                    {
+                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
+                        "name":  "Максим Авдошин",
+                        "url":  "https://www.youtube.com/channel/UC0MstVtiKbM1bt4BnOG5Hnw",
+                        "avatar":  "https://yt3.ggpht.com/43m7VDRA4VC1qrDuC99KDMiO49ioBWeQHUYm8FFuj4-3QnQem_oICbsNHUvsfyniDPzu1LMt4Q=s88-c-k-c0x00ffffff-no-rj",
+                        "videoCount":  17,
+                        "views":  8256,
+                        "viewsKnownCount":  17,
+                        "likes":  160,
+                        "likesKnownCount":  17,
+                        "bestVideoId":  "MQcAvZsHpkw",
+                        "videoIds":  [
+                                         "MQcAvZsHpkw",
+                                         "vRw3bvEdPIM",
+                                         "kOeIlkDWOL0",
+                                         "iC_TEBNz_eI",
+                                         "mQMd2vXMht4",
+                                         "oy02uSvje3o",
+                                         "bnn3AFOBDVw",
+                                         "w5H2VA8ClFU",
+                                         "fhCnA1Bvx5s",
+                                         "mw1gkHuTdI0",
+                                         "vIi4Ltwe18M",
+                                         "4Wg48OebmsY",
+                                         "EOIgRZgp3Go",
+                                         "7rewaP04JH4",
+                                         "acK8x13zzn4",
+                                         "fJsegCGPpSk",
+                                         "jF3e3o9LZSU"
+                                     ],
+                        "rank":  5
                     },
                     {
                         "channelId":  "UClRIVrM8SwxakMMWQ_rEvdA",
                         "name":  "MSK239",
                         "url":  "https://www.youtube.com/channel/UClRIVrM8SwxakMMWQ_rEvdA",
                         "avatar":  "https://yt3.ggpht.com/dBGf9uv98Qs-pZLz1L_q1W8uAPDZz6VNFqo7G-L5w69W_V0Jlud398RU3ro3LML9ZJiOwlDcew=s88-c-k-c0x00ffffff-no-rj",
-                        "videoCount":  14,
-                        "views":  8060,
-                        "viewsKnownCount":  14,
-                        "likes":  244,
-                        "likesKnownCount":  14,
+                        "videoCount":  16,
+                        "views":  8121,
+                        "viewsKnownCount":  16,
+                        "likes":  259,
+                        "likesKnownCount":  16,
                         "bestVideoId":  "M7cGQqgqmr4",
                         "videoIds":  [
                                          "M7cGQqgqmr4",
@@ -396,22 +450,24 @@
                                          "Ni6mACF8q1o",
                                          "qw1ANgSpOT0",
                                          "FDeMyT4Rfk4",
-                                         "t5KfWl0Dzq8",
                                          "Z1XoPp8RBVY",
-                                         "Dt0EgrjVnlc"
+                                         "t5KfWl0Dzq8",
+                                         "Dt0EgrjVnlc",
+                                         "IrjRJ7qVB_g",
+                                         "gV6lSqaVmTk"
                                      ],
-                        "rank":  5
+                        "rank":  6
                     },
                     {
                         "channelId":  "UCDBymABVm4XkDakCPIE3RjA",
                         "name":  "Александр О",
                         "url":  "https://www.youtube.com/channel/UCDBymABVm4XkDakCPIE3RjA",
                         "avatar":  "https://yt3.ggpht.com/eO2MxcXJSb7C6TXU2I4h7eRCHEEfHqKSBqeIBGQwPAB_fR0jVQY5F3mI8CKx7vzIUDz2Ofrcndg=s88-c-k-c0x00ffffff-no-rj",
-                        "videoCount":  16,
-                        "views":  7781,
-                        "viewsKnownCount":  16,
-                        "likes":  81,
-                        "likesKnownCount":  16,
+                        "videoCount":  18,
+                        "views":  7842,
+                        "viewsKnownCount":  18,
+                        "likes":  83,
+                        "likesKnownCount":  18,
                         "bestVideoId":  "vsc2DeiW1l8",
                         "videoIds":  [
                                          "vsc2DeiW1l8",
@@ -429,38 +485,9 @@
                                          "B_Rt0xwy6no",
                                          "76hdp1wBq20",
                                          "sA4bmLI5fzg",
-                                         "mIw7AOLz9rQ"
-                                     ],
-                        "rank":  6
-                    },
-                    {
-                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
-                        "name":  "Максим Авдошин",
-                        "url":  "https://www.youtube.com/channel/UC0MstVtiKbM1bt4BnOG5Hnw",
-                        "avatar":  "https://yt3.ggpht.com/43m7VDRA4VC1qrDuC99KDMiO49ioBWeQHUYm8FFuj4-3QnQem_oICbsNHUvsfyniDPzu1LMt4Q=s88-c-k-c0x00ffffff-no-rj",
-                        "videoCount":  16,
-                        "views":  7609,
-                        "viewsKnownCount":  16,
-                        "likes":  155,
-                        "likesKnownCount":  16,
-                        "bestVideoId":  "MQcAvZsHpkw",
-                        "videoIds":  [
-                                         "MQcAvZsHpkw",
-                                         "vRw3bvEdPIM",
-                                         "kOeIlkDWOL0",
-                                         "mQMd2vXMht4",
-                                         "oy02uSvje3o",
-                                         "bnn3AFOBDVw",
-                                         "iC_TEBNz_eI",
-                                         "w5H2VA8ClFU",
-                                         "fhCnA1Bvx5s",
-                                         "mw1gkHuTdI0",
-                                         "4Wg48OebmsY",
-                                         "vIi4Ltwe18M",
-                                         "EOIgRZgp3Go",
-                                         "7rewaP04JH4",
-                                         "fJsegCGPpSk",
-                                         "acK8x13zzn4"
+                                         "mIw7AOLz9rQ",
+                                         "5oI_V_9JJg0",
+                                         "-mEY-oSHYQY"
                                      ],
                         "rank":  7
                     },
@@ -469,11 +496,11 @@
                         "name":  "Александр О",
                         "url":  "https://www.youtube.com/channel/UCxqfJ_LUXUhQaKcdCCth4xw",
                         "avatar":  "https://yt3.ggpht.com/ypASSz8fbPm9aJuau6wXJgSKu7k0PFlP9pvDFGStUdkS_a92Elqoyr2BGBzQLzo8fXjPdgJSoT8=s88-c-k-c0x00ffffff-no-rj",
-                        "videoCount":  16,
-                        "views":  7451,
-                        "viewsKnownCount":  16,
-                        "likes":  98,
-                        "likesKnownCount":  16,
+                        "videoCount":  18,
+                        "views":  7485,
+                        "viewsKnownCount":  18,
+                        "likes":  99,
+                        "likesKnownCount":  18,
                         "bestVideoId":  "RKnGHisjGwQ",
                         "videoIds":  [
                                          "RKnGHisjGwQ",
@@ -491,7 +518,9 @@
                                          "NvGm79tK4Io",
                                          "PimfY-gDJsk",
                                          "n1YsuA4uG_s",
-                                         "WntLGT-rtDk"
+                                         "WntLGT-rtDk",
+                                         "HaqRe0WZU1M",
+                                         "HW6nEIeRrbE"
                                      ],
                         "rank":  8
                     },
@@ -500,11 +529,11 @@
                         "name":  "🍓Никуля Егошева🍓",
                         "url":  "https://www.youtube.com/channel/UCHSGOVGVfRvOczx11qzZ5Tw",
                         "avatar":  "https://yt3.ggpht.com/IuPJtEX2n9g8mWqV7mEQM9E2bICD-M4EYECnlIyFYGTDMKlS4Smw8SMD9loGbC_IqijrQhYh=s88-c-k-c0x00ffffff-no-rj",
-                        "videoCount":  15,
-                        "views":  6375,
-                        "viewsKnownCount":  15,
-                        "likes":  213,
-                        "likesKnownCount":  15,
+                        "videoCount":  17,
+                        "views":  6515,
+                        "viewsKnownCount":  17,
+                        "likes":  241,
+                        "likesKnownCount":  17,
                         "bestVideoId":  "UuNdTbtzj78",
                         "videoIds":  [
                                          "UuNdTbtzj78",
@@ -519,7 +548,9 @@
                                          "cjVuTqlfCvo",
                                          "_yYEz7Z9TTY",
                                          "z1aiZMpk8NM",
+                                         "K0rAyYb_Y4o",
                                          "SY3bsMAstps",
+                                         "njv_hDbRkys",
                                          "_h4JA9Ez0T4",
                                          "ZvmZqBLgD1Q"
                                      ],
@@ -531,7 +562,7 @@
                         "url":  "https://www.youtube.com/channel/UCTwqpmDkCM5H90coD9_bMOQ",
                         "avatar":  "https://yt3.ggpht.com/DuOaMmM93xMrf1BZkBJlDkXTa2ikdY5M3kGuVH1CjLWTc4ympyZFpx4JppfRXwcwFpLzTSCBsQ=s88-c-k-c0x00ffffff-no-rj",
                         "videoCount":  4,
-                        "views":  3082,
+                        "views":  3091,
                         "viewsKnownCount":  4,
                         "likes":  34,
                         "likesKnownCount":  4,
@@ -550,7 +581,7 @@
                         "url":  "https://www.youtube.com/channel/UCsUIn2CqRbF0_Aorq4S1bOg",
                         "avatar":  "https://yt3.ggpht.com/e7sO8K9f9JM5Dh5mnoZoTA32YdQRvEt5EZL1khTgVu7OrFDidqw41dU3JQZxlRnLUGuiiIIcsw=s88-c-k-c0x00ffffff-no-rj",
                         "videoCount":  2,
-                        "views":  2528,
+                        "views":  2531,
                         "viewsKnownCount":  2,
                         "likes":  14,
                         "likesKnownCount":  2,
@@ -567,7 +598,7 @@
                         "url":  "https://www.youtube.com/channel/UCx6AfpyM1lccIcGBACoTZ7A",
                         "avatar":  "https://yt3.ggpht.com/ytc/AIdro_miAAAPZKICt45qLVk9PCfhKibQpsxJuYKJ1jCv5OhzuED7_B4kfBYRTHdu6Lm8ocHlAQ=s88-c-k-c0x00ffffff-no-rj",
                         "videoCount":  4,
-                        "views":  1996,
+                        "views":  2000,
                         "viewsKnownCount":  4,
                         "likes":  21,
                         "likesKnownCount":  4,
@@ -586,7 +617,7 @@
                         "url":  "https://www.youtube.com/channel/UCe8nCV2eQfOD0_OymrKhNtw",
                         "avatar":  "https://yt3.ggpht.com/ykustzMo_dzwdfTOhwiMYQHHIvkSDFl0wrXlRVfeYZfhcNkYVODyYuMpdADbv-Yu2dBqSA9CKg=s88-c-k-c0x00ffffff-no-rj",
                         "videoCount":  8,
-                        "views":  1899,
+                        "views":  1905,
                         "viewsKnownCount":  8,
                         "likes":  40,
                         "likesKnownCount":  8,
@@ -604,6 +635,23 @@
                         "rank":  13
                     },
                     {
+                        "channelId":  "UCh4JEUDwGaAPeilfqgAA-NQ",
+                        "name":  "julia@21",
+                        "url":  "https://www.youtube.com/channel/UCh4JEUDwGaAPeilfqgAA-NQ",
+                        "avatar":  "https://yt3.ggpht.com/oh71bgYuZvXxWRYznNOkzxSr_6sdNVPau1nmmW6BPF9tiShPzjiL9IotRV43XsgHMkd8G2LveQ=s88-c-k-c0x00ffffff-no-rj",
+                        "videoCount":  2,
+                        "views":  1624,
+                        "viewsKnownCount":  2,
+                        "likes":  11,
+                        "likesKnownCount":  2,
+                        "bestVideoId":  "NMc0l-G55Uo",
+                        "videoIds":  [
+                                         "NMc0l-G55Uo",
+                                         "uXc_fawNRxI"
+                                     ],
+                        "rank":  14
+                    },
+                    {
                         "channelId":  "UCQdVF1sRZPj_phPL3qpqcDQ",
                         "name":  "Amors",
                         "url":  "https://www.youtube.com/channel/UCQdVF1sRZPj_phPL3qpqcDQ",
@@ -617,24 +665,24 @@
                         "videoIds":  [
                                          "Mebzc-GvxQQ"
                                      ],
-                        "rank":  14
+                        "rank":  15
                     },
                     {
-                        "channelId":  "UCh4JEUDwGaAPeilfqgAA-NQ",
-                        "name":  "julia@21",
-                        "url":  "https://www.youtube.com/channel/UCh4JEUDwGaAPeilfqgAA-NQ",
-                        "avatar":  "https://yt3.ggpht.com/oh71bgYuZvXxWRYznNOkzxSr_6sdNVPau1nmmW6BPF9tiShPzjiL9IotRV43XsgHMkd8G2LveQ=s88-c-k-c0x00ffffff-no-rj",
+                        "channelId":  "UChEx_u7IICWOgqjAuR4gFUg",
+                        "name":  "Денис Хаязов+в",
+                        "url":  "https://www.youtube.com/channel/UChEx_u7IICWOgqjAuR4gFUg",
+                        "avatar":  "https://yt3.ggpht.com/SL-FtI0vXAq0udGFAKiJEW9O5sEia4PVaQkGoV2D0acvM9WQPKAhwlHPv6ABLPADT4gcbmfc9qg=s88-c-k-c0x00ffffff-no-rj",
                         "videoCount":  2,
-                        "views":  995,
+                        "views":  998,
                         "viewsKnownCount":  2,
-                        "likes":  4,
+                        "likes":  18,
                         "likesKnownCount":  2,
-                        "bestVideoId":  "NMc0l-G55Uo",
+                        "bestVideoId":  "kUym30DYIjU",
                         "videoIds":  [
-                                         "NMc0l-G55Uo",
-                                         "uXc_fawNRxI"
+                                         "kUym30DYIjU",
+                                         "0RgqBGoP7IU"
                                      ],
-                        "rank":  15
+                        "rank":  16
                     },
                     {
                         "channelId":  "UCH635X-DMwFLIwRZI3j3n3A",
@@ -642,7 +690,7 @@
                         "url":  "https://www.youtube.com/channel/UCH635X-DMwFLIwRZI3j3n3A",
                         "avatar":  null,
                         "videoCount":  2,
-                        "views":  846,
+                        "views":  861,
                         "viewsKnownCount":  2,
                         "likes":  25,
                         "likesKnownCount":  2,
@@ -650,22 +698,6 @@
                         "videoIds":  [
                                          "eU1oF2I3xP4",
                                          "kEmrLR7XGxs"
-                                     ],
-                        "rank":  16
-                    },
-                    {
-                        "channelId":  "UChEx_u7IICWOgqjAuR4gFUg",
-                        "name":  "Денис Хаязов+в",
-                        "url":  "https://www.youtube.com/channel/UChEx_u7IICWOgqjAuR4gFUg",
-                        "avatar":  "https://yt3.ggpht.com/SL-FtI0vXAq0udGFAKiJEW9O5sEia4PVaQkGoV2D0acvM9WQPKAhwlHPv6ABLPADT4gcbmfc9qg=s88-c-k-c0x00ffffff-no-rj",
-                        "videoCount":  1,
-                        "views":  477,
-                        "viewsKnownCount":  1,
-                        "likes":  8,
-                        "likesKnownCount":  1,
-                        "bestVideoId":  "0RgqBGoP7IU",
-                        "videoIds":  [
-                                         "0RgqBGoP7IU"
                                      ],
                         "rank":  17
                     },
@@ -694,7 +726,7 @@
                        "channelId":  "UCDBymABVm4XkDakCPIE3RjA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-02T06:09:33Z",
-                       "views":  129,
+                       "views":  130,
                        "likes":  4,
                        "thumbnail":  "https://i.ytimg.com/vi/_3_vgLt-mTU/hqdefault.jpg"
                    },
@@ -727,7 +759,7 @@
                        "channelId":  "UCDBymABVm4XkDakCPIE3RjA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-11-29T04:54:28Z",
-                       "views":  954,
+                       "views":  955,
                        "likes":  5,
                        "thumbnail":  "https://i.ytimg.com/vi/_Hu2XopeGHQ/hqdefault.jpg"
                    },
@@ -760,7 +792,7 @@
                        "channelId":  "UChEx_u7IICWOgqjAuR4gFUg",
                        "channelTitle":  "Денис Хаязов+в",
                        "publishedAt":  "2026-11-28T16:49:10Z",
-                       "views":  477,
+                       "views":  480,
                        "likes":  8,
                        "thumbnail":  "https://i.ytimg.com/vi/0RgqBGoP7IU/hqdefault.jpg"
                    },
@@ -771,7 +803,7 @@
                        "channelId":  "UCe8nCV2eQfOD0_OymrKhNtw",
                        "channelTitle":  "Michael",
                        "publishedAt":  "2026-12-02T18:59:04Z",
-                       "views":  5,
+                       "views":  7,
                        "likes":  3,
                        "thumbnail":  "https://i.ytimg.com/vi/0Vo8UIjltrw/hqdefault.jpg"
                    },
@@ -782,7 +814,7 @@
                        "channelId":  "UCDBymABVm4XkDakCPIE3RjA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-04T06:04:36Z",
-                       "views":  51,
+                       "views":  73,
                        "likes":  4,
                        "thumbnail":  "https://i.ytimg.com/vi/22ZzoYOkw_k/hqdefault.jpg"
                    },
@@ -804,9 +836,20 @@
                        "channelId":  "UCHSGOVGVfRvOczx11qzZ5Tw",
                        "channelTitle":  "🍓Никуля Егошева🍓",
                        "publishedAt":  "2026-12-02T14:30:57Z",
-                       "views":  131,
-                       "likes":  15,
+                       "views":  133,
+                       "likes":  16,
                        "thumbnail":  "https://i.ytimg.com/vi/3FgNTV8VrtA/hqdefault.jpg"
+                   },
+                   {
+                       "id":  "3HsXgGLTuyw",
+                       "url":  "https://www.youtube.com/shorts/3HsXgGLTuyw",
+                       "title":  "Ника Моисеева - Окаянная @nikamoiseeva #никамоисеева #ника #авторскаяпесня #окаянная #народное",
+                       "channelId":  "UC-LO8VPdb2ZCENweVguDDHA",
+                       "channelTitle":  "Александр О",
+                       "publishedAt":  "2026-12-05T05:19:03Z",
+                       "views":  52,
+                       "likes":  4,
+                       "thumbnail":  "https://i.ytimg.com/vi/3HsXgGLTuyw/hqdefault.jpg"
                    },
                    {
                        "id":  "47ML9c1__Ao",
@@ -815,7 +858,7 @@
                        "channelId":  "UCXImmg9vRj-knL5EgeqTPeg",
                        "channelTitle":  "Anubis",
                        "publishedAt":  "2026-11-27T17:57:25Z",
-                       "views":  1185,
+                       "views":  1186,
                        "likes":  11,
                        "thumbnail":  "https://i.ytimg.com/vi/47ML9c1__Ao/hqdefault.jpg"
                    },
@@ -837,7 +880,7 @@
                        "channelId":  "UCuaQlv1Zv9iXaKcp1VBH7Bg",
                        "channelTitle":  "michael shtibelman",
                        "publishedAt":  "2026-12-04T19:08:25Z",
-                       "views":  730,
+                       "views":  1093,
                        "likes":  10,
                        "thumbnail":  "https://i.ytimg.com/vi/4LChNtTuFb0/hqdefault.jpg"
                    },
@@ -848,7 +891,7 @@
                        "channelId":  "UCxqfJ_LUXUhQaKcdCCth4xw",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-11-28T06:04:15Z",
-                       "views":  343,
+                       "views":  344,
                        "likes":  4,
                        "thumbnail":  "https://i.ytimg.com/vi/4LvOXG_Vsno/hqdefault.jpg"
                    },
@@ -859,7 +902,7 @@
                        "channelId":  "UCTwqpmDkCM5H90coD9_bMOQ",
                        "channelTitle":  "Галчонок из Балашихи",
                        "publishedAt":  "2026-12-02T22:50:56Z",
-                       "views":  65,
+                       "views":  68,
                        "likes":  5,
                        "thumbnail":  "https://i.ytimg.com/vi/4RDR64S5er0/hqdefault.jpg"
                    },
@@ -870,7 +913,7 @@
                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
                        "channelTitle":  "Максим Авдошин",
                        "publishedAt":  "2026-12-03T07:36:36Z",
-                       "views":  69,
+                       "views":  72,
                        "likes":  2,
                        "thumbnail":  "https://i.ytimg.com/vi/4Wg48OebmsY/hqdefault.jpg"
                    },
@@ -886,13 +929,24 @@
                        "thumbnail":  "https://i.ytimg.com/vi/5eX0MWHlwcY/hqdefault.jpg"
                    },
                    {
+                       "id":  "5oI_V_9JJg0",
+                       "url":  "https://www.youtube.com/shorts/5oI_V_9JJg0",
+                       "title":  "Ника Моисеева - Окаянная @nikamoiseeva #никамоисеева #ника #авторскаяпесня #окаянная #народное",
+                       "channelId":  "UCDBymABVm4XkDakCPIE3RjA",
+                       "channelTitle":  "Александр О",
+                       "publishedAt":  "2026-12-05T05:12:05Z",
+                       "views":  5,
+                       "likes":  2,
+                       "thumbnail":  "https://i.ytimg.com/vi/5oI_V_9JJg0/hqdefault.jpg"
+                   },
+                   {
                        "id":  "6-0OLoo6eHQ",
                        "url":  "https://www.youtube.com/shorts/6-0OLoo6eHQ",
                        "title":  "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
                        "channelId":  "UCqCy2cu2RYvnpVDvVZ46oTQ",
                        "channelTitle":  "Вероника Е",
                        "publishedAt":  "2026-12-01T13:57:12Z",
-                       "views":  593,
+                       "views":  594,
                        "likes":  5,
                        "thumbnail":  "https://i.ytimg.com/vi/6-0OLoo6eHQ/hqdefault.jpg"
                    },
@@ -903,8 +957,8 @@
                        "channelId":  "UC-LO8VPdb2ZCENweVguDDHA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-04T05:58:54Z",
-                       "views":  51,
-                       "likes":  9,
+                       "views":  66,
+                       "likes":  10,
                        "thumbnail":  "https://i.ytimg.com/vi/6BlPNrJxJko/hqdefault.jpg"
                    },
                    {
@@ -914,7 +968,7 @@
                        "channelId":  "UCxqfJ_LUXUhQaKcdCCth4xw",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-02T18:25:34Z",
-                       "views":  25,
+                       "views":  29,
                        "likes":  7,
                        "thumbnail":  "https://i.ytimg.com/vi/6onDXDQeg-4/hqdefault.jpg"
                    },
@@ -925,7 +979,7 @@
                        "channelId":  "UCx6AfpyM1lccIcGBACoTZ7A",
                        "channelTitle":  "Ks Bogrim",
                        "publishedAt":  "2026-11-27T19:54:16Z",
-                       "views":  84,
+                       "views":  85,
                        "likes":  2,
                        "thumbnail":  "https://i.ytimg.com/vi/6zGM2qGYtik/hqdefault.jpg"
                    },
@@ -936,7 +990,7 @@
                        "channelId":  "UCDBymABVm4XkDakCPIE3RjA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-02T06:10:34Z",
-                       "views":  34,
+                       "views":  35,
                        "likes":  3,
                        "thumbnail":  "https://i.ytimg.com/vi/76hdp1wBq20/hqdefault.jpg"
                    },
@@ -947,7 +1001,7 @@
                        "channelId":  "UC-LO8VPdb2ZCENweVguDDHA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-11-30T04:05:43Z",
-                       "views":  1151,
+                       "views":  1160,
                        "likes":  23,
                        "thumbnail":  "https://i.ytimg.com/vi/7eZxkSkHDnc/hqdefault.jpg"
                    },
@@ -958,8 +1012,8 @@
                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
                        "channelTitle":  "Максим Авдошин",
                        "publishedAt":  "2026-12-04T06:53:05Z",
-                       "views":  41,
-                       "likes":  1,
+                       "views":  50,
+                       "likes":  2,
                        "thumbnail":  "https://i.ytimg.com/vi/7rewaP04JH4/hqdefault.jpg"
                    },
                    {
@@ -969,7 +1023,7 @@
                        "channelId":  "UCXImmg9vRj-knL5EgeqTPeg",
                        "channelTitle":  "Anubis",
                        "publishedAt":  "2026-11-29T16:06:55Z",
-                       "views":  1217,
+                       "views":  1218,
                        "likes":  7,
                        "thumbnail":  "https://i.ytimg.com/vi/83jFuQpzbkQ/hqdefault.jpg"
                    },
@@ -1002,7 +1056,7 @@
                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
                        "channelTitle":  "Максим Авдошин",
                        "publishedAt":  "2026-12-03T15:43:10Z",
-                       "views":  34,
+                       "views":  44,
                        "likes":  3,
                        "thumbnail":  "https://i.ytimg.com/vi/acK8x13zzn4/hqdefault.jpg"
                    },
@@ -1018,13 +1072,24 @@
                        "thumbnail":  "https://i.ytimg.com/vi/aVLmDpPr4QQ/hqdefault.jpg"
                    },
                    {
+                       "id":  "ayOYkcZZi9U",
+                       "url":  "https://www.youtube.com/shorts/ayOYkcZZi9U",
+                       "title":  "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
+                       "channelId":  "UCqCy2cu2RYvnpVDvVZ46oTQ",
+                       "channelTitle":  "Вероника Е",
+                       "publishedAt":  "2026-12-04T14:46:55Z",
+                       "views":  9,
+                       "likes":  1,
+                       "thumbnail":  "https://i.ytimg.com/vi/ayOYkcZZi9U/hqdefault.jpg"
+                   },
+                   {
                        "id":  "B_Rt0xwy6no",
                        "url":  "https://www.youtube.com/shorts/B_Rt0xwy6no",
                        "title":  "Ника Моисеева - Окаянная @nikamoiseeva #никамоисеева #ника #авторскаяпесня #окаянная #народное",
                        "channelId":  "UCDBymABVm4XkDakCPIE3RjA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-02T18:18:04Z",
-                       "views":  42,
+                       "views":  45,
                        "likes":  6,
                        "thumbnail":  "https://i.ytimg.com/vi/B_Rt0xwy6no/hqdefault.jpg"
                    },
@@ -1046,8 +1111,8 @@
                        "channelId":  "UClRIVrM8SwxakMMWQ_rEvdA",
                        "channelTitle":  "MSK239",
                        "publishedAt":  "2026-11-29T11:31:52Z",
-                       "views":  975,
-                       "likes":  21,
+                       "views":  976,
+                       "likes":  22,
                        "thumbnail":  "https://i.ytimg.com/vi/BlHe-hQ9HJo/hqdefault.jpg"
                    },
                    {
@@ -1057,7 +1122,7 @@
                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
                        "channelTitle":  "Максим Авдошин",
                        "publishedAt":  "2026-12-01T06:59:09Z",
-                       "views":  668,
+                       "views":  674,
                        "likes":  16,
                        "thumbnail":  "https://i.ytimg.com/vi/bnn3AFOBDVw/hqdefault.jpg"
                    },
@@ -1068,7 +1133,7 @@
                        "channelId":  "UCDBymABVm4XkDakCPIE3RjA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-01T04:17:50Z",
-                       "views":  517,
+                       "views":  523,
                        "likes":  4,
                        "thumbnail":  "https://i.ytimg.com/vi/bsL2wz7hDVM/hqdefault.jpg"
                    },
@@ -1090,7 +1155,7 @@
                        "channelId":  "UCuaQlv1Zv9iXaKcp1VBH7Bg",
                        "channelTitle":  "michael shtibelman",
                        "publishedAt":  "2026-12-02T16:51:04Z",
-                       "views":  229,
+                       "views":  231,
                        "likes":  6,
                        "thumbnail":  "https://i.ytimg.com/vi/bvx1B8eEOwQ/hqdefault.jpg"
                    },
@@ -1102,7 +1167,7 @@
                        "channelTitle":  "🍓Никуля Егошева🍓",
                        "publishedAt":  "2026-11-29T14:47:01Z",
                        "views":  980,
-                       "likes":  12,
+                       "likes":  13,
                        "thumbnail":  "https://i.ytimg.com/vi/C7D91cAYw7Q/hqdefault.jpg"
                    },
                    {
@@ -1112,7 +1177,7 @@
                        "channelId":  "UCHSGOVGVfRvOczx11qzZ5Tw",
                        "channelTitle":  "🍓Никуля Егошева🍓",
                        "publishedAt":  "2026-11-28T17:27:38Z",
-                       "views":  93,
+                       "views":  94,
                        "likes":  11,
                        "thumbnail":  "https://i.ytimg.com/vi/cjVuTqlfCvo/hqdefault.jpg"
                    },
@@ -1123,7 +1188,7 @@
                        "channelId":  "UCqCy2cu2RYvnpVDvVZ46oTQ",
                        "channelTitle":  "Вероника Е",
                        "publishedAt":  "2026-12-03T14:05:05Z",
-                       "views":  5,
+                       "views":  6,
                        "likes":  2,
                        "thumbnail":  "https://i.ytimg.com/vi/ckFqrZIcA9o/hqdefault.jpg"
                    },
@@ -1145,8 +1210,8 @@
                        "channelId":  "UC-LO8VPdb2ZCENweVguDDHA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-02T06:06:56Z",
-                       "views":  108,
-                       "likes":  8,
+                       "views":  112,
+                       "likes":  9,
                        "thumbnail":  "https://i.ytimg.com/vi/CvTJeJ41bVY/hqdefault.jpg"
                    },
                    {
@@ -1167,7 +1232,7 @@
                        "channelId":  "UCe8nCV2eQfOD0_OymrKhNtw",
                        "channelTitle":  "Michael",
                        "publishedAt":  "2026-11-30T15:40:12Z",
-                       "views":  124,
+                       "views":  125,
                        "likes":  3,
                        "thumbnail":  "https://i.ytimg.com/vi/DOW8WhC1cho/hqdefault.jpg"
                    },
@@ -1189,8 +1254,8 @@
                        "channelId":  "UClRIVrM8SwxakMMWQ_rEvdA",
                        "channelTitle":  "MSK239",
                        "publishedAt":  "2026-12-04T07:15:16Z",
-                       "views":  36,
-                       "likes":  9,
+                       "views":  50,
+                       "likes":  10,
                        "thumbnail":  "https://i.ytimg.com/vi/Dt0EgrjVnlc/hqdefault.jpg"
                    },
                    {
@@ -1200,8 +1265,8 @@
                        "channelId":  "UClRIVrM8SwxakMMWQ_rEvdA",
                        "channelTitle":  "MSK239",
                        "publishedAt":  "2026-11-28T15:45:20Z",
-                       "views":  967,
-                       "likes":  16,
+                       "views":  972,
+                       "likes":  17,
                        "thumbnail":  "https://i.ytimg.com/vi/dZwHNMI6axk/hqdefault.jpg"
                    },
                    {
@@ -1211,7 +1276,7 @@
                        "channelId":  "UCuaQlv1Zv9iXaKcp1VBH7Bg",
                        "channelTitle":  "michael shtibelman",
                        "publishedAt":  "2026-12-03T09:13:36Z",
-                       "views":  1142,
+                       "views":  1152,
                        "likes":  11,
                        "thumbnail":  "https://i.ytimg.com/vi/EG45U1wTxP0/hqdefault.jpg"
                    },
@@ -1233,7 +1298,7 @@
                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
                        "channelTitle":  "Максим Авдошин",
                        "publishedAt":  "2026-12-01T16:26:44Z",
-                       "views":  64,
+                       "views":  66,
                        "likes":  2,
                        "thumbnail":  "https://i.ytimg.com/vi/EOIgRZgp3Go/hqdefault.jpg"
                    },
@@ -1244,7 +1309,7 @@
                        "channelId":  "UCH635X-DMwFLIwRZI3j3n3A",
                        "channelTitle":  "Dima Dima",
                        "publishedAt":  "2026-12-02T07:44:04Z",
-                       "views":  656,
+                       "views":  664,
                        "likes":  15,
                        "thumbnail":  "https://i.ytimg.com/vi/eU1oF2I3xP4/hqdefault.jpg"
                    },
@@ -1255,8 +1320,8 @@
                        "channelId":  "UClRIVrM8SwxakMMWQ_rEvdA",
                        "channelTitle":  "MSK239",
                        "publishedAt":  "2026-12-03T04:43:39Z",
-                       "views":  115,
-                       "likes":  12,
+                       "views":  120,
+                       "likes":  13,
                        "thumbnail":  "https://i.ytimg.com/vi/FDeMyT4Rfk4/hqdefault.jpg"
                    },
                    {
@@ -1266,7 +1331,7 @@
                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
                        "channelTitle":  "Максим Авдошин",
                        "publishedAt":  "2026-12-02T17:15:25Z",
-                       "views":  117,
+                       "views":  121,
                        "likes":  3,
                        "thumbnail":  "https://i.ytimg.com/vi/fhCnA1Bvx5s/hqdefault.jpg"
                    },
@@ -1277,7 +1342,7 @@
                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
                        "channelTitle":  "Максим Авдошин",
                        "publishedAt":  "2026-12-03T11:25:30Z",
-                       "views":  37,
+                       "views":  44,
                        "likes":  2,
                        "thumbnail":  "https://i.ytimg.com/vi/fJsegCGPpSk/hqdefault.jpg"
                    },
@@ -1288,8 +1353,8 @@
                        "channelId":  "UClRIVrM8SwxakMMWQ_rEvdA",
                        "channelTitle":  "MSK239",
                        "publishedAt":  "2026-11-29T14:56:34Z",
-                       "views":  1026,
-                       "likes":  17,
+                       "views":  1027,
+                       "likes":  18,
                        "thumbnail":  "https://i.ytimg.com/vi/fpQVK2aFGCI/hqdefault.jpg"
                    },
                    {
@@ -1299,7 +1364,7 @@
                        "channelId":  "UCXImmg9vRj-knL5EgeqTPeg",
                        "channelTitle":  "Anubis",
                        "publishedAt":  "2026-11-29T16:10:39Z",
-                       "views":  551,
+                       "views":  553,
                        "likes":  6,
                        "thumbnail":  "https://i.ytimg.com/vi/fXcmfjJYaog/hqdefault.jpg"
                    },
@@ -1310,7 +1375,7 @@
                        "channelId":  "UCqCy2cu2RYvnpVDvVZ46oTQ",
                        "channelTitle":  "Вероника Е",
                        "publishedAt":  "2026-11-28T14:14:18Z",
-                       "views":  300,
+                       "views":  301,
                        "likes":  4,
                        "thumbnail":  "https://i.ytimg.com/vi/gam6G3PpzBs/hqdefault.jpg"
                    },
@@ -1321,7 +1386,7 @@
                        "channelId":  "UC-LO8VPdb2ZCENweVguDDHA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-02T18:08:39Z",
-                       "views":  86,
+                       "views":  88,
                        "likes":  9,
                        "thumbnail":  "https://i.ytimg.com/vi/GMIG6jMYKnM/hqdefault.jpg"
                    },
@@ -1343,9 +1408,20 @@
                        "channelId":  "UC-LO8VPdb2ZCENweVguDDHA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-11-28T05:57:36Z",
-                       "views":  727,
+                       "views":  732,
                        "likes":  23,
                        "thumbnail":  "https://i.ytimg.com/vi/gmWXw1FaTgk/hqdefault.jpg"
+                   },
+                   {
+                       "id":  "gV6lSqaVmTk",
+                       "url":  "https://www.youtube.com/shorts/gV6lSqaVmTk",
+                       "title":  "#nikamoiseeva «Окаянная» пресейв https://band.link/dcUeW",
+                       "channelId":  "UClRIVrM8SwxakMMWQ_rEvdA",
+                       "channelTitle":  "MSK239",
+                       "publishedAt":  "2026-12-05T06:27:33Z",
+                       "views":  0,
+                       "likes":  0,
+                       "thumbnail":  "https://i.ytimg.com/vi/gV6lSqaVmTk/hqdefault.jpg"
                    },
                    {
                        "id":  "gYMZuwt1YI4",
@@ -1354,7 +1430,7 @@
                        "channelId":  "UCXImmg9vRj-knL5EgeqTPeg",
                        "channelTitle":  "Anubis",
                        "publishedAt":  "2026-12-02T19:17:03Z",
-                       "views":  8,
+                       "views":  9,
                        "likes":  1,
                        "thumbnail":  "https://i.ytimg.com/vi/gYMZuwt1YI4/hqdefault.jpg"
                    },
@@ -1370,15 +1446,37 @@
                        "thumbnail":  "https://i.ytimg.com/vi/gzR5qvqSmx8/hqdefault.jpg"
                    },
                    {
+                       "id":  "HaqRe0WZU1M",
+                       "url":  "https://www.youtube.com/shorts/HaqRe0WZU1M",
+                       "title":  "Ника Моисеева - Окаянная @nikamoiseeva #никамоисеева #ника #авторскаяпесня #окаянная #народное",
+                       "channelId":  "UCxqfJ_LUXUhQaKcdCCth4xw",
+                       "channelTitle":  "Александр О",
+                       "publishedAt":  "2026-12-05T05:09:09Z",
+                       "views":  8,
+                       "likes":  1,
+                       "thumbnail":  "https://i.ytimg.com/vi/HaqRe0WZU1M/hqdefault.jpg"
+                   },
+                   {
                        "id":  "h-FlIsbhgtc",
                        "url":  "https://www.youtube.com/shorts/h-FlIsbhgtc",
                        "title":  "@nikamoiseeva #никамоисеева #окаянная #новыйрелиз",
                        "channelId":  "UCe8nCV2eQfOD0_OymrKhNtw",
                        "channelTitle":  "Michael",
                        "publishedAt":  "2026-11-29T15:23:55Z",
-                       "views":  322,
+                       "views":  323,
                        "likes":  4,
                        "thumbnail":  "https://i.ytimg.com/vi/h-FlIsbhgtc/hqdefault.jpg"
+                   },
+                   {
+                       "id":  "HW6nEIeRrbE",
+                       "url":  "https://www.youtube.com/shorts/HW6nEIeRrbE",
+                       "title":  "Ника Моисеева - Окаянная @nikamoiseeva #никамоисеева #ника #авторскаяпесня #окаянная #народное",
+                       "channelId":  "UCxqfJ_LUXUhQaKcdCCth4xw",
+                       "channelTitle":  "Александр О",
+                       "publishedAt":  "2026-12-05T05:07:24Z",
+                       "views":  2,
+                       "likes":  0,
+                       "thumbnail":  "https://i.ytimg.com/vi/HW6nEIeRrbE/hqdefault.jpg"
                    },
                    {
                        "id":  "I_CGORxAlkI",
@@ -1387,7 +1485,7 @@
                        "channelId":  "UCuaQlv1Zv9iXaKcp1VBH7Bg",
                        "channelTitle":  "michael shtibelman",
                        "publishedAt":  "2026-11-28T17:54:33Z",
-                       "views":  1221,
+                       "views":  1225,
                        "likes":  12,
                        "thumbnail":  "https://i.ytimg.com/vi/I_CGORxAlkI/hqdefault.jpg"
                    },
@@ -1398,7 +1496,7 @@
                        "channelId":  "UCqCy2cu2RYvnpVDvVZ46oTQ",
                        "channelTitle":  "Вероника Е",
                        "publishedAt":  "2026-12-02T17:11:08Z",
-                       "views":  18,
+                       "views":  19,
                        "likes":  4,
                        "thumbnail":  "https://i.ytimg.com/vi/ib9O3zZ7kG0/hqdefault.jpg"
                    },
@@ -1409,7 +1507,7 @@
                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
                        "channelTitle":  "Максим Авдошин",
                        "publishedAt":  "2026-12-04T13:14:50Z",
-                       "views":  616,
+                       "views":  1127,
                        "likes":  7,
                        "thumbnail":  "https://i.ytimg.com/vi/iC_TEBNz_eI/hqdefault.jpg"
                    },
@@ -1431,7 +1529,7 @@
                        "channelId":  "UCHSGOVGVfRvOczx11qzZ5Tw",
                        "channelTitle":  "🍓Никуля Егошева🍓",
                        "publishedAt":  "2026-11-29T14:23:35Z",
-                       "views":  663,
+                       "views":  664,
                        "likes":  23,
                        "thumbnail":  "https://i.ytimg.com/vi/iNi1V5RNoT4/hqdefault.jpg"
                    },
@@ -1445,6 +1543,17 @@
                        "views":  12,
                        "likes":  5,
                        "thumbnail":  "https://i.ytimg.com/vi/iOuCAc2dTWk/hqdefault.jpg"
+                   },
+                   {
+                       "id":  "IrjRJ7qVB_g",
+                       "url":  "https://www.youtube.com/shorts/IrjRJ7qVB_g",
+                       "title":  "Уже 217 пресейвов на новую песню в Яндекс Музыке! 🥹А соберём ещё 300? Очень верю в нас! #NewMusic",
+                       "channelId":  "UClRIVrM8SwxakMMWQ_rEvdA",
+                       "channelTitle":  "MSK239",
+                       "publishedAt":  "2026-12-04T11:20:17Z",
+                       "views":  14,
+                       "likes":  5,
+                       "thumbnail":  "https://i.ytimg.com/vi/IrjRJ7qVB_g/hqdefault.jpg"
                    },
                    {
                        "id":  "ivwBjAdayhY",
@@ -1475,9 +1584,20 @@
                        "channelId":  "UCXImmg9vRj-knL5EgeqTPeg",
                        "channelTitle":  "Anubis",
                        "publishedAt":  "2026-11-29T16:03:39Z",
-                       "views":  1221,
+                       "views":  1223,
                        "likes":  7,
                        "thumbnail":  "https://i.ytimg.com/vi/jdOSCoheWtQ/hqdefault.jpg"
+                   },
+                   {
+                       "id":  "jF3e3o9LZSU",
+                       "url":  "https://www.youtube.com/shorts/jF3e3o9LZSU",
+                       "title":  "#ника моисеева#окаянная#авторская песня#рек",
+                       "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
+                       "channelTitle":  "Максим Авдошин",
+                       "publishedAt":  "2026-12-05T05:03:15Z",
+                       "views":  4,
+                       "likes":  1,
+                       "thumbnail":  "https://i.ytimg.com/vi/jF3e3o9LZSU/hqdefault.jpg"
                    },
                    {
                        "id":  "Jj3la4eM1VU",
@@ -1486,7 +1606,7 @@
                        "channelId":  "UCe8nCV2eQfOD0_OymrKhNtw",
                        "channelTitle":  "Michael",
                        "publishedAt":  "2026-11-28T14:15:58Z",
-                       "views":  357,
+                       "views":  358,
                        "likes":  3,
                        "thumbnail":  "https://i.ytimg.com/vi/Jj3la4eM1VU/hqdefault.jpg"
                    },
@@ -1508,7 +1628,7 @@
                        "channelId":  "UCuaQlv1Zv9iXaKcp1VBH7Bg",
                        "channelTitle":  "michael shtibelman",
                        "publishedAt":  "2026-11-28T09:33:08Z",
-                       "views":  990,
+                       "views":  993,
                        "likes":  20,
                        "thumbnail":  "https://i.ytimg.com/vi/JogSaBgJkrc/hqdefault.jpg"
                    },
@@ -1519,9 +1639,20 @@
                        "channelId":  "UCqCy2cu2RYvnpVDvVZ46oTQ",
                        "channelTitle":  "Вероника Е",
                        "publishedAt":  "2026-12-02T14:26:27Z",
-                       "views":  21,
+                       "views":  22,
                        "likes":  3,
                        "thumbnail":  "https://i.ytimg.com/vi/Jr1q3yMEo74/hqdefault.jpg"
+                   },
+                   {
+                       "id":  "K0rAyYb_Y4o",
+                       "url":  "https://www.youtube.com/shorts/K0rAyYb_Y4o",
+                       "title":  "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
+                       "channelId":  "UCHSGOVGVfRvOczx11qzZ5Tw",
+                       "channelTitle":  "🍓Никуля Егошева🍓",
+                       "publishedAt":  "2026-12-04T15:18:14Z",
+                       "views":  67,
+                       "likes":  16,
+                       "thumbnail":  "https://i.ytimg.com/vi/K0rAyYb_Y4o/hqdefault.jpg"
                    },
                    {
                        "id":  "K0rqfyfmO30",
@@ -1530,7 +1661,7 @@
                        "channelId":  "UCxqfJ_LUXUhQaKcdCCth4xw",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-11-29T05:00:31Z",
-                       "views":  951,
+                       "views":  954,
                        "likes":  9,
                        "thumbnail":  "https://i.ytimg.com/vi/K0rqfyfmO30/hqdefault.jpg"
                    },
@@ -1541,7 +1672,7 @@
                        "channelId":  "UCDBymABVm4XkDakCPIE3RjA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-01T04:16:39Z",
-                       "views":  704,
+                       "views":  706,
                        "likes":  2,
                        "thumbnail":  "https://i.ytimg.com/vi/K1Kl_Dix4UY/hqdefault.jpg"
                    },
@@ -1552,7 +1683,7 @@
                        "channelId":  "UC-LO8VPdb2ZCENweVguDDHA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-11-29T04:44:18Z",
-                       "views":  1225,
+                       "views":  1229,
                        "likes":  21,
                        "thumbnail":  "https://i.ytimg.com/vi/K5YG1kjUVu0/hqdefault.jpg"
                    },
@@ -1563,7 +1694,7 @@
                        "channelId":  "UC-LO8VPdb2ZCENweVguDDHA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-02T18:11:31Z",
-                       "views":  129,
+                       "views":  137,
                        "likes":  18,
                        "thumbnail":  "https://i.ytimg.com/vi/KdS8D665SG8/hqdefault.jpg"
                    },
@@ -1574,7 +1705,7 @@
                        "channelId":  "UCH635X-DMwFLIwRZI3j3n3A",
                        "channelTitle":  "Dima Dima",
                        "publishedAt":  "2026-11-29T11:24:24Z",
-                       "views":  190,
+                       "views":  197,
                        "likes":  10,
                        "thumbnail":  "https://i.ytimg.com/vi/kEmrLR7XGxs/hqdefault.jpg"
                    },
@@ -1585,7 +1716,7 @@
                        "channelId":  "UC-LO8VPdb2ZCENweVguDDHA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-04T05:56:20Z",
-                       "views":  26,
+                       "views":  44,
                        "likes":  6,
                        "thumbnail":  "https://i.ytimg.com/vi/km10CLx80AA/hqdefault.jpg"
                    },
@@ -1596,8 +1727,8 @@
                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
                        "channelTitle":  "Максим Авдошин",
                        "publishedAt":  "2026-12-02T05:25:18Z",
-                       "views":  1183,
-                       "likes":  25,
+                       "views":  1186,
+                       "likes":  26,
                        "thumbnail":  "https://i.ytimg.com/vi/kOeIlkDWOL0/hqdefault.jpg"
                    },
                    {
@@ -1607,7 +1738,7 @@
                        "channelId":  "UCHSGOVGVfRvOczx11qzZ5Tw",
                        "channelTitle":  "🍓Никуля Егошева🍓",
                        "publishedAt":  "2026-12-01T15:18:01Z",
-                       "views":  985,
+                       "views":  988,
                        "likes":  20,
                        "thumbnail":  "https://i.ytimg.com/vi/KOUJn5-JLwQ/hqdefault.jpg"
                    },
@@ -1618,9 +1749,20 @@
                        "channelId":  "UClRIVrM8SwxakMMWQ_rEvdA",
                        "channelTitle":  "MSK239",
                        "publishedAt":  "2026-11-30T04:39:12Z",
-                       "views":  588,
+                       "views":  589,
                        "likes":  23,
                        "thumbnail":  "https://i.ytimg.com/vi/kPMrycgYEIY/hqdefault.jpg"
+                   },
+                   {
+                       "id":  "kUym30DYIjU",
+                       "url":  "https://www.youtube.com/shorts/kUym30DYIjU",
+                       "title":  "/nikamoiseevaa #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
+                       "channelId":  "UChEx_u7IICWOgqjAuR4gFUg",
+                       "channelTitle":  "Денис Хаязов+в",
+                       "publishedAt":  "2026-11-29T09:00:08Z",
+                       "views":  518,
+                       "likes":  10,
+                       "thumbnail":  "https://i.ytimg.com/vi/kUym30DYIjU/hqdefault.jpg"
                    },
                    {
                        "id":  "KW21_kckmq4",
@@ -1629,7 +1771,7 @@
                        "channelId":  "UCqCy2cu2RYvnpVDvVZ46oTQ",
                        "channelTitle":  "Вероника Е",
                        "publishedAt":  "2026-12-02T14:23:22Z",
-                       "views":  19,
+                       "views":  20,
                        "likes":  3,
                        "thumbnail":  "https://i.ytimg.com/vi/KW21_kckmq4/hqdefault.jpg"
                    },
@@ -1651,7 +1793,7 @@
                        "channelId":  "UCHSGOVGVfRvOczx11qzZ5Tw",
                        "channelTitle":  "🍓Никуля Егошева🍓",
                        "publishedAt":  "2026-11-27T17:14:35Z",
-                       "views":  541,
+                       "views":  542,
                        "likes":  16,
                        "thumbnail":  "https://i.ytimg.com/vi/l6ZaSZmeJP4/hqdefault.jpg"
                    },
@@ -1673,7 +1815,7 @@
                        "channelId":  "UCuaQlv1Zv9iXaKcp1VBH7Bg",
                        "channelTitle":  "michael shtibelman",
                        "publishedAt":  "2026-12-02T18:56:24Z",
-                       "views":  207,
+                       "views":  211,
                        "likes":  4,
                        "thumbnail":  "https://i.ytimg.com/vi/LOP4LJ608rI/hqdefault.jpg"
                    },
@@ -1684,7 +1826,7 @@
                        "channelId":  "UCe8nCV2eQfOD0_OymrKhNtw",
                        "channelTitle":  "Michael",
                        "publishedAt":  "2026-11-29T19:14:07Z",
-                       "views":  245,
+                       "views":  246,
                        "likes":  6,
                        "thumbnail":  "https://i.ytimg.com/vi/LuxzshSO7s8/hqdefault.jpg"
                    },
@@ -1695,7 +1837,7 @@
                        "channelId":  "UC-LO8VPdb2ZCENweVguDDHA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-11-27T17:38:46Z",
-                       "views":  501,
+                       "views":  505,
                        "likes":  17,
                        "thumbnail":  "https://i.ytimg.com/vi/lYUp75vLm6w/hqdefault.jpg"
                    },
@@ -1706,8 +1848,8 @@
                        "channelId":  "UClRIVrM8SwxakMMWQ_rEvdA",
                        "channelTitle":  "MSK239",
                        "publishedAt":  "2026-11-27T17:08:38Z",
-                       "views":  1043,
-                       "likes":  26,
+                       "views":  1045,
+                       "likes":  27,
                        "thumbnail":  "https://i.ytimg.com/vi/M7cGQqgqmr4/hqdefault.jpg"
                    },
                    {
@@ -1717,7 +1859,7 @@
                        "channelId":  "UCDBymABVm4XkDakCPIE3RjA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-11-30T04:00:14Z",
-                       "views":  773,
+                       "views":  777,
                        "likes":  9,
                        "thumbnail":  "https://i.ytimg.com/vi/mAEnr79MOlc/hqdefault.jpg"
                    },
@@ -1731,6 +1873,17 @@
                        "views":  1229,
                        "likes":  3,
                        "thumbnail":  "https://i.ytimg.com/vi/Mebzc-GvxQQ/hqdefault.jpg"
+                   },
+                   {
+                       "id":  "-mEY-oSHYQY",
+                       "url":  "https://www.youtube.com/shorts/-mEY-oSHYQY",
+                       "title":  "Ника Моисеева - Окаянная @nikamoiseeva #никамоисеева #ника #авторскаяпесня #окаянная #народное",
+                       "channelId":  "UCDBymABVm4XkDakCPIE3RjA",
+                       "channelTitle":  "Александр О",
+                       "publishedAt":  "2026-12-05T05:13:52Z",
+                       "views":  4,
+                       "likes":  0,
+                       "thumbnail":  "https://i.ytimg.com/vi/-mEY-oSHYQY/hqdefault.jpg"
                    },
                    {
                        "id":  "mhToIo8-sWY",
@@ -1750,7 +1903,7 @@
                        "channelId":  "UCDBymABVm4XkDakCPIE3RjA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-04T06:02:10Z",
-                       "views":  18,
+                       "views":  22,
                        "likes":  3,
                        "thumbnail":  "https://i.ytimg.com/vi/mIw7AOLz9rQ/hqdefault.jpg"
                    },
@@ -1761,8 +1914,8 @@
                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
                        "channelTitle":  "Максим Авдошин",
                        "publishedAt":  "2026-12-02T04:42:40Z",
-                       "views":  1414,
-                       "likes":  16,
+                       "views":  1441,
+                       "likes":  17,
                        "thumbnail":  "https://i.ytimg.com/vi/MQcAvZsHpkw/hqdefault.jpg"
                    },
                    {
@@ -1772,8 +1925,8 @@
                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
                        "channelTitle":  "Максим Авдошин",
                        "publishedAt":  "2026-12-04T13:49:03Z",
-                       "views":  1088,
-                       "likes":  26,
+                       "views":  1124,
+                       "likes":  27,
                        "thumbnail":  "https://i.ytimg.com/vi/mQMd2vXMht4/hqdefault.jpg"
                    },
                    {
@@ -1783,7 +1936,7 @@
                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
                        "channelTitle":  "Максим Авдошин",
                        "publishedAt":  "2026-12-02T15:51:19Z",
-                       "views":  108,
+                       "views":  111,
                        "likes":  4,
                        "thumbnail":  "https://i.ytimg.com/vi/mw1gkHuTdI0/hqdefault.jpg"
                    },
@@ -1794,7 +1947,7 @@
                        "channelId":  "UCDBymABVm4XkDakCPIE3RjA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-11-29T04:51:54Z",
-                       "views":  938,
+                       "views":  939,
                        "likes":  7,
                        "thumbnail":  "https://i.ytimg.com/vi/MWdmf9TZHlQ/hqdefault.jpg"
                    },
@@ -1816,7 +1969,7 @@
                        "channelId":  "UCxqfJ_LUXUhQaKcdCCth4xw",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-04T06:09:15Z",
-                       "views":  17,
+                       "views":  18,
                        "likes":  4,
                        "thumbnail":  "https://i.ytimg.com/vi/n1YsuA4uG_s/hqdefault.jpg"
                    },
@@ -1838,8 +1991,8 @@
                        "channelId":  "UClRIVrM8SwxakMMWQ_rEvdA",
                        "channelTitle":  "MSK239",
                        "publishedAt":  "2026-11-28T11:14:46Z",
-                       "views":  692,
-                       "likes":  28,
+                       "views":  693,
+                       "likes":  29,
                        "thumbnail":  "https://i.ytimg.com/vi/NcWlw9XyizU/hqdefault.jpg"
                    },
                    {
@@ -1849,9 +2002,20 @@
                        "channelId":  "UClRIVrM8SwxakMMWQ_rEvdA",
                        "channelTitle":  "MSK239",
                        "publishedAt":  "2026-12-02T11:04:58Z",
-                       "views":  515,
-                       "likes":  13,
+                       "views":  521,
+                       "likes":  14,
                        "thumbnail":  "https://i.ytimg.com/vi/Ni6mACF8q1o/hqdefault.jpg"
+                   },
+                   {
+                       "id":  "njv_hDbRkys",
+                       "url":  "https://www.youtube.com/shorts/njv_hDbRkys",
+                       "title":  "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
+                       "channelId":  "UCHSGOVGVfRvOczx11qzZ5Tw",
+                       "channelTitle":  "🍓Никуля Егошева🍓",
+                       "publishedAt":  "2026-12-04T14:30:40Z",
+                       "views":  43,
+                       "likes":  9,
+                       "thumbnail":  "https://i.ytimg.com/vi/njv_hDbRkys/hqdefault.jpg"
                    },
                    {
                        "id":  "NMc0l-G55Uo",
@@ -1860,8 +2024,8 @@
                        "channelId":  "UCh4JEUDwGaAPeilfqgAA-NQ",
                        "channelTitle":  "julia@21",
                        "publishedAt":  "2026-12-04T18:33:01Z",
-                       "views":  738,
-                       "likes":  4,
+                       "views":  1340,
+                       "likes":  9,
                        "thumbnail":  "https://i.ytimg.com/vi/NMc0l-G55Uo/hqdefault.jpg"
                    },
                    {
@@ -1871,7 +2035,7 @@
                        "channelId":  "UCxqfJ_LUXUhQaKcdCCth4xw",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-11-30T03:51:43Z",
-                       "views":  749,
+                       "views":  750,
                        "likes":  7,
                        "thumbnail":  "https://i.ytimg.com/vi/NmQ1r8LM348/hqdefault.jpg"
                    },
@@ -1882,7 +2046,7 @@
                        "channelId":  "UCxqfJ_LUXUhQaKcdCCth4xw",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-04T06:12:05Z",
-                       "views":  23,
+                       "views":  28,
                        "likes":  4,
                        "thumbnail":  "https://i.ytimg.com/vi/NvGm79tK4Io/hqdefault.jpg"
                    },
@@ -1896,6 +2060,17 @@
                        "views":  1321,
                        "likes":  16,
                        "thumbnail":  "https://i.ytimg.com/vi/o4de3kFXaAU/hqdefault.jpg"
+                   },
+                   {
+                       "id":  "oEumsgC0NXk",
+                       "url":  "https://www.youtube.com/shorts/oEumsgC0NXk",
+                       "title":  "Ника Моисеева - Окаянная @nikamoiseeva #никамоисеева #ника #авторскаяпесня #окаянная #народное",
+                       "channelId":  "UC-LO8VPdb2ZCENweVguDDHA",
+                       "channelTitle":  "Александр О",
+                       "publishedAt":  "2026-12-05T05:17:21Z",
+                       "views":  30,
+                       "likes":  4,
+                       "thumbnail":  "https://i.ytimg.com/vi/oEumsgC0NXk/hqdefault.jpg"
                    },
                    {
                        "id":  "Og1AcWlHA-c",
@@ -1926,7 +2101,7 @@
                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
                        "channelTitle":  "Максим Авдошин",
                        "publishedAt":  "2026-12-01T07:51:25Z",
-                       "views":  677,
+                       "views":  680,
                        "likes":  9,
                        "thumbnail":  "https://i.ytimg.com/vi/oy02uSvje3o/hqdefault.jpg"
                    },
@@ -1937,8 +2112,8 @@
                        "channelId":  "UClRIVrM8SwxakMMWQ_rEvdA",
                        "channelTitle":  "MSK239",
                        "publishedAt":  "2026-11-28T17:13:13Z",
-                       "views":  931,
-                       "likes":  12,
+                       "views":  933,
+                       "likes":  13,
                        "thumbnail":  "https://i.ytimg.com/vi/P6-vthKVrHY/hqdefault.jpg"
                    },
                    {
@@ -1948,8 +2123,8 @@
                        "channelId":  "UCuaQlv1Zv9iXaKcp1VBH7Bg",
                        "channelTitle":  "michael shtibelman",
                        "publishedAt":  "2026-12-04T11:12:04Z",
-                       "views":  239,
-                       "likes":  3,
+                       "views":  250,
+                       "likes":  4,
                        "thumbnail":  "https://i.ytimg.com/vi/pFKQfjcOupk/hqdefault.jpg"
                    },
                    {
@@ -1959,7 +2134,7 @@
                        "channelId":  "UCXImmg9vRj-knL5EgeqTPeg",
                        "channelTitle":  "Anubis",
                        "publishedAt":  "2026-12-02T19:28:42Z",
-                       "views":  13,
+                       "views":  14,
                        "likes":  1,
                        "thumbnail":  "https://i.ytimg.com/vi/Pilj9WTiekU/hqdefault.jpg"
                    },
@@ -1970,7 +2145,7 @@
                        "channelId":  "UCxqfJ_LUXUhQaKcdCCth4xw",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-02T06:14:26Z",
-                       "views":  23,
+                       "views":  24,
                        "likes":  3,
                        "thumbnail":  "https://i.ytimg.com/vi/PimfY-gDJsk/hqdefault.jpg"
                    },
@@ -1981,7 +2156,7 @@
                        "channelId":  "UCuaQlv1Zv9iXaKcp1VBH7Bg",
                        "channelTitle":  "michael shtibelman",
                        "publishedAt":  "2026-12-02T16:58:01Z",
-                       "views":  410,
+                       "views":  418,
                        "likes":  9,
                        "thumbnail":  "https://i.ytimg.com/vi/Pw6tUmzxdcs/hqdefault.jpg"
                    },
@@ -2003,7 +2178,7 @@
                        "channelId":  "UCHSGOVGVfRvOczx11qzZ5Tw",
                        "channelTitle":  "🍓Никуля Егошева🍓",
                        "publishedAt":  "2026-11-30T15:18:28Z",
-                       "views":  200,
+                       "views":  204,
                        "likes":  10,
                        "thumbnail":  "https://i.ytimg.com/vi/qFt0OCGgNG0/hqdefault.jpg"
                    },
@@ -2014,7 +2189,7 @@
                        "channelId":  "UCXImmg9vRj-knL5EgeqTPeg",
                        "channelTitle":  "Anubis",
                        "publishedAt":  "2026-11-29T16:22:57Z",
-                       "views":  1199,
+                       "views":  1197,
                        "likes":  5,
                        "thumbnail":  "https://i.ytimg.com/vi/qJTOB7Hysxc/hqdefault.jpg"
                    },
@@ -2025,7 +2200,7 @@
                        "channelId":  "UCDBymABVm4XkDakCPIE3RjA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-11-27T17:45:40Z",
-                       "views":  411,
+                       "views":  413,
                        "likes":  4,
                        "thumbnail":  "https://i.ytimg.com/vi/qKJvRpqXcd4/hqdefault.jpg"
                    },
@@ -2036,7 +2211,7 @@
                        "channelId":  "UClRIVrM8SwxakMMWQ_rEvdA",
                        "channelTitle":  "MSK239",
                        "publishedAt":  "2026-11-30T10:30:24Z",
-                       "views":  492,
+                       "views":  493,
                        "likes":  23,
                        "thumbnail":  "https://i.ytimg.com/vi/qw1ANgSpOT0/hqdefault.jpg"
                    },
@@ -2047,7 +2222,7 @@
                        "channelId":  "UCqCy2cu2RYvnpVDvVZ46oTQ",
                        "channelTitle":  "Вероника Е",
                        "publishedAt":  "2026-11-28T14:00:21Z",
-                       "views":  1030,
+                       "views":  1031,
                        "likes":  24,
                        "thumbnail":  "https://i.ytimg.com/vi/R2qcLWPtRq0/hqdefault.jpg"
                    },
@@ -2058,7 +2233,7 @@
                        "channelId":  "UCHSGOVGVfRvOczx11qzZ5Tw",
                        "channelTitle":  "🍓Никуля Егошева🍓",
                        "publishedAt":  "2026-11-27T17:19:11Z",
-                       "views":  1011,
+                       "views":  1012,
                        "likes":  17,
                        "thumbnail":  "https://i.ytimg.com/vi/rbdr0GTEcd8/hqdefault.jpg"
                    },
@@ -2080,7 +2255,7 @@
                        "channelId":  "UCx6AfpyM1lccIcGBACoTZ7A",
                        "channelTitle":  "Ks Bogrim",
                        "publishedAt":  "2026-12-01T15:35:04Z",
-                       "views":  564,
+                       "views":  565,
                        "likes":  5,
                        "thumbnail":  "https://i.ytimg.com/vi/rKEt0eLRT9k/hqdefault.jpg"
                    },
@@ -2091,7 +2266,7 @@
                        "channelId":  "UCxqfJ_LUXUhQaKcdCCth4xw",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-11-29T04:57:24Z",
-                       "views":  1169,
+                       "views":  1171,
                        "likes":  8,
                        "thumbnail":  "https://i.ytimg.com/vi/RKnGHisjGwQ/hqdefault.jpg"
                    },
@@ -2113,7 +2288,7 @@
                        "channelId":  "UCxqfJ_LUXUhQaKcdCCth4xw",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-02T06:13:24Z",
-                       "views":  161,
+                       "views":  162,
                        "likes":  5,
                        "thumbnail":  "https://i.ytimg.com/vi/rZpuSG-aJuk/hqdefault.jpg"
                    },
@@ -2124,7 +2299,7 @@
                        "channelId":  "UCDBymABVm4XkDakCPIE3RjA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-02T18:15:03Z",
-                       "views":  23,
+                       "views":  26,
                        "likes":  4,
                        "thumbnail":  "https://i.ytimg.com/vi/sA4bmLI5fzg/hqdefault.jpg"
                    },
@@ -2146,7 +2321,7 @@
                        "channelId":  "UCsUIn2CqRbF0_Aorq4S1bOg",
                        "channelTitle":  "Matilda",
                        "publishedAt":  "2026-11-30T13:58:54Z",
-                       "views":  433,
+                       "views":  434,
                        "likes":  2,
                        "thumbnail":  "https://i.ytimg.com/vi/sO2J5s52u-I/hqdefault.jpg"
                    },
@@ -2157,7 +2332,7 @@
                        "channelId":  "UCHSGOVGVfRvOczx11qzZ5Tw",
                        "channelTitle":  "🍓Никуля Егошева🍓",
                        "publishedAt":  "2026-12-02T14:10:54Z",
-                       "views":  58,
+                       "views":  59,
                        "likes":  10,
                        "thumbnail":  "https://i.ytimg.com/vi/SY3bsMAstps/hqdefault.jpg"
                    },
@@ -2168,8 +2343,8 @@
                        "channelId":  "UClRIVrM8SwxakMMWQ_rEvdA",
                        "channelTitle":  "MSK239",
                        "publishedAt":  "2026-12-03T06:50:45Z",
-                       "views":  51,
-                       "likes":  11,
+                       "views":  52,
+                       "likes":  12,
                        "thumbnail":  "https://i.ytimg.com/vi/t5KfWl0Dzq8/hqdefault.jpg"
                    },
                    {
@@ -2190,7 +2365,7 @@
                        "channelId":  "UC-LO8VPdb2ZCENweVguDDHA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-11-27T17:40:08Z",
-                       "views":  973,
+                       "views":  970,
                        "likes":  22,
                        "thumbnail":  "https://i.ytimg.com/vi/T7kZxxIQ8jc/hqdefault.jpg"
                    },
@@ -2201,7 +2376,7 @@
                        "channelId":  "UCuaQlv1Zv9iXaKcp1VBH7Bg",
                        "channelTitle":  "michael shtibelman",
                        "publishedAt":  "2026-12-02T20:43:54Z",
-                       "views":  1265,
+                       "views":  1269,
                        "likes":  14,
                        "thumbnail":  "https://i.ytimg.com/vi/tDD8jgyJPWk/hqdefault.jpg"
                    },
@@ -2212,7 +2387,7 @@
                        "channelId":  "UCuaQlv1Zv9iXaKcp1VBH7Bg",
                        "channelTitle":  "michael shtibelman",
                        "publishedAt":  "2026-11-30T15:35:33Z",
-                       "views":  1170,
+                       "views":  1171,
                        "likes":  17,
                        "thumbnail":  "https://i.ytimg.com/vi/tHizIg8vaO8/hqdefault.jpg"
                    },
@@ -2223,7 +2398,7 @@
                        "channelId":  "UCqCy2cu2RYvnpVDvVZ46oTQ",
                        "channelTitle":  "Вероника Е",
                        "publishedAt":  "2026-11-30T14:55:24Z",
-                       "views":  1067,
+                       "views":  1069,
                        "likes":  7,
                        "thumbnail":  "https://i.ytimg.com/vi/tlzOGoIsqkQ/hqdefault.jpg"
                    },
@@ -2234,8 +2409,8 @@
                        "channelId":  "UClRIVrM8SwxakMMWQ_rEvdA",
                        "channelTitle":  "MSK239",
                        "publishedAt":  "2026-12-01T06:34:02Z",
-                       "views":  579,
-                       "likes":  24,
+                       "views":  580,
+                       "likes":  23,
                        "thumbnail":  "https://i.ytimg.com/vi/T-mbsx33uMY/hqdefault.jpg"
                    },
                    {
@@ -2256,7 +2431,7 @@
                        "channelId":  "UCHSGOVGVfRvOczx11qzZ5Tw",
                        "channelTitle":  "🍓Никуля Егошева🍓",
                        "publishedAt":  "2026-11-30T15:03:08Z",
-                       "views":  385,
+                       "views":  386,
                        "likes":  17,
                        "thumbnail":  "https://i.ytimg.com/vi/TY5UQmS0ALA/hqdefault.jpg"
                    },
@@ -2289,7 +2464,7 @@
                        "channelId":  "UCxqfJ_LUXUhQaKcdCCth4xw",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-11-28T06:05:24Z",
-                       "views":  1084,
+                       "views":  1085,
                        "likes":  9,
                        "thumbnail":  "https://i.ytimg.com/vi/uR3Z3HJF4XE/hqdefault.jpg"
                    },
@@ -2300,7 +2475,7 @@
                        "channelId":  "UCHSGOVGVfRvOczx11qzZ5Tw",
                        "channelTitle":  "🍓Никуля Егошева🍓",
                        "publishedAt":  "2026-12-01T15:10:01Z",
-                       "views":  1113,
+                       "views":  1117,
                        "likes":  12,
                        "thumbnail":  "https://i.ytimg.com/vi/UuNdTbtzj78/hqdefault.jpg"
                    },
@@ -2311,8 +2486,8 @@
                        "channelId":  "UCh4JEUDwGaAPeilfqgAA-NQ",
                        "channelTitle":  "julia@21",
                        "publishedAt":  "2026-12-04T18:20:11Z",
-                       "views":  257,
-                       "likes":  0,
+                       "views":  284,
+                       "likes":  2,
                        "thumbnail":  "https://i.ytimg.com/vi/uXc_fawNRxI/hqdefault.jpg"
                    },
                    {
@@ -2333,7 +2508,7 @@
                        "channelId":  "UCXImmg9vRj-knL5EgeqTPeg",
                        "channelTitle":  "Anubis",
                        "publishedAt":  "2026-11-28T07:17:59Z",
-                       "views":  1199,
+                       "views":  1202,
                        "likes":  8,
                        "thumbnail":  "https://i.ytimg.com/vi/v6Ko-Czuhvo/hqdefault.jpg"
                    },
@@ -2355,7 +2530,7 @@
                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
                        "channelTitle":  "Максим Авдошин",
                        "publishedAt":  "2026-12-03T08:18:08Z",
-                       "views":  68,
+                       "views":  76,
                        "likes":  6,
                        "thumbnail":  "https://i.ytimg.com/vi/vIi4Ltwe18M/hqdefault.jpg"
                    },
@@ -2366,7 +2541,7 @@
                        "channelId":  "UCTwqpmDkCM5H90coD9_bMOQ",
                        "channelTitle":  "Галчонок из Балашихи",
                        "publishedAt":  "2026-11-27T20:30:40Z",
-                       "views":  1260,
+                       "views":  1266,
                        "likes":  15,
                        "thumbnail":  "https://i.ytimg.com/vi/vofGF16KuZI/hqdefault.jpg"
                    },
@@ -2377,7 +2552,7 @@
                        "channelId":  "UCxqfJ_LUXUhQaKcdCCth4xw",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-01T04:23:30Z",
-                       "views":  452,
+                       "views":  454,
                        "likes":  6,
                        "thumbnail":  "https://i.ytimg.com/vi/VQ9_xLAvmz8/hqdefault.jpg"
                    },
@@ -2388,7 +2563,7 @@
                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
                        "channelTitle":  "Максим Авдошин",
                        "publishedAt":  "2026-12-01T13:55:25Z",
-                       "views":  1223,
+                       "views":  1231,
                        "likes":  26,
                        "thumbnail":  "https://i.ytimg.com/vi/vRw3bvEdPIM/hqdefault.jpg"
                    },
@@ -2399,7 +2574,7 @@
                        "channelId":  "UCDBymABVm4XkDakCPIE3RjA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-11-28T06:01:52Z",
-                       "views":  1152,
+                       "views":  1154,
                        "likes":  15,
                        "thumbnail":  "https://i.ytimg.com/vi/vsc2DeiW1l8/hqdefault.jpg"
                    },
@@ -2410,7 +2585,7 @@
                        "channelId":  "UCXImmg9vRj-knL5EgeqTPeg",
                        "channelTitle":  "Anubis",
                        "publishedAt":  "2026-12-02T17:42:43Z",
-                       "views":  9,
+                       "views":  11,
                        "likes":  2,
                        "thumbnail":  "https://i.ytimg.com/vi/VyrD1nZ4DsA/hqdefault.jpg"
                    },
@@ -2421,7 +2596,7 @@
                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
                        "channelTitle":  "Максим Авдошин",
                        "publishedAt":  "2026-12-02T09:03:04Z",
-                       "views":  202,
+                       "views":  205,
                        "likes":  7,
                        "thumbnail":  "https://i.ytimg.com/vi/w5H2VA8ClFU/hqdefault.jpg"
                    },
@@ -2432,7 +2607,7 @@
                        "channelId":  "UCxqfJ_LUXUhQaKcdCCth4xw",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-11-30T03:53:42Z",
-                       "views":  468,
+                       "views":  469,
                        "likes":  6,
                        "thumbnail":  "https://i.ytimg.com/vi/wdgYu73kTAE/hqdefault.jpg"
                    },
@@ -2443,7 +2618,7 @@
                        "channelId":  "UCxqfJ_LUXUhQaKcdCCth4xw",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-12-02T18:22:23Z",
-                       "views":  15,
+                       "views":  16,
                        "likes":  6,
                        "thumbnail":  "https://i.ytimg.com/vi/WntLGT-rtDk/hqdefault.jpg"
                    },
@@ -2454,7 +2629,7 @@
                        "channelId":  "UCXImmg9vRj-knL5EgeqTPeg",
                        "channelTitle":  "Anubis",
                        "publishedAt":  "2026-12-02T17:34:17Z",
-                       "views":  14,
+                       "views":  15,
                        "likes":  1,
                        "thumbnail":  "https://i.ytimg.com/vi/WvF4dLFchd4/hqdefault.jpg"
                    },
@@ -2465,9 +2640,20 @@
                        "channelId":  "UCqCy2cu2RYvnpVDvVZ46oTQ",
                        "channelTitle":  "Вероника Е",
                        "publishedAt":  "2026-12-02T14:19:02Z",
-                       "views":  20,
+                       "views":  21,
                        "likes":  4,
                        "thumbnail":  "https://i.ytimg.com/vi/wxo4m0wC_OM/hqdefault.jpg"
+                   },
+                   {
+                       "id":  "xMeEXkECH0k",
+                       "url":  "https://www.youtube.com/shorts/xMeEXkECH0k",
+                       "title":  "@nikamoiseeva #никамоисеева #окаянная",
+                       "channelId":  "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+                       "channelTitle":  "michael shtibelman",
+                       "publishedAt":  "2026-12-05T07:15:37Z",
+                       "views":  1,
+                       "likes":  1,
+                       "thumbnail":  "https://i.ytimg.com/vi/xMeEXkECH0k/hqdefault.jpg"
                    },
                    {
                        "id":  "xT8suVHviSI",
@@ -2476,7 +2662,7 @@
                        "channelId":  "UCXImmg9vRj-knL5EgeqTPeg",
                        "channelTitle":  "Anubis",
                        "publishedAt":  "2026-11-29T16:16:55Z",
-                       "views":  1223,
+                       "views":  1224,
                        "likes":  7,
                        "thumbnail":  "https://i.ytimg.com/vi/xT8suVHviSI/hqdefault.jpg"
                    },
@@ -2514,6 +2700,17 @@
                        "thumbnail":  "https://i.ytimg.com/vi/y0AC0u0jWz8/hqdefault.jpg"
                    },
                    {
+                       "id":  "y8W6CJot7Dc",
+                       "url":  "https://www.youtube.com/shorts/y8W6CJot7Dc",
+                       "title":  "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
+                       "channelId":  "UCqCy2cu2RYvnpVDvVZ46oTQ",
+                       "channelTitle":  "Вероника Е",
+                       "publishedAt":  "2026-12-04T14:42:25Z",
+                       "views":  3,
+                       "likes":  2,
+                       "thumbnail":  "https://i.ytimg.com/vi/y8W6CJot7Dc/hqdefault.jpg"
+                   },
+                   {
                        "id":  "Yv66ll328B0",
                        "url":  "https://www.youtube.com/shorts/Yv66ll328B0",
                        "title":  "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
@@ -2531,7 +2728,7 @@
                        "channelId":  "UCsUIn2CqRbF0_Aorq4S1bOg",
                        "channelTitle":  "Matilda",
                        "publishedAt":  "2026-11-28T15:03:25Z",
-                       "views":  2095,
+                       "views":  2097,
                        "likes":  12,
                        "thumbnail":  "https://i.ytimg.com/vi/yzBiCucQ8ZE/hqdefault.jpg"
                    },
@@ -2542,8 +2739,8 @@
                        "channelId":  "UCHSGOVGVfRvOczx11qzZ5Tw",
                        "channelTitle":  "🍓Никуля Егошева🍓",
                        "publishedAt":  "2026-12-03T16:03:30Z",
-                       "views":  67,
-                       "likes":  17,
+                       "views":  70,
+                       "likes":  18,
                        "thumbnail":  "https://i.ytimg.com/vi/z1aiZMpk8NM/hqdefault.jpg"
                    },
                    {
@@ -2553,8 +2750,8 @@
                        "channelId":  "UClRIVrM8SwxakMMWQ_rEvdA",
                        "channelTitle":  "MSK239",
                        "publishedAt":  "2026-12-03T15:57:27Z",
-                       "views":  50,
-                       "likes":  9,
+                       "views":  56,
+                       "likes":  10,
                        "thumbnail":  "https://i.ytimg.com/vi/Z1XoPp8RBVY/hqdefault.jpg"
                    },
                    {
@@ -2564,7 +2761,7 @@
                        "channelId":  "UCuaQlv1Zv9iXaKcp1VBH7Bg",
                        "channelTitle":  "michael shtibelman",
                        "publishedAt":  "2026-11-30T09:35:14Z",
-                       "views":  960,
+                       "views":  961,
                        "likes":  12,
                        "thumbnail":  "https://i.ytimg.com/vi/zb9hFgZ0rXo/hqdefault.jpg"
                    },
@@ -2575,9 +2772,20 @@
                        "channelId":  "UCx6AfpyM1lccIcGBACoTZ7A",
                        "channelTitle":  "Ks Bogrim",
                        "publishedAt":  "2026-12-02T07:42:26Z",
-                       "views":  1231,
+                       "views":  1233,
                        "likes":  11,
                        "thumbnail":  "https://i.ytimg.com/vi/ZCUcduw4baA/hqdefault.jpg"
+                   },
+                   {
+                       "id":  "zGqm7HeQ2_Q",
+                       "url":  "https://www.youtube.com/shorts/zGqm7HeQ2_Q",
+                       "title":  "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
+                       "channelId":  "UCqCy2cu2RYvnpVDvVZ46oTQ",
+                       "channelTitle":  "Вероника Е",
+                       "publishedAt":  "2026-12-04T15:22:02Z",
+                       "views":  3,
+                       "likes":  1,
+                       "thumbnail":  "https://i.ytimg.com/vi/zGqm7HeQ2_Q/hqdefault.jpg"
                    },
                    {
                        "id":  "zPifUdVTP24",
@@ -2586,8 +2794,8 @@
                        "channelId":  "UC-LO8VPdb2ZCENweVguDDHA",
                        "channelTitle":  "Александр О",
                        "publishedAt":  "2026-11-29T04:46:58Z",
-                       "views":  1129,
-                       "likes":  15,
+                       "views":  1130,
+                       "likes":  14,
                        "thumbnail":  "https://i.ytimg.com/vi/zPifUdVTP24/hqdefault.jpg"
                    },
                    {
@@ -2597,7 +2805,7 @@
                        "channelId":  "UCHSGOVGVfRvOczx11qzZ5Tw",
                        "channelTitle":  "🍓Никуля Егошева🍓",
                        "publishedAt":  "2026-12-03T16:06:35Z",
-                       "views":  32,
+                       "views":  40,
                        "likes":  7,
                        "thumbnail":  "https://i.ytimg.com/vi/ZvmZqBLgD1Q/hqdefault.jpg"
                    }

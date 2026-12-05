@@ -39,7 +39,10 @@
     "OhFcMdEj9uI",
     "-TJpPheSgrc",
     "TSbaXgcfUXg",
-    "UdnUcOM0Lpg"
+    "UdnUcOM0Lpg",
+    "lkiaRY7w3tA",
+    "MftW4xNNYVc",
+    "YSoL5tNhzt4"
   ],
   "classifications": {
     "9Qaak4dbv_U": {
@@ -137,6 +140,15 @@
     },
     "UdnUcOM0Lpg": {
       "category": "talk"
+    },
+    "lkiaRY7w3tA": {
+      "category": "cover"
+    },
+    "MftW4xNNYVc": {
+      "category": "cover"
+    },
+    "YSoL5tNhzt4": {
+      "category": "cover"
     }
   },
   "categoryRules": [
