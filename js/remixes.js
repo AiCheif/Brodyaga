@@ -53,10 +53,10 @@
       if(requested&&!root.hidden){const target=document.getElementById('research-'+requested);if(target)target.scrollIntoView({block:'start'});}
     }catch{window.RemixUX?.event('remix_load_error',{error_area:'research'});if(root.contains(status))status.textContent='Не удалось загрузить записки. Попробуйте открыть вкладку снова.';else if(!root.querySelector('.rank-research-list'))root.append(el('p','rank-empty','Не удалось загрузить записки.'));}
   }
-  function renderAnalysis(videos,authors,snapshots,updatedAt,projectId){
+  function renderAnalysis(videos,authors,snapshots,updatedAt,projectId,initialSection,onSection){
     const root=$('rank-analysis-section');root.replaceChildren();
     root.append(el('h2','','Аналитика проекта'));
-    if(!Number.isFinite(Date.parse(updatedAt))||!videos.some(v=>Number.isFinite(v.views))){root.append(el('p','rank-empty','Для анализа пока недостаточно статистики.'));return;}
+    if(!Number.isFinite(Date.parse(updatedAt))||!videos.some(v=>Number.isFinite(v.views))){const empty=()=>el('p','rank-empty','Для анализа пока недостаточно статистики.');return window.RemixAnalysisLayout.create(root,{operational:[empty()],cohort:[empty()],experimental:[empty()]},initialSection,onSection);}
     const a=remixAnalysis.analyze(videos,authors,snapshots,updatedAt),b=a.buckets;
     const panel=(title,desc)=>{const box=el('section','rank-analysis-panel');box.append(el('h3','',title));if(desc)box.append(el('p','rank-analysis-note',desc));root.append(box);return box;};
     const table=(box,headers,rows)=>{const wrap=el('div','rank-history-table-wrap'),t=el('table',`rank-analysis-table${headers.length>3?' rank-analysis-responsive':''}`),head=el('thead'),hr=el('tr');for(const h of headers){const th=el('th','',h);th.scope='col';hr.append(th);}head.append(hr);t.append(head);const body=el('tbody');for(const values of rows){const row=el('tr');values.forEach((v,i)=>{const td=el('td');td.dataset.label=headers[i];const mobileLabel=el('span','rank-cell-label',headers[i]);mobileLabel.setAttribute('aria-hidden','true');const content=el('span','rank-cell-value');if(v instanceof Node)content.append(v);else content.textContent=v??'—';td.append(mobileLabel,content);row.append(td);});body.append(row);}t.append(body);wrap.append(t);box.append(wrap);};
@@ -139,12 +139,13 @@
     const frequency=panel('Частота публикаций','Частота — число известных роликов одного автора за завершённый московский день. Просмотры каждого ролика измерены через 24 часа. Суммарный результат дня рассчитывается только при наличии замеров всех его роликов.');
     table(frequency,['Роликов в день','Авторо-дней','Измерено / роликов','Медиана ролика','Доля 1 000+','Полных дней','Медиана суммы за день'],pub.frequency.map(d=>[d.label,fmt(d.days),`${fmt(d.measured)} / ${fmt(d.count)}`,fmt(d.median),rate(d),fmt(d.completeDays),fmt(d.medianDay)]));
     frequency.append(el('p','rank-analysis-note','Это наблюдаемая связь, а не доказательство влияния частоты на охваты. Для надёжного сравнения нужно больше замеров и сопоставимые авторы.'));
-    const auth=panel('Эффективность авторов','Авторы объединены по настроенным группам каналов. Медиана помогает сравнивать типичный результат без влияния отдельных хитов.');
-    table(auth,['Автор','Роликов','Просмотры','Среднее','Медиана','1 000+','Новых / просмотры'],a.authorRows.map(d=>[d.name,fmt(d.count),fmt(d.views),fmt(d.average==null?null:Math.round(d.average)),fmt(d.median),fmt(d.hits),`${fmt(d.newCount)} / ${fmt(d.newViews)}`]));
+    const auth=panel('Контекст по авторам','Авторы отсортированы по алфавиту и объединены по настроенным группам каналов. Данные нужны для учёта различий состава публикаций, а не для соревнования авторов. Накопленные просмотры зависят в том числе от возраста и числа роликов.');
+    table(auth,['Автор','Роликов','Просмотры','Среднее','Медиана','1 000+','Новых / просмотры'],[...a.authorRows].sort((a,b)=>a.name.localeCompare(b.name,'ru')).map(d=>[d.name,fmt(d.count),fmt(d.views),fmt(d.average==null?null:Math.round(d.average)),fmt(d.median),fmt(d.hits),`${fmt(d.newCount)} / ${fmt(d.newViews)}`]));
     const milestone=panel('Первые 1 000 просмотров','Время до первого сохранённого замера с 1 000+ просмотров. Фактическое достижение могло быть раньше.');
     if(a.milestones.length)table(milestone,['Ролик','Автор','Не позднее','Просмотры'],a.milestones.slice(0,10).map(d=>[link(videoURL(d.id),d.title||'Shorts','rank-analysis-link'),d.author,`${d.hours.toLocaleString('ru-RU',{maximumFractionDigits:1})} ч`,fmt(d.views)]));else milestone.append(el('p','rank-empty','Пока нет подходящих замеров.'));
     const revived=panel('Старые ролики продолжают расти','Лидеры прироста среди роликов старше суток с сопоставимым замером.');
     if(a.revived.length)table(revived,['Ролик','Автор','Просмотры','Прирост'],a.revived.map(v=>[link(videoURL(v.id),v.title||'Shorts','rank-analysis-link'),v.authorName||v.channelTitle,fmt(v.views),change(v.views24h)]));else revived.append(el('p','rank-empty','Пока нет подходящих замеров.'));
+    return window.RemixAnalysisLayout.create(root,{operational:[overview,daily,flow,timeline,revived,bursts],cohort:[cohort,shifts,age,speed,life,distribution,milestone],experimental:[titles,timing,frequency,auth]},initialSection,onSection);
   }
   function showHistory(video){
     window.RemixUX?.event('remix_history_open',{video_id:video.id});
@@ -272,7 +273,7 @@
       const stale=Number.isFinite(updated)&&Date.now()-updated>86400000;
       $('rank-updated').textContent=Number.isFinite(updated)?`Статистика на ${dateTime(data.updatedAt)}`:'Статистика пока отсутствует.';
       $('rank-freshness').hidden=!stale;
-      let mode='new',page=1;
+      let mode='new',page=1,analysisSection=window.RemixAnalysisLayout.normalize(new URLSearchParams(location.search).get('analysis'));
       const eventTab=el('button','outline','События');eventTab.id='rank-mode-events';eventTab.setAttribute('aria-pressed','false');$('rank-mode-analysis').before(eventTab);
       const journalTab=el('button','outline','Журнал');journalTab.id='rank-mode-journal';journalTab.setAttribute('aria-pressed','false');$('rank-mode-research').before(journalTab);await window.RemixJournal.load();
       const videoOptions=[['views','По всем просмотрам'],['views24h','За 24 часа'],['views7d','За 7 дней'],['viewsPerDay','В среднем за сутки'],['likes','По лайкам'],['likeRate','По доле лайков']];
@@ -294,7 +295,7 @@
         mode=next;page=1;$('rank-search').value='';
         window.RemixUX?.section(mode);
         document.querySelector('.rank-section').dataset.mode=mode;
-        for(const a of $('rank-projects').querySelectorAll('a')){const url=new URL(a.href);if(mode!=='new')url.searchParams.set('mode',mode);else url.searchParams.delete('mode');a.href=url.href;}
+        const updateProjectLinks=()=>{for(const a of $('rank-projects').querySelectorAll('a')){const url=new URL(a.href);if(mode!=='new')url.searchParams.set('mode',mode);else url.searchParams.delete('mode');a.href=window.RemixAnalysisLayout.applyRoute(url,mode,analysisSection).href;}};updateProjectLinks();
         $('rank-pending-section').hidden=mode!=='new'||!pending.length;
         $('rank-category-control').hidden=mode!=='videos'||!project.categories;
         for(const key of ['new','authors','videos','events','analysis','journal','research','classify'])$('rank-mode-'+key).setAttribute('aria-pressed',String(key===mode));
@@ -311,7 +312,7 @@
         if(mode==='research'){renderResearch(project).then(()=>{if(scrolled&&mode==='research'&&!new URLSearchParams(location.search).has('note'))scrollToMode();});return;}
         if(mode==='events'){window.RemixEvents.render($('rank-events-section'),videos,authors,snapshots,data.updatedAt,showHistory);return;}
         if(mode==='journal'){window.RemixJournal.render($('rank-journal-section'),project);return;}
-        if(mode==='analysis'){renderAnalysis(videos,authors,snapshots,data.updatedAt,project.id);const preview=el('section','rank-analysis-panel rank-events-preview');$('rank-analysis-section').children[1]?.after(preview);window.RemixEvents.render(preview,videos,authors,snapshots,data.updatedAt,showHistory,true,()=>eventTab.click());window.RemixClassify.appendAnalysis($('rank-analysis-section'),videos,snapshots,data.updatedAt,project.id);return;}
+        if(mode==='analysis'){const layout=renderAnalysis(videos,authors,snapshots,data.updatedAt,project.id,analysisSection,(id)=>{analysisSection=id;const url=window.RemixAnalysisLayout.applyRoute(location.href,'analysis',id);history.replaceState(null,'',url);updateProjectLinks();window.RemixUX?.event('remix_analysis_section',{analysis_section:id});});const preview=el('section','rank-analysis-panel rank-events-preview'),operational=layout.groups.operational;operational.children[1]?.after(preview);window.RemixEvents.render(preview,videos,authors,snapshots,data.updatedAt,showHistory,true,()=>eventTab.click());const experimental=layout.groups.experimental;window.RemixClassify.appendAnalysis(experimental,videos,snapshots,data.updatedAt,project.id);const formatPanel=experimental.lastElementChild;if(formatPanel)experimental.children[0]?.after(formatPanel);return;}
         if(mode==='new'){if(!newest.length)$('rank-new-list').replaceChildren(el('p','rank-empty',videos.length?'Новые ролики не найдены':'Пока здесь нет роликов. Совсем скоро появятся ваши видео под эту песню!'));return;}
         $('rank-heading').textContent=mode==='authors'?'Авторы':'Рейтинг роликов';
         $('rank-description').textContent=mode==='authors'?'Авторы расположены по алфавиту. Сортировка меняет порядок роликов внутри каждого автора.':'Ролики без данных за выбранный период находятся в конце списка.';
@@ -343,7 +344,7 @@
         $('rank-count').textContent=`Авторов: ${rows.length} из ${authors.length}`;$('rank-count').dataset.results=rows.length;
       }
       $('rank-category').addEventListener('change',()=>{page=1;render();window.RemixUX?.event('remix_filter',{filter_value:$('rank-category').value||'all',result_count:Number($('rank-count').dataset.results)});});$('rank-sort').addEventListener('change',()=>{page=1;render();window.RemixUX?.event('remix_sort',{sort_order:$('rank-sort').value});});$('rank-search').addEventListener('input',()=>{page=1;render();if($('rank-search').value.trim())window.RemixUX?.search(Number($('rank-count').dataset.results));else window.RemixUX?.cancelSearch();});
-      const modes=['new','authors','videos','events','analysis','journal','research','classify'];for(const key of modes)$('rank-mode-'+key).addEventListener('click',()=>{const url=new URL(location.href);url.searchParams.delete('note');url.searchParams.delete('date');if(key==='new')url.searchParams.delete('mode');else url.searchParams.set('mode',key);history.replaceState(null,'',url);switchMode(key);});const initial=new URLSearchParams(location.search).get('mode');switchMode(modes.includes(initial)?initial:'new');
+      const modes=['new','authors','videos','events','analysis','journal','research','classify'];for(const key of modes)$('rank-mode-'+key).addEventListener('click',()=>{const url=new URL(location.href);url.searchParams.delete('note');url.searchParams.delete('date');if(key==='new')url.searchParams.delete('mode');else url.searchParams.set('mode',key);history.replaceState(null,'',window.RemixAnalysisLayout.applyRoute(url,key,analysisSection));switchMode(key);});const initial=new URLSearchParams(location.search).get('mode');switchMode(modes.includes(initial)?initial:'new');
     }catch{ const error=$('rank-load-error');error.textContent='Не удалось загрузить рейтинг. Обновите страницу.';error.hidden=false;$('rank-count').textContent=error.textContent;window.RemixUX?.event('remix_load_error',{error_area:'ranking'}); }
   }
   init();

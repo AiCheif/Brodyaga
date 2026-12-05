@@ -84,7 +84,7 @@
   }
   async function appendAnalysis(root,videos,snapshots,updatedAt,projectId){
     const box=el('section','rank-analysis-panel');box.append(el('h3','','Эффективность форматов'));root.append(box);const [records,fixed]=await Promise.all([load(),loadSample(projectId)]);if(!root.contains(box))return;
-    const classified=videos.filter(v=>records[v.id]);if(!classified.length){box.append(el('p','rank-analysis-note','Разметьте ролики во вкладке «Разметка». Здесь появится сравнение форматов и творческих признаков.'));return;}
+    const classified=videos.filter(v=>records[v.id]),startLink=el('a','outline rank-formats-link',classified.length?'Продолжить разметку →':'Начать разметку →');startLink.href=`remixes.html?song=${encodeURIComponent(projectId)}&mode=classify`;if(!classified.length){box.append(el('p','rank-analysis-note','Разметьте ролики во вкладке «Разметка». Здесь появится сравнение форматов и творческих признаков.'),startLink);return;}
     const controls=el('div','rank-classify-toolbar'),fieldSelect=el('select'),ageSelect=el('select'),poolSelect=el('select');
     const add=(node,label,choices,selected)=>{const wrapper=el('label','rank-classify-control');wrapper.append(el('span','',label),node);for(const [value,text] of Object.entries(choices)){const option=el('option','',text);option.value=value;node.append(option);}node.value=selected;controls.append(wrapper);};
     add(fieldSelect,'Признак',Object.fromEntries(Object.entries(fields).map(([k,f])=>[k,f.label.replace(' (можно несколько)','')])),'format');
@@ -96,7 +96,7 @@
     function draw(){data.replaceChildren();const sample=samples.find(d=>d.age===Number(ageSelect.value)),group=classified.filter(v=>poolSelect.value==='all'||(poolSelect.value==='sample'?primary:extra).has(v.id)),field=fields[fieldSelect.value],rows=[];for(const [code,label] of Object.entries(field.options)){const subset=group.filter(v=>field.multi?records[v.id][fieldSelect.value].includes(code):records[v.id][fieldSelect.value]===code);if(!subset.length)continue;const eligible=subset.filter(v=>Number.isFinite(Date.parse(v.publishedAt))&&end-Date.parse(v.publishedAt)>=sample.age*3600000),views=eligible.filter(v=>sample.values.has(v.id)).map(v=>sample.values.get(v.id)),likes=eligible.filter(v=>sample.likeObservations.has(v.id)).map(v=>sample.likeObservations.get(v.id).likes);rows.push({label,count:subset.length,eligible:eligible.length,measured:views.length,median:median(views),likesMeasured:likes.length,medianLikes:median(likes)});}rows.sort((a,b)=>b.count-a.count);
       if(!rows.length){data.append(el('p','rank-empty','Для выбранного возраста пока нет размеченных роликов.'));return;}
       for(const row of rows){const item=el('div','rank-classify-comparison');item.append(el('strong','',row.label));for(const [label,value] of [['Роликов',fmt(row.count)],['Замеры просмотров',`${fmt(row.measured)} / ${fmt(row.eligible)}`],['Медиана просмотров',fmt(row.median)],['Медиана лайков (замеров)',`${fmt(row.medianLikes)} (${fmt(row.likesMeasured)})`]]){const cell=el('div');cell.append(el('small','',label),el('b','',value));item.append(cell);}data.append(item);}
-    }fieldSelect.onchange=ageSelect.onchange=poolSelect.onchange=draw;draw();
+    }fieldSelect.onchange=ageSelect.onchange=poolSelect.onchange=draw;draw();box.append(startLink);
   }
   window.RemixClassify={render,load,fields,queue,appendAnalysis};
 })();
