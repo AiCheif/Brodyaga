@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const id = 'G-BCEL40JP3T';
-  const key = document.getElementById('rank-mode-new') ? 'brodyaga-remix-analytics-consent' : 'brodyaga-analytics-consent';
+  const key = 'brodyaga-site-analytics-consent-v1';
   const local = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
   const debug = local && new URLSearchParams(location.search).get('analyticsDebug') === '1';
   const supported = !local || debug;
@@ -43,21 +43,37 @@
   }
   function choice(value) {
     try { localStorage.setItem(key, value); } catch {}
+    applyChoice(value);
+  }
+  function applyChoice(value) {
     if (value === 'yes') enable();
-    else { enabled = false; listened = 0; window['ga-disable-' + id] = true; }
-    panel.hidden = true;
+    else { enabled = false; listened = 0; started = false; previousTime = null; window['ga-disable-' + id] = true; }
+    panel.hidden = value === 'yes' || value === 'no';
     settings.hidden = false;
     window.dispatchEvent(new CustomEvent('brodyaga:analytics-consent', {detail: {enabled}}));
   }
   if (supported) {
     let saved;
-    try { saved = localStorage.getItem(key); } catch {}
-    if (saved === 'yes') enable();
-    panel.hidden = saved === 'yes' || saved === 'no';
-    settings.hidden = false;
-    settings.onclick = () => { panel.hidden = !panel.hidden; if(!panel.hidden)panel.scrollIntoView({block:'center'}); };
+    try {
+      saved = localStorage.getItem(key);
+      if(saved!=='yes'&&saved!=='no'){
+        const audioChoice=localStorage.getItem('brodyaga-analytics-consent'),remixChoice=localStorage.getItem('brodyaga-remix-analytics-consent');
+        // Never extend a consent given to just one page to the other page.
+        saved=audioChoice==='no'||remixChoice==='no'?'no':audioChoice==='yes'&&remixChoice==='yes'?'yes':null;
+        if(saved)localStorage.setItem(key,saved);
+      }
+    } catch {}
+    applyChoice(saved);
+    settings.onclick = () => { panel.hidden = !panel.hidden; if(!panel.hidden)document.getElementById('analytics-allow')?.focus(); };
     document.getElementById('analytics-allow').onclick = () => choice('yes');
     document.getElementById('analytics-deny').onclick = () => choice('no');
+    window.addEventListener('storage',event=>{if(event.key===key||event.key===null)applyChoice(event.key===key?event.newValue:null);});
+    const dock=document.getElementById('audio-dock');
+    if(dock){
+      const measure=()=>{const rect=dock.getBoundingClientRect();const offset=!dock.hidden&&!dock.classList.contains('is-expanded')?Math.max(0,innerHeight-rect.top+8):0;document.documentElement.style.setProperty('--brodyaga-consent-dock-offset',`${offset}px`);};
+      if(typeof ResizeObserver==='function')new ResizeObserver(measure).observe(dock);
+      window.addEventListener('resize',measure);measure();
+    }
   }
   audio?.addEventListener('playing', () => {
     previousTime = audio.currentTime;
