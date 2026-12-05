@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="css/site-fonts.css?v=2">
   <link rel="stylesheet" href="css/site-themes.css">
   <link rel="stylesheet" href="css/site-common.css?v=12">
-  <link rel="stylesheet" href="css/remixes.css?v=3">
+  <link rel="stylesheet" href="css/remixes.css?v=4">
 </head>
 <body>
 <main class="wrap shorts-page">
@@ -24,7 +24,8 @@
 <div><strong id="rank-videos">-</strong><span>Shorts</span></div><div><strong id="rank-authors">-</strong><span>Авторов</span></div><div><strong id="rank-views">-</strong><span>Просмотров</span></div><div><strong id="rank-best">-</strong><span id="rank-best-label">Лучший ролик</span><a id="rank-best-link" target="_blank" rel="noopener noreferrer" hidden>Лучший ролик</a></div>
 </div>
 <details class="rank-metric-help"><summary>Как считаются просмотры?</summary><p>Всего — просмотры с публикации. За 24 часа и за 7 дней — прирост к указанной дате сбора статистики. Для более новых роликов — все просмотры с публикации. Знак ≈ означает, что использован снимок, близкий к началу периода (до 2 часов для суток и до 12 часов для недели). Если подходящего снимка нет, показывается «Нет данных». В среднем за сутки — все просмотры, делённые на возраст ролика в днях (минимум одни сутки).</p></details>
-<div class="rank-mode" aria-label="Вид рейтинга"><button class="outline" id="rank-mode-new" aria-pressed="true">Новые</button><button class="outline" id="rank-mode-authors" aria-pressed="false">Авторы</button><button class="outline" id="rank-mode-videos" aria-pressed="false">Ролики</button></div>
+<div class="rank-mode" aria-label="Вид рейтинга"><button class="outline" id="rank-mode-new" aria-pressed="true">Новые</button><button class="outline" id="rank-mode-authors" aria-pressed="false">Авторы</button><button class="outline" id="rank-mode-videos" aria-pressed="false">Ролики</button><button class="outline" id="rank-mode-analysis" aria-pressed="false">Аналитика</button></div>
+<section id="rank-analysis-section" class="rank-analysis" hidden></section>
 <section id="rank-new-section" class="rank-new-section" hidden><h2>Новые ролики</h2><div id="rank-new-list" class="rank-clips"></div></section>
   <section id="rank-pending-section" class="rank-new-section" hidden><h2>Ожидают статистику</h2><p>Ролики добавлены в отслеживание. Просмотры пока не включены в общий итог.</p><div id="rank-pending-list" class="rank-clips"></div></section>
 <div id="rank-catalog-section" hidden>
@@ -43,5 +44,6 @@
   <div id="rank-history-content"></div>
 </dialog>
 <script src="js/remix-metrics.js?v=5"></script>
-<script src="js/remixes.js?v=16"></script>
+<script src="js/remix-analysis.js?v=1"></script>
+<script src="js/remixes.js?v=17"></script>
 </body></html>

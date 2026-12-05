@@ -17,6 +17,32 @@
   const link = (url, label, cls) => { const a=el('a',cls,label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a; };
   let historySnapshots=[];
   const signed=n=>(n>0?'+':'')+fmt(n);
+  function renderAnalysis(videos,authors,snapshots,updatedAt){
+    const root=$('rank-analysis-section');root.replaceChildren();
+    root.append(el('h2','','Аналитика проекта'));
+    if(!Number.isFinite(Date.parse(updatedAt))||!videos.some(v=>Number.isFinite(v.views))){root.append(el('p','rank-empty','Для анализа пока недостаточно статистики.'));return;}
+    const a=remixAnalysis.analyze(videos,authors,snapshots,updatedAt),b=a.buckets;
+    const panel=(title,desc)=>{const box=el('section','rank-analysis-panel');box.append(el('h3','',title));if(desc)box.append(el('p','rank-analysis-note',desc));root.append(box);return box;};
+    const table=(box,headers,rows)=>{const wrap=el('div','rank-history-table-wrap'),t=el('table','rank-analysis-table'),head=el('thead'),hr=el('tr');for(const h of headers){const th=el('th','',h);th.scope='col';hr.append(th);}head.append(hr);t.append(head);const body=el('tbody');for(const values of rows){const row=el('tr');for(const v of values){const td=el('td');if(v instanceof Node)td.append(v);else td.textContent=v??'—';row.append(td);}body.append(row);}t.append(body);wrap.append(t);box.append(wrap);};
+    const change=n=>n==null?'—':el('span',n<0?'rank-metric-negative':'rank-analysis-gain',signed(n));
+    const overview=el('div','rank-history-summary rank-analysis-kpis');
+    for(const [label,value] of [['Просмотров',fmt(a.total)],['Медиана на ролик',fmt(a.median)],['Роликов 1 000+',`${fmt(a.hits)} / ${fmt(a.knownCount)}`],['Новых за сутки',fmt(b.new.count)]]){const item=el('div');item.append(el('small','',label),el('strong','',value));overview.append(item);}root.append(overview);
+    const daily=panel('Откуда приходит прирост','Новые ролики учитываются с публикации, старые — по замерам около 24 часов. Неполные интервалы показаны отдельно.');
+    const comparable=b.new.views+b.older.views;
+    if(b.new.views>=0&&b.older.views>=0&&comparable>0){const pct=100*b.new.views/comparable,bar=el('div','rank-analysis-split');const left=el('span','rank-analysis-new'),right=el('span','rank-analysis-old');left.style.width=pct+'%';right.style.width=(100-pct)+'%';bar.append(left,right);daily.append(el('strong','rank-analysis-highlight',`${Math.round(pct)}% сопоставимого прироста — новые ролики`),bar);}
+    table(daily,['Группа','Роликов','Прирост'],[['Новые',fmt(b.new.count),change(b.new.views)],['Старые, около 24 ч',fmt(b.older.count),b.older.count?change(b.older.views):'—'],['Неполный период',fmt(b.partial.count),b.partial.count?change(b.partial.views):'—'],['Без замера',fmt(b.missing.count),'—']]);
+    const timeline=panel('Динамика по дням','Публикации — по московскому времени. Прирост рассчитан только по роликам, присутствующим в обоих последовательных дневных замерах; он не включает впервые обнаруженные просмотры.');
+    const recent=a.timeline.slice(-30),max=Math.max(1,...recent.map(d=>d.published));
+    table(timeline,['Дата','Публикации','Прирост между замерами','Роликов в замере','Интервал'],[...recent].reverse().map(d=>{const cell=el('div','rank-analysis-barcell');const bar=el('span','rank-analysis-bar');bar.style.width=(100*d.published/max)+'%';cell.append(bar,el('b','',fmt(d.published)));return [d.date,cell,change(d.growth),d.growth==null?'—':fmt(d.coverage),d.intervalDays==null?'—':`${d.intervalDays.toLocaleString('ru-RU',{maximumFractionDigits:2})} д`];}));
+    const life=panel('Жизненный цикл роликов','Возраст на момент последнего сбора. Медиана просмотров — накопленная, а активность — доля роликов с положительным сопоставимым приростом за сутки.');
+    table(life,['Возраст','Роликов','Медиана','Активных / измерено','Прирост'],a.lifecycle.map(d=>[d.label,fmt(d.count),fmt(d.median),`${fmt(d.active)} / ${fmt(d.measured)}`,change(d.growth)]));
+    const auth=panel('Эффективность авторов','Авторы объединены по настроенным группам каналов. Медиана помогает сравнивать типичный результат без влияния отдельных хитов.');
+    table(auth,['Автор','Роликов','Просмотры','Среднее','Медиана','1 000+','Новых / просмотры'],a.authorRows.map(d=>[d.name,fmt(d.count),fmt(d.views),fmt(d.average==null?null:Math.round(d.average)),fmt(d.median),fmt(d.hits),`${fmt(d.newCount)} / ${fmt(d.newViews)}`]));
+    const milestone=panel('Первые 1 000 просмотров','Время до первого сохранённого замера с 1 000+ просмотров. Фактическое достижение могло быть раньше.');
+    if(a.milestones.length)table(milestone,['Ролик','Автор','Не позднее','Просмотры'],a.milestones.slice(0,10).map(d=>[link(videoURL(d.id),d.title||'Shorts','rank-analysis-link'),d.author,`${d.hours.toLocaleString('ru-RU',{maximumFractionDigits:1})} ч`,fmt(d.views)]));else milestone.append(el('p','rank-empty','Пока нет подходящих замеров.'));
+    const revived=panel('Старые ролики продолжают расти','Лидеры прироста среди роликов старше суток с сопоставимым замером.');
+    if(a.revived.length)table(revived,['Ролик','Автор','Просмотры','Прирост'],a.revived.map(v=>[link(videoURL(v.id),v.title||'Shorts','rank-analysis-link'),v.authorName||v.channelTitle,fmt(v.views),change(v.views24h)]));else revived.append(el('p','rank-empty','Пока нет подходящих замеров.'));
+  }
   function showHistory(video){
     const dialog=$('rank-history-dialog');
     $('rank-history-video').textContent=video.title||'Shorts';
@@ -158,9 +184,11 @@
         mode=next;page=1;$('rank-search').value='';
         $('rank-pending-section').hidden=mode!=='new'||!pending.length;
         $('rank-category-control').hidden=mode!=='videos'||!project.categories;
-        for(const key of ['new','authors','videos'])$('rank-mode-'+key).setAttribute('aria-pressed',String(key===mode));
+        for(const key of ['new','authors','videos','analysis'])$('rank-mode-'+key).setAttribute('aria-pressed',String(key===mode));
         $('rank-new-section').hidden=mode!=='new';
-        $('rank-catalog-section').hidden=mode==='new';
+        $('rank-catalog-section').hidden=mode==='new'||mode==='analysis';
+        $('rank-analysis-section').hidden=mode!=='analysis';
+        if(mode==='analysis'){renderAnalysis(videos,authors,snapshots,data.updatedAt);return;}
         if(mode==='new'){if(!newest.length)$('rank-new-list').replaceChildren(el('p','rank-empty',videos.length?'Новые ролики не найдены':'Пока здесь нет роликов. Совсем скоро появятся ваши видео под эту песню!'));return;}
         $('rank-heading').textContent=mode==='authors'?'Авторы':'Рейтинг роликов';
         $('rank-description').textContent=mode==='authors'?'Авторы расположены по алфавиту. Сортировка меняет порядок роликов внутри каждого автора.':'Ролики без данных за выбранный период находятся в конце списка.';
@@ -191,7 +219,7 @@
         $('rank-list').replaceChildren(...rows);if(!rows.length)$('rank-list').append(el('p','empty','Авторы не найдены'));
         $('rank-count').textContent=`Авторов: ${rows.length} из ${authors.length}`;
       }
-      $('rank-category').addEventListener('change',()=>{page=1;render();});$('rank-sort').addEventListener('change',()=>{page=1;render();});$('rank-search').addEventListener('input',()=>{page=1;render();});$('rank-mode-new').addEventListener('click',()=>switchMode('new'));$('rank-mode-authors').addEventListener('click',()=>switchMode('authors'));$('rank-mode-videos').addEventListener('click',()=>switchMode('videos'));switchMode('new');
+      $('rank-category').addEventListener('change',()=>{page=1;render();});$('rank-sort').addEventListener('change',()=>{page=1;render();});$('rank-search').addEventListener('input',()=>{page=1;render();});$('rank-mode-new').addEventListener('click',()=>switchMode('new'));$('rank-mode-authors').addEventListener('click',()=>switchMode('authors'));$('rank-mode-videos').addEventListener('click',()=>switchMode('videos'));$('rank-mode-analysis').addEventListener('click',()=>switchMode('analysis'));switchMode('new');
     }catch{ const error=$('rank-load-error');error.textContent='Не удалось загрузить рейтинг. Обновите страницу.';error.hidden=false;$('rank-count').textContent=error.textContent; }
   }
   init();

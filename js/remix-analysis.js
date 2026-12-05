@@ -1,0 +1,32 @@
+(function(root){
+  const day=86400000;
+  const known=n=>Number.isFinite(n)&&n>=0;
+  const sum=values=>values.reduce((a,b)=>a+b,0);
+  const median=values=>{const sorted=[...values].sort((a,b)=>a-b),mid=Math.floor(sorted.length/2);return sorted.length?(sorted[mid]+sorted[Math.floor((sorted.length-1)/2)])/2:null;};
+  const date=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Moscow',year:'numeric',month:'2-digit',day:'2-digit'});
+  const dayKey=time=>date.format(time);
+  function analyze(videos,authors,snapshots,updatedAt){
+    const end=Date.parse(updatedAt),valid=videos.filter(v=>known(v.views)),byId=new Map(videos.map(v=>[v.id,v]));
+    const buckets={new:{count:0,views:0},older:{count:0,views:0},partial:{count:0,views:0},missing:{count:0,views:0}};
+    for(const v of videos){const g=v.views24hInfo,k=!Number.isFinite(g?.value)?'missing':g.newVideo?'new':g.partial?'partial':'older';buckets[k].count++;if(k!=='missing')buckets[k].views+=g.value;}
+    const total=sum(valid.map(v=>v.views));
+    const publisherDays=new Map();
+    for(const v of videos){const t=Date.parse(v.publishedAt);if(!Number.isFinite(t)||t>end)continue;const key=dayKey(t);publisherDays.set(key,(publisherDays.get(key)||0)+1);}
+    const daily=new Map();
+    for(const s of snapshots){const t=Date.parse(s.updatedAt);if(!Number.isFinite(t)||t>end)continue;const key=dayKey(t),prior=daily.get(key);if(!prior||t>prior.time)daily.set(key,{time:t,views:s.views||{}});}
+    const days=[...new Set([...publisherDays.keys(),...daily.keys()])].sort(),timeline=[];let prior=null;
+    for(const key of days){const point=daily.get(key);let growth=null,coverage=0,intervalDays=null;
+      if(point&&prior){const common=valid.filter(v=>known(point.views[v.id])&&known(prior.views[v.id]));coverage=common.length;intervalDays=(point.time-prior.time)/day;if(coverage)growth=sum(common.map(v=>point.views[v.id]-prior.views[v.id]));}
+      timeline.push({date:key,published:publisherDays.get(key)||0,growth,coverage,intervalDays});if(point)prior=point;
+    }
+    const authorRows=authors.map(a=>{const clips=(a.videoIds||[]).map(id=>byId.get(id)).filter(Boolean),withViews=clips.filter(v=>known(v.views));const recent=clips.filter(v=>v.views24hInfo?.newVideo);return {name:a.name,count:clips.length,views:sum(withViews.map(v=>v.views)),average:withViews.length?sum(withViews.map(v=>v.views))/withViews.length:null,median:median(withViews.map(v=>v.views)),hits:withViews.filter(v=>v.views>=1000).length,newCount:recent.length,newViews:sum(recent.map(v=>v.views24h))};}).sort((a,b)=>b.views-a.views);
+    const ranges=[[0,1,'До суток'],[1,3,'1–3 дня'],[3,7,'3–7 дней'],[7,14,'7–14 дней'],[14,Infinity,'14+ дней']];
+    const lifecycle=ranges.map(([lo,hi,label])=>{const clips=valid.filter(v=>{const age=(end-Date.parse(v.publishedAt))/day;return age>=lo&&age<hi;});const measured=clips.filter(v=>Number.isFinite(v.views24h)&&!v.views24hInfo.partial);return {label,count:clips.length,median:median(clips.map(v=>v.views)),active:measured.filter(v=>v.views24h>0).length,measured:measured.length,growth:measured.length?sum(measured.map(v=>v.views24h)):null};});
+    const milestones=[];
+    for(const v of valid){const pub=Date.parse(v.publishedAt);if(!Number.isFinite(pub))continue;const points=root.remixMetrics.history(v.id,snapshots).filter(p=>p.time>=pub&&p.time<=end);const hit=points.find(p=>p.views>=1000);if(hit)milestones.push({id:v.id,title:v.title,author:v.authorName||v.channelTitle,hours:(hit.time-pub)/3600000,views:hit.views});}
+    milestones.sort((a,b)=>a.hours-b.hours);
+    const revived=valid.filter(v=>Number.isFinite(v.views24h)&&!v.views24hInfo.newVideo&&!v.views24hInfo.partial&&v.views24h>0).sort((a,b)=>b.views24h-a.views24h).slice(0,8);
+    return {total,knownCount:valid.length,median:median(valid.map(v=>v.views)),hits:valid.filter(v=>v.views>=1000).length,buckets,timeline,authorRows,lifecycle,milestones,revived};
+  }
+  root.remixAnalysis={analyze};
+})(globalThis);
