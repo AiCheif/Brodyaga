@@ -1,6 +1,6 @@
-const CACHE = 'brodyaga-shell-v22';
+const CACHE = 'brodyaga-shell-v23';
 const SHELL = [
-  './audio.html', './remixes.html', './js/remixes.js?v=25', './js/remix-studies.js?v=1', './css/remix-studies.css?v=1', './js/remix-events.js?v=2', './css/remix-events.css?v=1', './js/remix-metrics.js?v=5', './js/remix-analysis.js?v=2', './js/remix-ux.js?v=1', './js/remix-classify.js?v=1', './css/remixes.css?v=9', './manifest.webmanifest', './site-settings.js',
+  './audio.html', './remixes.html', './js/remixes.js?v=26', './js/remix-studies.js?v=2', './css/remix-studies.css?v=2', './js/remix-events.js?v=2', './css/remix-events.css?v=1', './js/remix-metrics.js?v=6', './js/remix-analysis.js?v=3', './js/remix-ux.js?v=1', './js/remix-classify.js?v=2', './css/remixes.css?v=9', './manifest.webmanifest', './site-settings.js',
   './css/site-fonts.css?v=2', './css/site-themes.css', './css/site-common.css?v=12', './css/brodyaga-shell.css?v=2',
   './css/audio-player.css?v=14', './css/site-video-player.css?v=1',
   './js/site-video-player.js?v=1', './js/audio-player.js?v=11', './js/app-install.js?v=1', './js/analytics.js?v=4',

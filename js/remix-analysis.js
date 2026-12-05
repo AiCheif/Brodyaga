@@ -8,15 +8,10 @@
   const hourFormat=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Moscow',hour:'2-digit',hourCycle:'h23'});
   function publicationStudy(videos,authors,snapshots,end){
     if(!Number.isFinite(end))return {eligible:0,measured:0,slots:[],frequency:[]};
-    const hour=3600000,measurements=new Map(),names=new Map();
+    const hour=3600000,names=new Map();
     for(const a of authors)for(const id of a.videoIds||[])names.set(id,a.channelId||a.name);
-    const eligible=videos.filter(v=>{const t=Date.parse(v.publishedAt);return Number.isFinite(t)&&end-t>=26*hour;});
-    for(const v of eligible){
-      const target=Date.parse(v.publishedAt)+day;
-      const best=root.remixMetrics.history(v.id,snapshots).filter(p=>p.time<=end&&Math.abs(p.time-target)<=2*hour)
-        .sort((a,b)=>Math.abs(a.time-target)-Math.abs(b.time-target))[0];
-      if(best)measurements.set(v.id,best.views);
-    }
+    const eligible=videos.filter(v=>{const t=Date.parse(v.publishedAt);return Number.isFinite(t)&&end-t>=24*hour;});
+    const measurements=root.RemixStudies.ageSamples(videos,root.RemixStudies.histories(videos,snapshots,new Date(end).toISOString()),end).find(d=>d.age===24).values;
     const summarize=clips=>{const counts=clips.filter(v=>measurements.has(v.id)).map(v=>measurements.get(v.id));return {count:clips.length,measured:counts.length,median:median(counts),average:counts.length?sum(counts)/counts.length:null,hits:counts.filter(n=>n>=1000).length};};
     const slots=Array.from({length:6},(_,i)=>{const lo=i*4,hi=lo+4;const clips=eligible.filter(v=>{const h=Number(hourFormat.format(Date.parse(v.publishedAt)));return h>=lo&&h<hi;});return {label:`${String(lo).padStart(2,'0')}:00–${String(hi).padStart(2,'0')}:00`,...summarize(clips)};});
     // Group by author and calendar day, including all their known publications for that day.

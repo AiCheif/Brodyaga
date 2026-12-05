@@ -6,10 +6,13 @@ const videos=[{id:'a',publishedAt:t(0),views:350,title:'Музыка #Музык
 const snapshots=[{updatedAt:t(5.5),views:{a:100,b:20,c:30}},{updatedAt:t(6),views:{a:150}},{updatedAt:t(12),views:{a:250}},{updatedAt:t(24),views:{a:250,c:200}},{updatedAt:t(26),views:{a:250,c:300}},{updatedAt:t(28),views:{a:350,c:400}},{updatedAt:t(50),views:{a:350,b:900,c:1100}}];
 const a=s.analyze(videos,snapshots,t(50));
 assert.equal(a.distribution.known,3);assert.equal(a.distribution.rows.reduce((n,r)=>n+r.count,0),3);assert.equal(a.distribution.rows.reduce((n,r)=>n+r.views,0),2350);
-assert.equal(a.ages[0].measured,3);assert.equal(a.ages[0].values.get('a'),150);assert.equal(a.ages[0].observations.get('a').actualAge,6);assert.equal(a.ages[0].eligible,4);
-assert.equal(a.ages[2].values.get('a'),250);assert(!a.ages[2].values.has('b'));assert.equal(a.ages[4].eligible,0);
+const at=h=>a.ages.find(x=>x.age===h);
+assert.equal(at(6).measured,3);assert.equal(at(6).values.get('a'),150);assert.equal(at(6).observations.get('a').actualAge,6);assert.equal(at(6).eligible,4);
+assert.equal(at(24).values.get('a'),250);assert(!at(24).values.has('b'));assert.equal(at(72).eligible,0);assert.equal(at(6).likesMeasured,0);
 assert(a.lifecycle[0].measured>0);assert(a.bursts.some(e=>e.video.id==='a'&&e.kind==='second'));assert(a.bursts.some(e=>e.video.id==='b'&&e.kind==='uncertain'));assert(a.bursts.some(e=>e.video.id==='c'&&e.kind==='late'));
-assert.deepEqual(s.tags('#МУЗЫКА #музыка #test_1'),['#музыка','#test_1']);const tags=s.titleStudy(videos,a.ages[0]);assert.equal(tags.tags[0].count,3);assert.equal(tags.tags[0].measured,3);assert.equal(tags.tags[0].median,30);
+assert.deepEqual(s.tags('#МУЗЫКА #музыка #test_1'),['#музыка','#test_1']);const tags=s.titleStudy(videos,at(6));assert.equal(tags.tags[0].count,3);assert.equal(tags.tags[0].measured,3);assert.equal(tags.tags[0].median,30);
 const r=events.collect(videos,[],snapshots,t(50),'7d');assert(r.events.some(e=>e.type==='burst'&&e.video.id==='a'));assert(r.events.some(e=>e.type==='burst'&&e.video.id==='b'&&e.detail.includes('неизвестно')));
 const empty=s.analyze(videos,[],null);assert.equal(empty.bursts.length,0);assert(empty.ages.every(d=>!d.measured));
+const sample=s.analyze([{id:'x',publishedAt:t(0),views:80,likes:4,observedAt:t(3.1)}],[{updatedAt:t(1.3),views:{x:10},likes:{x:0},observedAt:{x:t(1.1)}}],t(3.2));
+assert.equal(sample.ages.length,10);assert.equal(sample.ages[0].observations.get('x').actualAge,1.1);assert.equal(sample.ages[0].likesMeasured,1);assert.equal(sample.ages[0].medianLikes,0);assert.equal(sample.ages[0].pairedMeasured,1);assert.equal(sample.ages[1].medianLikes,4);assert.equal(sample.ages[2].pending,1);
 console.log('Remix studies: distribution, age checkpoints, per-video rates, burst confidence and hashtags passed.');

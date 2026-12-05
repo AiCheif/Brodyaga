@@ -9,7 +9,8 @@ const ranking=JSON.parse(fs.readFileSync(path.join(repo,project.ranking),'utf8')
 const file=path.join(repo,project.history);
 const history=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):{snapshots:[]};
 if(!Number.isFinite(Date.parse(ranking.updatedAt)))throw Error('Invalid ranking timestamp');
-const snapshot={updatedAt:ranking.updatedAt,views:Object.fromEntries(ranking.videos.filter(v=>Number.isFinite(v.views)&&v.views>=0).map(v=>[v.id,v.views]))};
+const previous=history.snapshots.find(s=>s.updatedAt===ranking.updatedAt);
+const snapshot={...previous,updatedAt:ranking.updatedAt,views:{...previous?.views,...Object.fromEntries(ranking.videos.filter(v=>Number.isFinite(v.views)&&v.views>=0).map(v=>[v.id,v.views]))},likes:{...previous?.likes,...Object.fromEntries(ranking.videos.filter(v=>Number.isFinite(v.likes)&&v.likes>=0).map(v=>[v.id,v.likes]))},observedAt:{...previous?.observedAt,...Object.fromEntries(ranking.videos.filter(v=>Number.isFinite(Date.parse(v.observedAt))).map(v=>[v.id,v.observedAt]))}};
 history.snapshots=history.snapshots.filter(s=>s.updatedAt!==snapshot.updatedAt);
 history.snapshots.push(snapshot);
 history.snapshots.sort((a,b)=>Date.parse(a.updatedAt)-Date.parse(b.updatedAt));

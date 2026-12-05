@@ -5,3 +5,4 @@
 !/Tools/Export-RemixAI.ps1
 !/Tools/Export-RemixAI.mjs
 /Exports/
+/.remix-update.lock

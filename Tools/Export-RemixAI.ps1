@@ -27,7 +27,7 @@ try {
     & $node @argsForNode
     if ($LASTEXITCODE -ne 0) { throw 'AI export failed; no archive created.' }
     $files = @(Get-ChildItem -LiteralPath $stage -File | Select-Object -ExpandProperty FullName)
-    if ($files.Count -ne 7) { throw "Expected 7 export files, got $($files.Count)." }
+    if ($files.Count -ne 8) { throw "Expected 8 export files, got $($files.Count)." }
     Compress-Archive -LiteralPath $files -DestinationPath $zip -CompressionLevel Optimal
     Write-Host "Archive: $zip"
     Get-Item -LiteralPath $zip

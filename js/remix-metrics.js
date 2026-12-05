@@ -36,8 +36,8 @@
   function history(id,snapshots=[]){
     const points=new Map();
     for(const s of snapshots){
-      const time=Date.parse(s.updatedAt),views=s.views?.[id];
-      if(Number.isFinite(time)&&Number.isFinite(views)&&views>=0)points.set(time,{time,updatedAt:s.updatedAt,views});
+      const observed=Date.parse(s.observedAt?.[id]),time=Number.isFinite(observed)?observed:Date.parse(s.updatedAt),views=s.views?.[id],likes=s.likes?.[id];
+      if(Number.isFinite(time)&&Number.isFinite(views)&&views>=0)points.set(time,{time,updatedAt:Number.isFinite(observed)?s.observedAt[id]:s.updatedAt,views,likes:Number.isFinite(likes)&&likes>=0?likes:null});
     }
     return [...points.values()].sort((a,b)=>a.time-b.time);
   }
