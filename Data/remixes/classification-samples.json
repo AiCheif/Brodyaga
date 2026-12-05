@@ -1,0 +1,878 @@
+{
+  "schemaVersion": 1,
+  "projects": {
+    "new-song": {
+      "schemaVersion": 1,
+      "algorithm": "stratified-systematic-v1",
+      "projectId": "new-song",
+      "sourceUpdatedAt": "2026-12-05T11:11:55.6636902Z",
+      "seed": "new-song:classification-v1",
+      "target": 72,
+      "population": 191,
+      "excluded": 0,
+      "sampleSize": 72,
+      "populationAuthors": 12,
+      "sampleAuthors": 8,
+      "strata": [
+        {
+          "id": "early:high",
+          "age": "early",
+          "ageLabel": "24–72 ч",
+          "views": "high",
+          "viewsLabel": "1 000–1 349",
+          "population": 2,
+          "selected": 1,
+          "weight": 2
+        },
+        {
+          "id": "early:low",
+          "age": "early",
+          "ageLabel": "24–72 ч",
+          "views": "low",
+          "viewsLabel": "0–99",
+          "population": 38,
+          "selected": 13,
+          "weight": 2.923076923076923
+        },
+        {
+          "id": "early:moderate",
+          "age": "early",
+          "ageLabel": "24–72 ч",
+          "views": "moderate",
+          "viewsLabel": "100–499",
+          "population": 8,
+          "selected": 3,
+          "weight": 2.6666666666666665
+        },
+        {
+          "id": "mid:above",
+          "age": "mid",
+          "ageLabel": "3–7 дней",
+          "views": "above",
+          "viewsLabel": "1 350+",
+          "population": 2,
+          "selected": 1,
+          "weight": 2
+        },
+        {
+          "id": "mid:high",
+          "age": "mid",
+          "ageLabel": "3–7 дней",
+          "views": "high",
+          "viewsLabel": "1 000–1 349",
+          "population": 29,
+          "selected": 10,
+          "weight": 2.9
+        },
+        {
+          "id": "mid:low",
+          "age": "mid",
+          "ageLabel": "3–7 дней",
+          "views": "low",
+          "viewsLabel": "0–99",
+          "population": 7,
+          "selected": 3,
+          "weight": 2.3333333333333335
+        },
+        {
+          "id": "mid:middle",
+          "age": "mid",
+          "ageLabel": "3–7 дней",
+          "views": "middle",
+          "viewsLabel": "500–999",
+          "population": 31,
+          "selected": 10,
+          "weight": 3.1
+        },
+        {
+          "id": "mid:moderate",
+          "age": "mid",
+          "ageLabel": "3–7 дней",
+          "views": "moderate",
+          "viewsLabel": "100–499",
+          "population": 24,
+          "selected": 8,
+          "weight": 3
+        },
+        {
+          "id": "older:high",
+          "age": "older",
+          "ageLabel": "7+ дней",
+          "views": "high",
+          "viewsLabel": "1 000–1 349",
+          "population": 9,
+          "selected": 4,
+          "weight": 2.25
+        },
+        {
+          "id": "older:low",
+          "age": "older",
+          "ageLabel": "7+ дней",
+          "views": "low",
+          "viewsLabel": "0–99",
+          "population": 2,
+          "selected": 1,
+          "weight": 2
+        },
+        {
+          "id": "older:middle",
+          "age": "older",
+          "ageLabel": "7+ дней",
+          "views": "middle",
+          "viewsLabel": "500–999",
+          "population": 10,
+          "selected": 4,
+          "weight": 2.5
+        },
+        {
+          "id": "older:moderate",
+          "age": "older",
+          "ageLabel": "7+ дней",
+          "views": "moderate",
+          "viewsLabel": "100–499",
+          "population": 7,
+          "selected": 3,
+          "weight": 2.3333333333333335
+        },
+        {
+          "id": "recent:above",
+          "age": "recent",
+          "ageLabel": "До 24 ч",
+          "views": "above",
+          "viewsLabel": "1 350+",
+          "population": 1,
+          "selected": 1,
+          "weight": 1
+        },
+        {
+          "id": "recent:high",
+          "age": "recent",
+          "ageLabel": "До 24 ч",
+          "views": "high",
+          "viewsLabel": "1 000–1 349",
+          "population": 3,
+          "selected": 2,
+          "weight": 1.5
+        },
+        {
+          "id": "recent:low",
+          "age": "recent",
+          "ageLabel": "До 24 ч",
+          "views": "low",
+          "viewsLabel": "0–99",
+          "population": 13,
+          "selected": 5,
+          "weight": 2.6
+        },
+        {
+          "id": "recent:middle",
+          "age": "recent",
+          "ageLabel": "До 24 ч",
+          "views": "middle",
+          "viewsLabel": "500–999",
+          "population": 1,
+          "selected": 1,
+          "weight": 1
+        },
+        {
+          "id": "recent:moderate",
+          "age": "recent",
+          "ageLabel": "До 24 ч",
+          "views": "moderate",
+          "viewsLabel": "100–499",
+          "population": 4,
+          "selected": 2,
+          "weight": 2
+        }
+      ],
+      "items": [
+        {
+          "id": "0Vo8UIjltrw",
+          "authorId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+          "ageHours": 64.21435083333333,
+          "views": 7,
+          "stratumId": "early:low",
+          "weight": 2.923076923076923,
+          "inclusionProbability": 0.34210526315789475
+        },
+        {
+          "id": "4LChNtTuFb0",
+          "authorId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+          "ageHours": 16.0585175,
+          "views": 1096,
+          "stratumId": "recent:high",
+          "weight": 1.5,
+          "inclusionProbability": 0.6666666666666666
+        },
+        {
+          "id": "v3aESC9GBaM",
+          "authorId": "UCXImmg9vRj-knL5EgeqTPeg",
+          "ageHours": 160.8085175,
+          "views": 1276,
+          "stratumId": "mid:high",
+          "weight": 2.9,
+          "inclusionProbability": 0.3448275862068966
+        },
+        {
+          "id": "y0AC0u0jWz8",
+          "authorId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+          "ageHours": 139.8857397222222,
+          "views": 1192,
+          "stratumId": "mid:high",
+          "weight": 2.9,
+          "inclusionProbability": 0.3448275862068966
+        },
+        {
+          "id": "qKJvRpqXcd4",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 185.43768416666666,
+          "views": 413,
+          "stratumId": "older:moderate",
+          "weight": 2.3333333333333335,
+          "inclusionProbability": 0.42857142857142855
+        },
+        {
+          "id": "kEmrLR7XGxs",
+          "authorId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+          "ageHours": 143.7921286111111,
+          "views": 199,
+          "stratumId": "mid:moderate",
+          "weight": 3,
+          "inclusionProbability": 0.3333333333333333
+        },
+        {
+          "id": "C7D91cAYw7Q",
+          "authorId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+          "ageHours": 140.41518416666668,
+          "views": 984,
+          "stratumId": "mid:middle",
+          "weight": 3.1,
+          "inclusionProbability": 0.3225806451612903
+        },
+        {
+          "id": "oy02uSvje3o",
+          "authorId": "UC0MstVtiKbM1bt4BnOG5Hnw",
+          "ageHours": 99.34185083333334,
+          "views": 680,
+          "stratumId": "mid:middle",
+          "weight": 3.1,
+          "inclusionProbability": 0.3225806451612903
+        },
+        {
+          "id": "NMc0l-G55Uo",
+          "authorId": "UCh4JEUDwGaAPeilfqgAA-NQ",
+          "ageHours": 16.6485175,
+          "views": 1416,
+          "stratumId": "recent:above",
+          "weight": 1,
+          "inclusionProbability": 1
+        },
+        {
+          "id": "qw1ANgSpOT0",
+          "authorId": "UClRIVrM8SwxakMMWQ_rEvdA",
+          "ageHours": 120.69212861111112,
+          "views": 493,
+          "stratumId": "mid:moderate",
+          "weight": 3,
+          "inclusionProbability": 0.3333333333333333
+        },
+        {
+          "id": "fpQVK2aFGCI",
+          "authorId": "UClRIVrM8SwxakMMWQ_rEvdA",
+          "ageHours": 140.2560175,
+          "views": 1027,
+          "stratumId": "mid:high",
+          "weight": 2.9,
+          "inclusionProbability": 0.3448275862068966
+        },
+        {
+          "id": "LOP4LJ608rI",
+          "authorId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+          "ageHours": 64.25879527777778,
+          "views": 211,
+          "stratumId": "early:moderate",
+          "weight": 2.6666666666666665,
+          "inclusionProbability": 0.375
+        },
+        {
+          "id": "xT8suVHviSI",
+          "authorId": "UCXImmg9vRj-knL5EgeqTPeg",
+          "ageHours": 138.91685083333334,
+          "views": 1224,
+          "stratumId": "mid:high",
+          "weight": 2.9,
+          "inclusionProbability": 0.3448275862068966
+        },
+        {
+          "id": "vofGF16KuZI",
+          "authorId": "UCTwqpmDkCM5H90coD9_bMOQ",
+          "ageHours": 182.68768416666666,
+          "views": 1267,
+          "stratumId": "older:high",
+          "weight": 2.25,
+          "inclusionProbability": 0.4444444444444444
+        },
+        {
+          "id": "oEumsgC0NXk",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 5.909628611111111,
+          "views": 140,
+          "stratumId": "recent:moderate",
+          "weight": 2,
+          "inclusionProbability": 0.5
+        },
+        {
+          "id": "xMeEXkECH0k",
+          "authorId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+          "ageHours": 3.9385175,
+          "views": 252,
+          "stratumId": "recent:moderate",
+          "weight": 2,
+          "inclusionProbability": 0.5
+        },
+        {
+          "id": "n9Wy7I1Q9wk",
+          "authorId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+          "ageHours": 140.3460175,
+          "views": 1005,
+          "stratumId": "mid:high",
+          "weight": 2.9,
+          "inclusionProbability": 0.3448275862068966
+        },
+        {
+          "id": "u1zkCGKJ9bI",
+          "authorId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+          "ageHours": 146.3599063888889,
+          "views": 281,
+          "stratumId": "mid:moderate",
+          "weight": 3,
+          "inclusionProbability": 0.3333333333333333
+        },
+        {
+          "id": "47ML9c1__Ao",
+          "authorId": "UCXImmg9vRj-knL5EgeqTPeg",
+          "ageHours": 185.24185083333333,
+          "views": 1186,
+          "stratumId": "older:high",
+          "weight": 2.25,
+          "inclusionProbability": 0.4444444444444444
+        },
+        {
+          "id": "_cFZyVOmpuQ",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 77.10268416666666,
+          "views": 595,
+          "stratumId": "mid:middle",
+          "weight": 3.1,
+          "inclusionProbability": 0.3225806451612903
+        },
+        {
+          "id": "Jr1q3yMEo74",
+          "authorId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+          "ageHours": 68.75796194444445,
+          "views": 22,
+          "stratumId": "early:low",
+          "weight": 2.923076923076923,
+          "inclusionProbability": 0.34210526315789475
+        },
+        {
+          "id": "9Ck99h7cpDk",
+          "authorId": "UCXImmg9vRj-knL5EgeqTPeg",
+          "ageHours": 64.69768416666666,
+          "views": 8,
+          "stratumId": "early:low",
+          "weight": 2.923076923076923,
+          "inclusionProbability": 0.34210526315789475
+        },
+        {
+          "id": "3FgNTV8VrtA",
+          "authorId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+          "ageHours": 68.68296194444444,
+          "views": 133,
+          "stratumId": "early:moderate",
+          "weight": 2.6666666666666665,
+          "inclusionProbability": 0.375
+        },
+        {
+          "id": "Ni6mACF8q1o",
+          "authorId": "UClRIVrM8SwxakMMWQ_rEvdA",
+          "ageHours": 72.1160175,
+          "views": 522,
+          "stratumId": "mid:middle",
+          "weight": 3.1,
+          "inclusionProbability": 0.3225806451612903
+        },
+        {
+          "id": "7eZxkSkHDnc",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 127.1035175,
+          "views": 1161,
+          "stratumId": "mid:high",
+          "weight": 2.9,
+          "inclusionProbability": 0.3448275862068966
+        },
+        {
+          "id": "Xzpq9h3V2MQ",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 173.2699063888889,
+          "views": 587,
+          "stratumId": "older:middle",
+          "weight": 2.5,
+          "inclusionProbability": 0.4
+        },
+        {
+          "id": "njv_hDbRkys",
+          "authorId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+          "ageHours": 20.687684166666667,
+          "views": 48,
+          "stratumId": "recent:low",
+          "weight": 2.6,
+          "inclusionProbability": 0.38461538461538464
+        },
+        {
+          "id": "HaqRe0WZU1M",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 6.046295277777777,
+          "views": 13,
+          "stratumId": "recent:low",
+          "weight": 2.6,
+          "inclusionProbability": 0.38461538461538464
+        },
+        {
+          "id": "K1Kl_Dix4UY",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 102.92129527777777,
+          "views": 706,
+          "stratumId": "mid:middle",
+          "weight": 3.1,
+          "inclusionProbability": 0.3225806451612903
+        },
+        {
+          "id": "rbdr0GTEcd8",
+          "authorId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+          "ageHours": 185.87907305555555,
+          "views": 1015,
+          "stratumId": "older:high",
+          "weight": 2.25,
+          "inclusionProbability": 0.4444444444444444
+        },
+        {
+          "id": "Yv66ll328B0",
+          "authorId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+          "ageHours": 117.2046286111111,
+          "views": 944,
+          "stratumId": "mid:middle",
+          "weight": 3.1,
+          "inclusionProbability": 0.3225806451612903
+        },
+        {
+          "id": "zb9hFgZ0rXo",
+          "authorId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+          "ageHours": 121.61157305555555,
+          "views": 961,
+          "stratumId": "mid:middle",
+          "weight": 3.1,
+          "inclusionProbability": 0.3225806451612903
+        },
+        {
+          "id": "rTGjGkBHfBM",
+          "authorId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+          "ageHours": 140.61157305555557,
+          "views": 1002,
+          "stratumId": "mid:high",
+          "weight": 2.9,
+          "inclusionProbability": 0.3448275862068966
+        },
+        {
+          "id": "OlS9hsGCq14",
+          "authorId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+          "ageHours": 102.3960175,
+          "views": 1218,
+          "stratumId": "mid:high",
+          "weight": 2.9,
+          "inclusionProbability": 0.3448275862068966
+        },
+        {
+          "id": "zPifUdVTP24",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 150.4160175,
+          "views": 1130,
+          "stratumId": "mid:high",
+          "weight": 2.9,
+          "inclusionProbability": 0.3448275862068966
+        },
+        {
+          "id": "fJsegCGPpSk",
+          "authorId": "UC0MstVtiKbM1bt4BnOG5Hnw",
+          "ageHours": 47.77379527777778,
+          "views": 44,
+          "stratumId": "early:low",
+          "weight": 2.923076923076923,
+          "inclusionProbability": 0.34210526315789475
+        },
+        {
+          "id": "ayOYkcZZi9U",
+          "authorId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+          "ageHours": 20.416850833333335,
+          "views": 9,
+          "stratumId": "recent:low",
+          "weight": 2.6,
+          "inclusionProbability": 0.38461538461538464
+        },
+        {
+          "id": "76hdp1wBq20",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 77.02268416666666,
+          "views": 35,
+          "stratumId": "mid:low",
+          "weight": 2.3333333333333335,
+          "inclusionProbability": 0.42857142857142855
+        },
+        {
+          "id": "vgjEZLhGJ2g",
+          "authorId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+          "ageHours": 184.9224063888889,
+          "views": 765,
+          "stratumId": "older:middle",
+          "weight": 2.5,
+          "inclusionProbability": 0.4
+        },
+        {
+          "id": "vsc2DeiW1l8",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 173.16768416666667,
+          "views": 1154,
+          "stratumId": "older:high",
+          "weight": 2.25,
+          "inclusionProbability": 0.4444444444444444
+        },
+        {
+          "id": "P6-vthKVrHY",
+          "authorId": "UClRIVrM8SwxakMMWQ_rEvdA",
+          "ageHours": 161.9785175,
+          "views": 933,
+          "stratumId": "mid:middle",
+          "weight": 3.1,
+          "inclusionProbability": 0.3225806451612903
+        },
+        {
+          "id": "bsL2wz7hDVM",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 102.90157305555556,
+          "views": 523,
+          "stratumId": "mid:middle",
+          "weight": 3.1,
+          "inclusionProbability": 0.3225806451612903
+        },
+        {
+          "id": "Jj3la4eM1VU",
+          "authorId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+          "ageHours": 164.93268416666666,
+          "views": 358,
+          "stratumId": "mid:moderate",
+          "weight": 3,
+          "inclusionProbability": 0.3333333333333333
+        },
+        {
+          "id": "7rewaP04JH4",
+          "authorId": "UC0MstVtiKbM1bt4BnOG5Hnw",
+          "ageHours": 28.314073055555557,
+          "views": 52,
+          "stratumId": "early:low",
+          "weight": 2.923076923076923,
+          "inclusionProbability": 0.34210526315789475
+        },
+        {
+          "id": "4LvOXG_Vsno",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 173.12796194444445,
+          "views": 344,
+          "stratumId": "older:moderate",
+          "weight": 2.3333333333333335,
+          "inclusionProbability": 0.42857142857142855
+        },
+        {
+          "id": "5oI_V_9JJg0",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 5.997406388888889,
+          "views": 9,
+          "stratumId": "recent:low",
+          "weight": 2.6,
+          "inclusionProbability": 0.38461538461538464
+        },
+        {
+          "id": "uh4V1u-I6Oc",
+          "authorId": "UCTwqpmDkCM5H90coD9_bMOQ",
+          "ageHours": 109.32323972222223,
+          "views": 653,
+          "stratumId": "mid:middle",
+          "weight": 3.1,
+          "inclusionProbability": 0.3225806451612903
+        },
+        {
+          "id": "_h4JA9Ez0T4",
+          "authorId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+          "ageHours": 45.240184166666666,
+          "views": 41,
+          "stratumId": "early:low",
+          "weight": 2.923076923076923,
+          "inclusionProbability": 0.34210526315789475
+        },
+        {
+          "id": "eN4jVFnzRew",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 127.14046194444444,
+          "views": 357,
+          "stratumId": "mid:moderate",
+          "weight": 3,
+          "inclusionProbability": 0.3333333333333333
+        },
+        {
+          "id": "mIw7AOLz9rQ",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 29.162684166666665,
+          "views": 23,
+          "stratumId": "early:low",
+          "weight": 2.923076923076923,
+          "inclusionProbability": 0.34210526315789475
+        },
+        {
+          "id": "n1YsuA4uG_s",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 29.04462861111111,
+          "views": 18,
+          "stratumId": "early:low",
+          "weight": 2.923076923076923,
+          "inclusionProbability": 0.34210526315789475
+        },
+        {
+          "id": "IygSgrIrY5U",
+          "authorId": "UClRIVrM8SwxakMMWQ_rEvdA",
+          "ageHours": 2.557128611111111,
+          "views": 9,
+          "stratumId": "recent:low",
+          "weight": 2.6,
+          "inclusionProbability": 0.38461538461538464
+        },
+        {
+          "id": "mQMd2vXMht4",
+          "authorId": "UC0MstVtiKbM1bt4BnOG5Hnw",
+          "ageHours": 21.381295277777777,
+          "views": 1149,
+          "stratumId": "recent:high",
+          "weight": 1.5,
+          "inclusionProbability": 0.6666666666666666
+        },
+        {
+          "id": "fhCnA1Bvx5s",
+          "authorId": "UC0MstVtiKbM1bt4BnOG5Hnw",
+          "ageHours": 65.94185083333333,
+          "views": 121,
+          "stratumId": "early:moderate",
+          "weight": 2.6666666666666665,
+          "inclusionProbability": 0.375
+        },
+        {
+          "id": "tDD8jgyJPWk",
+          "authorId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+          "ageHours": 62.467128611111114,
+          "views": 1279,
+          "stratumId": "early:high",
+          "weight": 2,
+          "inclusionProbability": 0.5
+        },
+        {
+          "id": "xvY8oC6eVVI",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 173.19240638888888,
+          "views": 924,
+          "stratumId": "older:middle",
+          "weight": 2.5,
+          "inclusionProbability": 0.4
+        },
+        {
+          "id": "qFt0OCGgNG0",
+          "authorId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+          "ageHours": 115.8910175,
+          "views": 204,
+          "stratumId": "mid:moderate",
+          "weight": 3,
+          "inclusionProbability": 0.3333333333333333
+        },
+        {
+          "id": "EOIgRZgp3Go",
+          "authorId": "UC0MstVtiKbM1bt4BnOG5Hnw",
+          "ageHours": 90.75323972222222,
+          "views": 66,
+          "stratumId": "mid:low",
+          "weight": 2.3333333333333335,
+          "inclusionProbability": 0.42857142857142855
+        },
+        {
+          "id": "CvTJeJ41bVY",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 77.08323972222222,
+          "views": 118,
+          "stratumId": "mid:moderate",
+          "weight": 3,
+          "inclusionProbability": 0.3333333333333333
+        },
+        {
+          "id": "w5H2VA8ClFU",
+          "authorId": "UC0MstVtiKbM1bt4BnOG5Hnw",
+          "ageHours": 74.14768416666666,
+          "views": 205,
+          "stratumId": "mid:moderate",
+          "weight": 3,
+          "inclusionProbability": 0.3333333333333333
+        },
+        {
+          "id": "l3D-svRy9t4",
+          "authorId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+          "ageHours": 161.22185083333332,
+          "views": 69,
+          "stratumId": "mid:low",
+          "weight": 2.3333333333333335,
+          "inclusionProbability": 0.42857142857142855
+        },
+        {
+          "id": "_yYEz7Z9TTY",
+          "authorId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+          "ageHours": 65.87768416666667,
+          "views": 78,
+          "stratumId": "early:low",
+          "weight": 2.923076923076923,
+          "inclusionProbability": 0.34210526315789475
+        },
+        {
+          "id": "btXUpHXcs-E",
+          "authorId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+          "ageHours": 186.07129527777778,
+          "views": 829,
+          "stratumId": "older:middle",
+          "weight": 2.5,
+          "inclusionProbability": 0.4
+        },
+        {
+          "id": "Dt0EgrjVnlc",
+          "authorId": "UClRIVrM8SwxakMMWQ_rEvdA",
+          "ageHours": 27.944350833333335,
+          "views": 51,
+          "stratumId": "early:low",
+          "weight": 2.923076923076923,
+          "inclusionProbability": 0.34210526315789475
+        },
+        {
+          "id": "sA4bmLI5fzg",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 64.94796194444444,
+          "views": 26,
+          "stratumId": "early:low",
+          "weight": 2.923076923076923,
+          "inclusionProbability": 0.34210526315789475
+        },
+        {
+          "id": "uXc_fawNRxI",
+          "authorId": "UCh4JEUDwGaAPeilfqgAA-NQ",
+          "ageHours": 16.86240638888889,
+          "views": 518,
+          "stratumId": "recent:middle",
+          "weight": 1,
+          "inclusionProbability": 1
+        },
+        {
+          "id": "ZvmZqBLgD1Q",
+          "authorId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+          "ageHours": 43.08907305555555,
+          "views": 40,
+          "stratumId": "early:low",
+          "weight": 2.923076923076923,
+          "inclusionProbability": 0.34210526315789475
+        },
+        {
+          "id": "MQcAvZsHpkw",
+          "authorId": "UC0MstVtiKbM1bt4BnOG5Hnw",
+          "ageHours": 78.48768416666667,
+          "views": 1442,
+          "stratumId": "mid:above",
+          "weight": 2,
+          "inclusionProbability": 0.5
+        },
+        {
+          "id": "Sj2S12oRdjw",
+          "authorId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+          "ageHours": 186.14823972222223,
+          "views": 378,
+          "stratumId": "older:moderate",
+          "weight": 2.3333333333333335,
+          "inclusionProbability": 0.42857142857142855
+        },
+        {
+          "id": "6zGM2qGYtik",
+          "authorId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+          "ageHours": 183.29435083333334,
+          "views": 85,
+          "stratumId": "older:low",
+          "weight": 2,
+          "inclusionProbability": 0.5
+        },
+        {
+          "id": "22ZzoYOkw_k",
+          "authorId": "UC-LO8VPdb2ZCENweVguDDHA",
+          "ageHours": 29.122128611111112,
+          "views": 73,
+          "stratumId": "early:low",
+          "weight": 2.923076923076923,
+          "inclusionProbability": 0.34210526315789475
+        },
+        {
+          "id": "R2qcLWPtRq0",
+          "authorId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+          "ageHours": 165.19296194444445,
+          "views": 1031,
+          "stratumId": "mid:high",
+          "weight": 2.9,
+          "inclusionProbability": 0.3448275862068966
+        }
+      ],
+      "supplement": {
+        "algorithm": "author-coverage-supplement-v1",
+        "items": [
+          {
+            "id": "sO2J5s52u-I",
+            "authorId": "UCsUIn2CqRbF0_Aorq4S1bOg",
+            "ageHours": 117.21712861111111,
+            "views": 434,
+            "stratumId": "mid:moderate",
+            "reason": "author_not_in_core_sample"
+          },
+          {
+            "id": "0RgqBGoP7IU",
+            "authorId": "UChEx_u7IICWOgqjAuR4gFUg",
+            "ageHours": 162.37935083333332,
+            "views": 480,
+            "stratumId": "mid:moderate",
+            "reason": "author_not_in_core_sample"
+          },
+          {
+            "id": "Mebzc-GvxQQ",
+            "authorId": "UCQdVF1sRZPj_phPL3qpqcDQ",
+            "ageHours": 111.34046194444444,
+            "views": 1229,
+            "stratumId": "mid:high",
+            "reason": "author_not_in_core_sample"
+          },
+          {
+            "id": "IFdzgA-NKbY",
+            "authorId": "UCCnHsxgNRpwx2SJfDenOnXw",
+            "ageHours": 183.7149063888889,
+            "views": 24,
+            "stratumId": "older:low",
+            "reason": "author_not_in_core_sample"
+          }
+        ],
+        "combinedAuthors": 12
+      }
+    }
+  }
+}

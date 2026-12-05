@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "okayanaya-release-plan-2026-12-11",
+      "projectId": "new-song",
+      "date": "2026-12-11",
+      "time": "00:00",
+      "kind": "release",
+      "status": "planned",
+      "title": "Премьера песни «Окаянная»",
+      "description": "Запланированная дата выхода на музыкальных площадках. Фактический релиз необходимо подтвердить после его наступления.",
+      "sourceLabel": "Clubnika — страница релиза, текущая конфигурация site-config.js",
+      "sourceUrl": "https://aicheif.github.io/Clubnika/release.html",
+      "updatedAt": "2026-12-05T11:33:41.6876749Z"
+    },
+    {
+      "id": "remix-measurement-start-2026-12-05",
+      "projectId": null,
+      "date": "2026-12-05",
+      "time": "14:09",
+      "kind": "measurement",
+      "status": "confirmed",
+      "title": "Начат регулярный сбор контрольных замеров",
+      "description": "Первый сохранённый снимок «Окаянной» в режиме measurement. Обновление известных роликов без повторного сканирования; сохранение просмотров и лайков. В этот день настроена ежечасная задача Windows. Набор и полнота данных до и после изменения могут различаться.",
+      "sourceLabel": "Data/remixes/new-song/history.json, первый снимок measurement: 2026-12-05T11:09:16.4014599Z",
+      "sourceUrl": null,
+      "updatedAt": "2026-12-05T11:33:41.6876749Z"
+    },
+    {
+      "id": "okayanaya-100000-observed-2026-12-05",
+      "projectId": "new-song",
+      "date": "2026-12-05",
+      "time": "14:09",
+      "kind": "observation",
+      "status": "confirmed",
+      "title": "В каталоге зафиксировано более 100 000 просмотров",
+      "description": "В снимке в 14:09 МСК зафиксировано 100 243 просмотра; это момент обнаружения достижения, а не точное время пересечения порога.",
+      "sourceLabel": "Data/remixes/new-song/history.json, снимок 2026-12-05T11:09:16.4014599Z",
+      "sourceUrl": null,
+      "updatedAt": "2026-12-05T11:33:41.6876749Z"
+    },
+    {
+      "id": "okayanaya-classification-sample-2026-12-05",
+      "projectId": "new-song",
+      "date": "2026-12-05",
+      "time": null,
+      "kind": "measurement",
+      "status": "confirmed",
+      "title": "Зафиксирована исследовательская выборка для разметки",
+      "description": "Отобраны 72 ролика из 191 и отдельно 4 работы авторов, не попавших в основную выборку. Это изменение методологии исследований, а не акция по продвижению.",
+      "sourceLabel": "Data/remixes/classification-samples.json",
+      "sourceUrl": null,
+      "updatedAt": "2026-12-05T11:33:41.6876749Z"
+    },
+    {
+      "id": "okayanaya-release-date-change-2026-12-04",
+      "projectId": "new-song",
+      "date": "2026-12-04",
+      "time": "15:56",
+      "kind": "website",
+      "status": "confirmed",
+      "title": "В конфигурации Clubnika изменена дата премьеры",
+      "description": "В репозитории дата выхода установлена на 11 декабря 2026 года, 00:00 МСК. Время записи соответствует коммиту, а не подтверждённому времени публикации сайта.",
+      "sourceLabel": "Clubnika, коммит 349c9e9, site-config.js",
+      "sourceUrl": "https://github.com/aicheif/Clubnika/commit/349c9e9",
+      "updatedAt": "2026-12-05T11:33:41.6876749Z"
+    },
+    {
+      "id": "nika-stream-2026-12-03",
+      "projectId": null,
+      "date": "2026-12-03",
+      "time": null,
+      "kind": "stream",
+      "status": "confirmed",
+      "title": "Музыкальный прямой эфир Ники",
+      "description": "Эфир присутствует в архиве исполнений Clubnika. Факт призыва к созданию ремиксов и точное время начала не подтверждены этой записью.",
+      "sourceLabel": "Запись эфира 03.12.2026 в YouTube и архиве Clubnika",
+      "sourceUrl": "https://www.youtube.com/watch?v=Z-Y57AZh2cQ",
+      "updatedAt": "2026-12-05T11:33:41.6876749Z"
+    },
+    {
+      "id": "okayanaya-preliminary-december-shift-2026-12-02",
+      "projectId": "new-song",
+      "date": "2026-12-02",
+      "time": null,
+      "kind": "observation",
+      "status": "preliminary",
+      "title": "Предварительный сигнал изменения охвата публикаций",
+      "description": "Обнаружен 5 декабря при сравнении когорт через 72 часа. 2 декабря — ориентировочная граница исследуемого изменения, а не подтверждённая дата внешнего события или изменений алгоритма YouTube. Покрытие замеров неодинаково.",
+      "sourceLabel": "Когортный анализ Brodyaga и независимая проверка Claude",
+      "sourceUrl": null,
+      "updatedAt": "2026-12-05T11:33:41.6876749Z"
+    }
+  ]
+}

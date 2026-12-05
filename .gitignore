@@ -2,6 +2,9 @@
 !/Tools/Test-RemixUX.mjs
 !/Tools/Test-RemixEvents.mjs
 !/Tools/Test-RemixStudies.mjs
+!/Tools/New-RemixSample.mjs
+!/Tools/Test-RemixSample.mjs
+!/Tools/Test-RemixJournal.mjs
 !/Tools/Export-RemixAI.ps1
 !/Tools/Export-RemixAI.mjs
 /Exports/
