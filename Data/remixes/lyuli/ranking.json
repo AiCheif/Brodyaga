@@ -1,66 +1,60 @@
 {
-    "schemaVersion":  1,
-    "song":  "Люли",
-    "updatedAt":  "2026-12-05T17:31:52.5551467Z",
-    "collectionMode":  "discovery",
-    "lastDiscoveryAt":  "2026-12-05T17:31:52.5551467Z",
-    "sourceVideoIds":  [
-
-                       ],
-    "discoveredVideoIds":  [
-                               "F4xoCt1ze04"
-                           ],
-    "excludedChannelVideos":  [
-
-                              ],
-    "stats":  {
-                  "inputEntries":  0,
-                  "sourceUniqueVideos":  0,
-                  "previouslyKnownVideos":  1,
-                  "channelMatches":  0,
-                  "uniqueInputVideos":  1,
-                  "unavailableVideos":  0,
-                  "excludedArtistVideos":  0,
-                  "excludedChannelVideos":  0,
-                  "videoCount":  1,
-                  "authorCount":  1,
-                  "views":  15,
-                  "viewsKnownCount":  1
-              },
-    "unavailableVideoIds":  [
-
-                            ],
-    "authors":  [
-                    {
-                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
-                        "name":  "Максим Авдошин",
-                        "url":  "https://www.youtube.com/channel/UC0MstVtiKbM1bt4BnOG5Hnw",
-                        "avatar":  "https://yt3.ggpht.com/43m7VDRA4VC1qrDuC99KDMiO49ioBWeQHUYm8FFuj4-3QnQem_oICbsNHUvsfyniDPzu1LMt4Q=s88-c-k-c0x00ffffff-no-rj",
-                        "videoCount":  1,
-                        "views":  15,
-                        "viewsKnownCount":  1,
-                        "likes":  1,
-                        "likesKnownCount":  1,
-                        "bestVideoId":  "F4xoCt1ze04",
-                        "videoIds":  [
-                                         "F4xoCt1ze04"
-                                     ],
-                        "rank":  1
-                    }
-                ],
-    "videos":  [
-                   {
-                       "id":  "F4xoCt1ze04",
-                       "url":  "https://www.youtube.com/shorts/F4xoCt1ze04",
-                       "title":  "#ника моисеева#люли#авторская песня#рек",
-                       "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
-                       "channelTitle":  "Максим Авдошин",
-                       "publishedAt":  "2026-12-05T15:11:10Z",
-                       "durationSeconds":  25,
-                       "observedAt":  "2026-12-05T17:31:52.5449976Z",
-                       "views":  15,
-                       "likes":  1,
-                       "thumbnail":  "https://i.ytimg.com/vi/F4xoCt1ze04/hqdefault.jpg"
-                   }
-               ]
+  "schemaVersion": 1,
+  "song": "Люли",
+  "updatedAt": "2026-12-05T18:45:49.7091171Z",
+  "collectionMode": "discovery",
+  "lastDiscoveryAt": "2026-12-05T18:45:49.7091171Z",
+  "sourceVideoIds": [],
+  "discoveredVideoIds": [
+    "F4xoCt1ze04"
+  ],
+  "excludedChannelVideos": [],
+  "stats": {
+    "inputEntries": 0,
+    "sourceUniqueVideos": 0,
+    "previouslyKnownVideos": 1,
+    "channelMatches": 0,
+    "uniqueInputVideos": 1,
+    "unavailableVideos": 0,
+    "excludedArtistVideos": 0,
+    "excludedChannelVideos": 0,
+    "videoCount": 1,
+    "authorCount": 1,
+    "views": 15,
+    "viewsKnownCount": 1
+  },
+  "unavailableVideoIds": [],
+  "authors": [
+    {
+      "channelId": "UC0MstVtiKbM1bt4BnOG5Hnw",
+      "name": "Максим Авдошин",
+      "url": "https://www.youtube.com/channel/UC0MstVtiKbM1bt4BnOG5Hnw",
+      "avatar": "https://yt3.ggpht.com/43m7VDRA4VC1qrDuC99KDMiO49ioBWeQHUYm8FFuj4-3QnQem_oICbsNHUvsfyniDPzu1LMt4Q=s88-c-k-c0x00ffffff-no-rj",
+      "videoCount": 1,
+      "views": 15,
+      "viewsKnownCount": 1,
+      "likes": 1,
+      "likesKnownCount": 1,
+      "bestVideoId": "F4xoCt1ze04",
+      "videoIds": [
+        "F4xoCt1ze04"
+      ],
+      "rank": 1
+    }
+  ],
+  "videos": [
+    {
+      "id": "F4xoCt1ze04",
+      "url": "https://www.youtube.com/shorts/F4xoCt1ze04",
+      "title": "#ника моисеева#люли#авторская песня#рек",
+      "channelId": "UC0MstVtiKbM1bt4BnOG5Hnw",
+      "channelTitle": "Максим Авдошин",
+      "publishedAt": "2026-12-05T15:11:10Z",
+      "durationSeconds": 25,
+      "observedAt": "2026-12-05T18:45:49.7068662Z",
+      "views": 15,
+      "likes": 1,
+      "thumbnail": "https://i.ytimg.com/vi/F4xoCt1ze04/hqdefault.jpg"
+    }
+  ]
 }
