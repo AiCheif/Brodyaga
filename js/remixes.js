@@ -17,6 +17,40 @@
   const link = (url, label, cls) => { const a=el('a',cls,label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a; };
   let historySnapshots=[];
   const signed=n=>(n>0?'+':'')+fmt(n);
+  let researchPromise;
+  async function renderResearch(project){
+    const root=$('rank-research-section');
+    root.replaceChildren(el('h2','','Исследования'),el('p','rank-analysis-note','Аналитические записки, наблюдения и рекомендации. Данные в каждой записи зафиксированы на момент её подготовки.'));
+    const status=el('p','rank-analysis-note','Загрузка записок…');root.append(status);
+    try{
+      researchPromise??=fetch('./Data/remixes/research.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('research');return r.json();}).catch(error=>{researchPromise=null;throw error;});
+      const data=await researchPromise;
+      if(!root.contains(status))return;
+      status.remove();
+      const notes=(data.notes||[]).filter(n=>n.projectId===project.id||!n.projectId).sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt)||b.id.localeCompare(a.id));
+      if(!notes.length){root.append(el('p','rank-empty','Для этого проекта пока нет аналитических записок.'));return;}
+      const select=el('select','rank-research-filter');select.setAttribute('aria-label','Рубрика исследований');const all=el('option','','Все рубрики');all.value='';select.append(all);
+      for(const category of [...new Set(notes.map(n=>n.category).filter(Boolean))]){const option=el('option','',category);option.value=category;select.append(option);}
+      const toolbar=el('div','rank-research-toolbar');toolbar.append(el('span','',`${project.title} · ${notes.length} записок`),select);root.append(toolbar);
+      const list=el('div','rank-research-list');root.append(list);
+      const requested=new URLSearchParams(location.search).get('note');
+      function draw(){
+        list.replaceChildren();const filtered=notes.filter(n=>!select.value||n.category===select.value);
+        filtered.forEach((note,index)=>{
+          const article=el('details','rank-research-note');article.id='research-'+note.id;article.open=requested?note.id===requested:index===0;
+          const summary=el('summary','rank-research-summary'),heading=el('div');const meta=el('div','rank-research-meta');meta.append(el('span','rank-research-category',note.category),el('time','',new Intl.DateTimeFormat('ru-RU',{dateStyle:'long',timeZone:'Europe/Moscow'}).format(new Date(note.publishedAt+'T12:00:00Z'))));heading.append(meta,el('h3','',note.title),el('p','rank-research-lead',note.lead));summary.append(heading,el('span','rank-research-chevron','⌄'));article.append(summary);
+          const body=el('div','rank-research-body');const byline=el('p','rank-research-byline',`${note.author||'Аналитика Brodyaga'}${note.dataAsOf?' · Данные на '+dateTime(note.dataAsOf):''}`);body.append(byline);
+          if(note.metrics?.length){const metrics=el('div','rank-history-summary rank-research-metrics');for(const m of note.metrics){const item=el('div');item.append(el('small','',m.label),el('strong','',m.value));metrics.append(item);}body.append(metrics);}
+          for(const section of note.sections||[]){const part=el('section','rank-research-part');part.append(el('h4','',section.title));for(const p of section.paragraphs||[])part.append(el('p','',p));if(section.items?.length){const ul=el('ul');for(const item of section.items)ul.append(el('li','',item));part.append(ul);}
+            if(section.videos?.length){const grid=el('div','rank-research-videos');for(const v of section.videos){if(!/^[A-Za-z0-9_-]{11}$/.test(v.id))continue;const card=link(videoURL(v.id),'','rank-research-video');const img=el('img');img.src=`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`;img.alt='';img.loading='lazy';const copy=el('div');copy.append(el('strong','',v.author),el('small','',`${fmt(v.views)} просмотров · ${fmt(v.likes)} лайков`),el('p','',v.caption));card.append(img,copy);grid.append(card);}part.append(grid);}body.append(part);}
+          if(note.confidence){const confidence=el('aside','rank-research-confidence');confidence.append(el('strong','','Достоверность выводов'),el('p','',note.confidence));body.append(confidence);}
+          const permalink=`remixes.html?song=${encodeURIComponent(project.id)}&mode=research&note=${encodeURIComponent(note.id)}`;const actions=el('div','rank-research-actions');actions.append(link(permalink,'Ссылка на записку ↗','outline'));body.append(actions);article.append(body);list.append(article);
+        });
+      }
+      select.addEventListener('change',draw);draw();
+      if(requested&&!root.hidden){const target=document.getElementById('research-'+requested);if(target)target.scrollIntoView({block:'start'});}
+    }catch{if(root.contains(status))status.textContent='Не удалось загрузить записки. Попробуйте открыть вкладку снова.';else if(!root.querySelector('.rank-research-list'))root.append(el('p','rank-empty','Не удалось загрузить записки.'));}
+  }
   function renderAnalysis(videos,authors,snapshots,updatedAt){
     const root=$('rank-analysis-section');root.replaceChildren();
     root.append(el('h2','','Аналитика проекта'));
@@ -191,10 +225,12 @@
         mode=next;page=1;$('rank-search').value='';
         $('rank-pending-section').hidden=mode!=='new'||!pending.length;
         $('rank-category-control').hidden=mode!=='videos'||!project.categories;
-        for(const key of ['new','authors','videos','analysis'])$('rank-mode-'+key).setAttribute('aria-pressed',String(key===mode));
+        for(const key of ['new','authors','videos','analysis','research'])$('rank-mode-'+key).setAttribute('aria-pressed',String(key===mode));
         $('rank-new-section').hidden=mode!=='new';
-        $('rank-catalog-section').hidden=mode==='new'||mode==='analysis';
+        $('rank-catalog-section').hidden=mode==='new'||mode==='analysis'||mode==='research';
         $('rank-analysis-section').hidden=mode!=='analysis';
+        $('rank-research-section').hidden=mode!=='research';
+        if(mode==='research'){renderResearch(project);return;}
         if(mode==='analysis'){renderAnalysis(videos,authors,snapshots,data.updatedAt);return;}
         if(mode==='new'){if(!newest.length)$('rank-new-list').replaceChildren(el('p','rank-empty',videos.length?'Новые ролики не найдены':'Пока здесь нет роликов. Совсем скоро появятся ваши видео под эту песню!'));return;}
         $('rank-heading').textContent=mode==='authors'?'Авторы':'Рейтинг роликов';
@@ -226,7 +262,7 @@
         $('rank-list').replaceChildren(...rows);if(!rows.length)$('rank-list').append(el('p','empty','Авторы не найдены'));
         $('rank-count').textContent=`Авторов: ${rows.length} из ${authors.length}`;
       }
-      $('rank-category').addEventListener('change',()=>{page=1;render();});$('rank-sort').addEventListener('change',()=>{page=1;render();});$('rank-search').addEventListener('input',()=>{page=1;render();});$('rank-mode-new').addEventListener('click',()=>switchMode('new'));$('rank-mode-authors').addEventListener('click',()=>switchMode('authors'));$('rank-mode-videos').addEventListener('click',()=>switchMode('videos'));$('rank-mode-analysis').addEventListener('click',()=>switchMode('analysis'));switchMode('new');
+      $('rank-category').addEventListener('change',()=>{page=1;render();});$('rank-sort').addEventListener('change',()=>{page=1;render();});$('rank-search').addEventListener('input',()=>{page=1;render();});$('rank-mode-new').addEventListener('click',()=>switchMode('new'));$('rank-mode-authors').addEventListener('click',()=>switchMode('authors'));$('rank-mode-videos').addEventListener('click',()=>switchMode('videos'));$('rank-mode-analysis').addEventListener('click',()=>switchMode('analysis'));$('rank-mode-research').addEventListener('click',()=>switchMode('research'));switchMode(new URLSearchParams(location.search).get('mode')==='research'?'research':'new');
     }catch{ const error=$('rank-load-error');error.textContent='Не удалось загрузить рейтинг. Обновите страницу.';error.hidden=false;$('rank-count').textContent=error.textContent; }
   }
   init();
