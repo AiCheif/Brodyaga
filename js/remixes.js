@@ -2,7 +2,15 @@
   const $ = id => document.getElementById(id);
   const fmt = n => n == null ? '—' : new Intl.NumberFormat('ru-RU').format(n);
   const dateTime = value => new Intl.DateTimeFormat('ru-RU',{dateStyle:'long',timeStyle:'short',timeZone:'Europe/Moscow'}).format(new Date(value))+' МСК';
-  const growthText = info => info?.value == null ? 'Нет данных' : (info.approximate?'≈ ':'')+fmt(info.value);
+  const growthText = info => {
+    if(info?.value==null)return 'Нет данных';
+    if(info.partial){
+      const minutes=Math.floor(info.durationMs/60000),hours=Math.floor(minutes/60),days=Math.floor(hours/24);
+      const period=days?`${days} д ${hours%24} ч`:hours?`${hours} ч`:`${Math.max(1,minutes)} мин`;
+      return `${info.value>0?'+':''}${fmt(info.value)} за ${period}`;
+    }
+    return (info.approximate?'≈ ':'')+fmt(info.value);
+  };
   const el = (tag, cls, text) => { const node=document.createElement(tag); if(cls)node.className=cls; if(text!=null)node.textContent=text; return node; };
   const channelURL = id => `https://www.youtube.com/channel/${id}`;
   const videoURL = id => `https://www.youtube.com/shorts/${id}`;

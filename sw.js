@@ -1,6 +1,6 @@
-const CACHE = 'brodyaga-shell-v8';
+const CACHE = 'brodyaga-shell-v9';
 const SHELL = [
-  './audio.html', './remixes.html', './js/remixes.js?v=13', './js/remix-metrics.js?v=3', './css/remixes.css', './manifest.webmanifest', './site-settings.js',
+  './audio.html', './remixes.html', './js/remixes.js?v=14', './js/remix-metrics.js?v=4', './css/remixes.css', './manifest.webmanifest', './site-settings.js',
   './css/site-fonts.css?v=2', './css/site-themes.css', './css/site-common.css?v=12',
   './css/audio-player.css?v=14', './css/site-video-player.css?v=1',
   './js/site-video-player.js?v=1', './js/audio-player.js?v=11', './js/app-install.js?v=1', './js/analytics.js?v=1',

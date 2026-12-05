@@ -9,10 +9,16 @@
       if(views===null||!Number.isFinite(age)||age<0)return {value:null};
       if(age<=days)return {value:views,from:video.publishedAt,newVideo:true,approximate:false};
       const target=end-days*day;
-      const baseline=snapshots.filter(s=>{
+      const available=snapshots.filter(s=>{
         const time=Date.parse(s.updatedAt), count=s.views?.[video.id];
-        return time>=published&&time<end&&Math.abs(time-target)<=tolerance&&Number.isFinite(count)&&count>=0;
-      }).sort((a,b)=>Math.abs(Date.parse(a.updatedAt)-target)-Math.abs(Date.parse(b.updatedAt)-target))[0];
+        return time>=published&&time<end&&Number.isFinite(count)&&count>=0;
+      });
+      const baseline=available.filter(s=>Math.abs(Date.parse(s.updatedAt)-target)<=tolerance)
+        .sort((a,b)=>Math.abs(Date.parse(a.updatedAt)-target)-Math.abs(Date.parse(b.updatedAt)-target))[0];
+      if(!baseline){
+        const partial=available.filter(s=>Date.parse(s.updatedAt)>target).sort((a,b)=>Date.parse(a.updatedAt)-Date.parse(b.updatedAt))[0];
+        return partial?{value:views-partial.views[video.id],from:partial.updatedAt,partial:true,durationMs:end-Date.parse(partial.updatedAt)}:{value:null};
+      }
       const previous=baseline?.views[video.id];
       if(!Number.isFinite(previous))return {value:null};
       return {value:views-previous,from:baseline.updatedAt,approximate:Math.abs(Date.parse(baseline.updatedAt)-target)>60000};
