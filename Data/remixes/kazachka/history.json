@@ -1,3 +1,20 @@
 {
-  "snapshots": []
+    "snapshots":  [
+                      {
+                          "updatedAt":  "2026-12-05T17:32:06.7619227Z",
+                          "views":  {
+                                        "SkDlCBnBDQE":  90,
+                                        "TbQaoJtENTw":  38
+                                    },
+                          "likes":  {
+                                        "SkDlCBnBDQE":  4,
+                                        "TbQaoJtENTw":  2
+                                    },
+                          "observedAt":  {
+                                             "SkDlCBnBDQE":  "2026-12-05T17:32:06.7554216Z",
+                                             "TbQaoJtENTw":  "2026-12-05T17:32:06.7554216Z"
+                                         },
+                          "collectionMode":  "discovery"
+                      }
+                  ]
 }

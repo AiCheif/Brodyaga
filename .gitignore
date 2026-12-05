@@ -9,5 +9,12 @@
 !/Tools/Test-RemixCatalog.mjs
 !/Tools/Export-RemixAI.ps1
 !/Tools/Export-RemixAI.mjs
+!/Tools/Update-Shorts.mjs
+!/Tools/Test-Shorts.mjs
+!/Tools/Update-ShortsAnalytics.mjs
+!/Tools/ShortsStudies.mjs
+!/Tools/Install-ShortsMeasurements.ps1
+!/Tools/Run-ShortsMeasurements.ps1
 /Exports/
+/Private/
 /.remix-update.lock

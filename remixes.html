@@ -19,13 +19,14 @@
   <link rel="stylesheet" href="css/remix-journal.css?v=1">
   <link rel="stylesheet" href="css/remix-analysis-layout.css?v=1">
   <link rel="stylesheet" href="css/brodyaga-shell.css?v=3">
+  <script src="js/site-live-player.js?v=1" defer></script>
 </head>
 <body class="brodyaga-body">
 <main class="wrap brodyaga-page shorts-page rank-page">
 <section class="shorts-section rank-section brodyaga-panel">
 <header class="brodyaga-header">
   <div class="brodyaga-brand"><img src="icon-brodyaga-192.png" width="44" height="44" alt=""><div><strong>Бродяга</strong></div></div>
-  <nav class="brodyaga-nav" aria-label="Разделы Brodyaga"><a href="audio.html">♫ Аудиотека</a><a href="remixes.html" aria-current="page">▥ Ремиксы</a></nav>
+  <nav class="brodyaga-nav" aria-label="Разделы Brodyaga"><a href="audio.html">♫ Аудиотека</a><a href="remixes.html" aria-current="page">▥ Ремиксы</a><a href="shorts.html">▶ Шортсы</a></nav>
   <div class="brodyaga-controls"><label class="brodyaga-theme-control"><span>Тема</span><select id="theme-picker" aria-label="Цветовая тема"><option value="scarlet">Красно-золотая</option><option value="berry">Клубничная</option><option value="winter">Зимняя сказка</option><option value="lavender">Лавандовая</option><option value="honey">Медовая</option><option value="lime">Лаймовая</option><option value="coral">Коралловая</option></select></label><button type="button" class="outline brodyaga-install" id="app-install" aria-label="Установить приложение" title="Установить приложение">↓ <span>Установить</span></button></div>
 </header>
 <div class="brodyaga-title"><div class="eyebrow">Аналитика Shorts</div><h1>Ремиксы</h1><p>Статистика, авторы и исследования</p></div>
@@ -33,6 +34,7 @@
 <div class="rank-analytics-preference brodyaga-consent" id="analytics-preference" role="region" aria-label="Согласие на статистику Brodyaga" hidden><span>Разрешить Google Analytics собирать статистику использования Brodyaga (аудиотеки и ремиксов) для улучшения интерфейса?</span><button type="button" class="outline" id="analytics-allow">Разрешить</button><button type="button" class="outline" id="analytics-deny">Нет, спасибо</button></div>
 <div class="rank-projects-label">Выбрать проект</div><div class="rank-projects" id="rank-projects" aria-label="Проекты"></div>
 <h2 id="rank-song">Песня</h2><p id="rank-load-error" class="rank-load-error" role="status" hidden></p>
+  <details id="remix-candidate-panel" hidden><summary id="remix-candidate-summary">Кандидаты</summary><p id="remix-candidate-time"></p><div id="remix-candidate-list"></div></details>
 <div class="rank-data-status"><strong id="rank-updated">Загрузка статистики…</strong><span id="rank-freshness" hidden>Ожидает обновления (данные старше суток)</span></div>
 <div class="rank-stats" aria-label="Общая статистика">
 <div><strong id="rank-videos">-</strong><span>Shorts</span></div><div><strong id="rank-authors">-</strong><span>Авторов</span></div><div><strong id="rank-views">-</strong><span>Просмотров</span></div><div><strong id="rank-best">-</strong><span id="rank-best-label">Макс. просмотров</span><a id="rank-best-link" target="_blank" rel="noopener noreferrer" hidden>Макс. просмотров</a></div>
@@ -72,5 +74,6 @@
 <script src="js/remix-classify.js?v=4"></script>
 <script src="js/remix-events.js?v=3"></script>
 <script src="js/remixes.js?v=32"></script>
+<script src="js/remix-candidates.js?v=1"></script>
 <script src="js/app-install.js?v=1"></script>
 </body></html>

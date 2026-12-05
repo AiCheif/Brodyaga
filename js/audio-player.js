@@ -160,6 +160,7 @@
   function showVolume(open){volumePanel.hidden=!open;volumeToggle.setAttribute('aria-expanded',String(open));}volumeToggle.onclick=()=>showVolume(volumePanel.hidden);document.addEventListener('click',e=>{if(!e.target.closest('.audio-volume-control'))showVolume(false);});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!volumePanel.hidden){showVolume(false);volumeToggle.focus();}});
   for(const event of ['timeupdate','durationchange','loadedmetadata','seeked'])audio.addEventListener(event,()=>paintRange($('seek')));
   document.addEventListener('click',e=>{if(!e.target.closest('a[data-video-player="always"]')||e.button!==0)return;clearTimeout(retryTimer);retryTimer=0;wantsPlayback=false;audio.pause();setLoading(false);},true);
+  window.addEventListener('brodyaga:live-open',()=>{clearTimeout(retryTimer);retryTimer=0;wantsPlayback=false;audio.pause();setLoading(false);});
   for(const event of ['timeupdate','durationchange','seeked'])audio.addEventListener(event,updateQueueDuration);
   for(const name of ['play','pause','ended']) audio.addEventListener(name,playbackState);
   for(const name of ['timeupdate','durationchange','loadedmetadata']) audio.addEventListener(name,updateTime);

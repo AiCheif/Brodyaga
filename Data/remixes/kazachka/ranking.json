@@ -1,33 +1,81 @@
 {
-  "schemaVersion": 1,
-  "song": "Казачка",
-  "updatedAt": null,
-  "sourceVideoIds": [],
-  "discoveredVideoIds": [
-    "SkDlCBnBDQE",
-    "TbQaoJtENTw"
-  ],
-  "excludedChannelVideos": [],
-  "unavailableVideoIds": [],
-  "stats": {
-    "videoCount": 2,
-    "authorCount": null,
-    "views": null,
-    "viewsKnownCount": 0
-  },
-  "authors": [],
-  "videos": [
-    {
-      "id": "SkDlCBnBDQE",
-      "title": "Ремикс — Казачка",
-      "views": null,
-      "likes": null
-    },
-    {
-      "id": "TbQaoJtENTw",
-      "title": "Ремикс — Казачка",
-      "views": null,
-      "likes": null
-    }
-  ]
+    "schemaVersion":  1,
+    "song":  "Казачка",
+    "updatedAt":  "2026-12-05T17:32:06.7619227Z",
+    "collectionMode":  "discovery",
+    "lastDiscoveryAt":  "2026-12-05T17:32:06.7619227Z",
+    "sourceVideoIds":  [
+
+                       ],
+    "discoveredVideoIds":  [
+                               "SkDlCBnBDQE",
+                               "TbQaoJtENTw"
+                           ],
+    "excludedChannelVideos":  [
+
+                              ],
+    "stats":  {
+                  "inputEntries":  0,
+                  "sourceUniqueVideos":  0,
+                  "previouslyKnownVideos":  2,
+                  "channelMatches":  0,
+                  "uniqueInputVideos":  2,
+                  "unavailableVideos":  0,
+                  "excludedArtistVideos":  0,
+                  "excludedChannelVideos":  0,
+                  "videoCount":  2,
+                  "authorCount":  1,
+                  "views":  128,
+                  "viewsKnownCount":  2
+              },
+    "unavailableVideoIds":  [
+
+                            ],
+    "authors":  [
+                    {
+                        "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
+                        "name":  "Максим Авдошин",
+                        "url":  "https://www.youtube.com/channel/UC0MstVtiKbM1bt4BnOG5Hnw",
+                        "avatar":  "https://yt3.ggpht.com/43m7VDRA4VC1qrDuC99KDMiO49ioBWeQHUYm8FFuj4-3QnQem_oICbsNHUvsfyniDPzu1LMt4Q=s88-c-k-c0x00ffffff-no-rj",
+                        "videoCount":  2,
+                        "views":  128,
+                        "viewsKnownCount":  2,
+                        "likes":  6,
+                        "likesKnownCount":  2,
+                        "bestVideoId":  "SkDlCBnBDQE",
+                        "videoIds":  [
+                                         "SkDlCBnBDQE",
+                                         "TbQaoJtENTw"
+                                     ],
+                        "rank":  1
+                    }
+                ],
+    "videos":  [
+                   {
+                       "id":  "SkDlCBnBDQE",
+                       "url":  "https://www.youtube.com/shorts/SkDlCBnBDQE",
+                       "title":  "#ника моисеева#казачка#авторская песня#рек",
+                       "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
+                       "channelTitle":  "Максим Авдошин",
+                       "publishedAt":  "2026-12-04T14:26:24Z",
+                       "durationSeconds":  13,
+                       "observedAt":  "2026-12-05T17:32:06.7554216Z",
+                       "views":  90,
+                       "likes":  4,
+                       "thumbnail":  "https://i.ytimg.com/vi/SkDlCBnBDQE/hqdefault.jpg"
+                   },
+                   {
+                       "id":  "TbQaoJtENTw",
+                       "url":  "https://www.youtube.com/shorts/TbQaoJtENTw",
+                       "title":  "#ника моисеева#казачка#авторская песня#рек",
+                       "channelId":  "UC0MstVtiKbM1bt4BnOG5Hnw",
+                       "channelTitle":  "Максим Авдошин",
+                       "publishedAt":  "2026-12-04T15:07:46Z",
+                       "durationSeconds":  16,
+                       "observedAt":  "2026-12-05T17:32:06.7554216Z",
+                       "views":  38,
+                       "likes":  2,
+                       "thumbnail":  "https://i.ytimg.com/vi/TbQaoJtENTw/hqdefault.jpg"
+                   }
+               ]
 }

@@ -22,6 +22,14 @@
       "shortsVideoId": "ihHUpuzonco"
     },
     {
+      "id": "lyuli",
+      "title": "Люли",
+      "sources": "Data/remixes/lyuli/sources.json",
+      "ranking": "Data/remixes/lyuli/ranking.json",
+      "history": "Data/remixes/lyuli/history.json",
+      "coverVideoId": "F4xoCt1ze04"
+    },
+    {
       "id": "nika-shorts",
       "title": "Ремиксы на Shorts Ники",
       "sources": "Data/remixes/nika-shorts/sources.json",

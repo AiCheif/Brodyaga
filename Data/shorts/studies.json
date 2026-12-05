@@ -1,0 +1,7246 @@
+{
+  "updatedAt": "2026-12-05T16:49:28.084Z",
+  "snapshots": 4,
+  "groups": {
+    "personal": {
+      "videos": 9,
+      "views": 717568,
+      "likes": 12256,
+      "likesKnown": 9
+    },
+    "original": {
+      "videos": 59,
+      "views": 1925583,
+      "likes": 66572,
+      "likesKnown": 59
+    },
+    "translation": {
+      "videos": 109,
+      "views": 45789993,
+      "likes": 813728,
+      "likesKnown": 109
+    },
+    "cover": {
+      "videos": 201,
+      "views": 26625247,
+      "likes": 958285,
+      "likesKnown": 201
+    }
+  },
+  "videos": [
+    {
+      "id": "FPa3OquFUHQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "CehR7wqdMgI",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": {
+          "views": 10160,
+          "likes": 514,
+          "comments": 191,
+          "measuredAt": "2026-12-05T16:28:32.036Z",
+          "ageHours": 71.96806555555555
+        },
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "8WYS42G1WNI",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "CWLd3CSnxoY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "4_LbOZCFSVM",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "TsYn4OTsaMs",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "vyMj33pmzcs",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Zv6DJEu5Ny8",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "3gGi0q5riTM",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "yrNh4uKwr40",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Kbz60kNbF48",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "7Nm_7JMolnM",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "OUXECJKf-qU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "XSWhiMWP0Fc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "ihn7vK7q4b4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "8UnzUfKA9r8",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "xIjcVzJ--hE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "r3JSmSuYJiE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "kSt_CrmXWNU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "SAUIlQf6a2Y",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "ev3qcpFon38",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "qg24DHQJTUU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "XOec04v4taU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Um8EXrY4OMk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "eRKmwGToEqM",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "ePV8OTcu2k4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "M7JSr6UEoo8",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "ihHUpuzonco",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "a3c9wEnQ93g",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "CdHerAiRIPw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "3Rd36fzV-bQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "cWcw6eFTcQ0",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "FOYz0rFaSLA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "NLd-FXP9ozU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "XRDqd11pEzU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Vp5uafdkO5M",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "k_9b9WHPxxo",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "0LyVKUd0b80",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "rRDE0g7ExP0",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "f7BGVHSArd8",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "C0EHQbjUpb0",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "NBNBbafM62M",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "ej_udK9X3FU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "bSD2r7A6-84",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "mrdPBGwZMNE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "cqF-kr8ATAw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "N_iSNX62FUQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "wSekssw7o40",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "NYx7MKGl1NE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "4boGpR6zpMw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "1mbLAOK78OA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "-Bvfzj5cr84",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "QB4o5M1rVYk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "cqdLI1BRKtw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "blWN5ADlDJ4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "_jyEpMWKzdc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "VNkZGkkSFqA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "QpjZs-gwsu0",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "qk4yjTo37Iw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "szV-ktElwN8",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "VHbA0ehzJwo",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "zePPlEyPTa4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "ifHV9VDZujI",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "rhl_vVcPiJg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "7t_nEV3FPeQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "lCngRrABmKU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "VEdCSZBIzrc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "qGXhjPwmMbo",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "iKf8-azVuEw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "1oMGiYhcXlY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "chXh2JLr_Cc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "iMMZ6JJWQ5g",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "MzzOcrxwDg8",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "IIyOJDvN15Y",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "V4OcJDGWNXU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "DsfhvxY-CAI",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "4Yvm34TTmz0",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "TGLvGaHdaxA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "RCt0Zt4zTW0",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "tCi2BX9QCKs",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "0w2RR-yDdOE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "cYP4rxH9Z4k",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "c-melJPpJto",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "sxmNvYvvw_4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "SKfSgYPlxoY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "fRyphaCrp6w",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "vCU-Ut0Vm6Y",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "kM-CLt3uZqg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "uwT2KyEMJIY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "NKGXrqXtZ9k",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "7UzCLHqjWzE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "-E8xiLxsy5s",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Vtl84rHJPbc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "nqjQbnBL7Qc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "ttiAk5jaPOQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "CYCaz6bxFUk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "OhqGGYs7slk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "JvTICY_msA8",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "gcycBz1CJ1Y",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "NM0vcqI1PQY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "vIOQf_MQFoQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "S1WHqvUEUFk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "vh_ZN38ag6c",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "BBY_Xvdn2wc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Zz9v-Z3qWDg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "oWekHx1AYWA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "8Lhy0LZoQvg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "GpNX_hFkxD0",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "xG1KITYXlBw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "HZLfYhUKvE8",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "DZGR1izVH_M",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "COg0EcD_nJc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "PjMTk_-IwWI",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "uN1GlE5CbyU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "C9SYXZ7uE1E",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "tTVZ5_DTTKM",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "iypLVkyz7FE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "JYNB9kOwygQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "KTMD2iGWqOk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "1RKgTmUtuZQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Tl4JE8opiwY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "S6B8bgsEawg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "-5gDW4MB85s",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "suj5Omw2n9k",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "uylrYkMH7RQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "NoTMnP4FKBw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "3nYLtmgV01c",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "D86vK8A5apA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "jiAKWY10i3I",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "V_EPIWIJLdI",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "t0aOo1qc8pA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "9fvM0b97Dj4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "KaJBIju0nrg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "yvmw7PoAlTw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "xp0V-CC9hS0",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "RU-aniTtqAE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "G1QxJALTBM8",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "rasLf9pDDus",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "w0KPDbAKKMA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "dUDXUNIGJ5Q",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "PzZ9O-m8Huk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Uy8P6rkI0FE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "VMe3lOuBR1U",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "CC_PAysL1aE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "dPGAABj4nUs",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "t1LzgXIUe7k",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "sqb91qYQJYg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "U4TRqLyA8E8",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "O99mjpg-bRw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "TFFA-mc0p34",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "k1aaPwTwsYU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "pD_QOV2RXMk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "X3uQsom11_4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "wFdIibv6yN8",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "0IVC4NXPZX4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "IPkoUdjyXok",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "bFjfy-ixMlE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "ejU2kGjbFZU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "5iojp7-4Dkg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Wdxkts_-nUg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "hLFQ34jCFUk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "8kvrx8Zowuw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "HLbTL8W6KWA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "KQ2hfCsZWdg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "QMm1pO4HGlU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "jEqIjiJLr8s",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "9IqrqiteKBY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "laTLFGqKr2M",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "4aMaRaL8oZU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "zkK1wLiHbTk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "X9J181G-F0U",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "c4mjMgToakI",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "eLUeFegkhws",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "m0GyF2Oo49g",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "a7VwCxCJd3w",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "AfWVdbYKcww",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "iKHzeOW04fs",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "6D1XXtiCsFA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "2ehhI_FpNDU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "rHkC9C2p-R4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "TOsY7X9OeYo",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "8EdCNwLVQ6g",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "MTFuqNYkbb4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "10PBok37qjk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "W_A-n5iceaE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "EI5_cKqVMUQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "o3lYGvz9nfM",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Wm9XOaIHajw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "yLSEdLkNuDY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "wn-DKnNvpN4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "xBjP86RguEQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "j5vYIdHNu8c",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "QHPxs1_-KAY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "un7h0tgCFDY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "dC7EtFwFqRE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "2Ug1e3sGOAA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "EYAxlk32uKU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "JtF2QW5R0cA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "nHQs0lrOabU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "bEuwL6CGDjw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "RfZ-fb5sy8Y",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "nxF5A5-tx6c",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "IBJWo5NKCKY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Jp8AGHnEmzk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "1nt-EjjTA5Q",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "tIiBNX2RF_U",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Vv5xfg1Xsv8",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "tdOAXWflQ1k",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "cONCqjV9AbA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "v8q-8xbkjM4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "vftoQdrMZhE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Q_2lSbPbVW0",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "DG49AVYTVG8",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "z7q7xCb8G00",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "FJ8rs6Tnzxc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Fd2e9pM2Lls",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "F320kHczMEY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "o3_5OXnQTUQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "zOOKx_ZRmB4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "CRuU754zJcg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "ET32987eXEM",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "nlb0UwY1KjQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "JPlkiiV0Nm8",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "NW1oIGzwDEg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "xAwBwc1sLVs",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "RB1UsfmDCHc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "2aBUxsGJQ4E",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "YVC0PKCcN_U",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "IqueA7NIzMk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "S7D4ZS1II6U",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "QO_UqrNonxA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Hqnu0dK0IIo",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "4xrGJw6q7T0",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "PNQbadZNykg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "FuUVKjvoSZU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "QP_6mqpcOd0",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "S40mmVrvzbg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "SrqL7Ey3SEk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "H5cIke4H4Es",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "_sPIwDMpl74",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Xb0NhbLJ-5k",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "lIg8l7r424k",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "YlIPJk8P8i0",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "57H9YFKYrUQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "sjgHxAfwhS4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "OxaKefMLQkY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "cZr7PKcxIjo",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "0piViooAHGs",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "qveGKkX11P4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "arezzEBGkKs",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "1JH9IrD_YRU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "PJeDfOaRKDw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "54-isayzpwc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "4UNAdnKiymQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "qY0sf6_FMJs",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "EL9YH6CgSyU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "GqSaR8Zgnns",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "fsIGICEwKVw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "5_PMzvAv8gg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "rwnRKOo6aNg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "3TioJSQMKVw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "ZK3c7WNJWIU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "BhN7M3pxT5U",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "qCTebAupUaU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Odq6l-mfT1g",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "strwrC_eKHg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "o68OJ_uc3TM",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "oUK7U_jUeJ0",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "bvtYVJhfE1o",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "DEYqlXfa90c",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "-iu1g33RNnI",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "F4sm2WIBPqU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "C_hV1cLlLqU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "TWO_PIxUbQ0",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "QCv415SFwwU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "5C3tQIULrfo",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "66lHOp0-21E",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "f5WKNH9X9g0",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "AvrOFpg6hZs",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "3Nh4LXlULcU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "nq0BUfDe_kw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "TLqZ_Zzo_qY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "JBtBOeQxDPc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Adptxxw02EQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "riMKcEwXRiY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "utKmGeXKw30",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Q6oeGAxFCZo",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "-jVyf6kfhLw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "n4VWb8SzXDo",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "8m7kHsb22IU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "7OeD6xT6VsI",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "ISWm7NxNWzo",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "LhBtrlbyYWw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "RKH71ljDZcA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "UYjnCXalYZU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "TFtYiurBluY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "LFbAIiEykfU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "qVHkt727bFU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "CDF-M3EPFzY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "dvQJ0RGcFFk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "q--88WhdmNg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Av0xUW59rCU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "ZH4d9iKoYaM",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "MpHn1QrJaPU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "tKWX9_92WMk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "A7MUFrPIQ78",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "vTGi3bUbW9I",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "dsH8zNjBXWg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "rIaQmg8XurY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "SCObGn1ifKg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "WlMTCISW8_Q",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "m5kjyj21Nmg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "QtfJZ0hV9II",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "VQuRCDbn2J4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "UmLIPov5Hdo",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "1FwjyyE7z44",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "ydSDsuhLJ9w",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "AcloZ_FPakQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "qz9HHP1t3jg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "479huqhrU8E",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "bu0PFAaJuxA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "2AtQ2miZ24w",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "L91PgJla-gs",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Yi-xhrmwcIc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "uCd1y0a23xM",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "y8ZrhVETqXA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "9R9mH9sGheQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "PHZHCVycMYo",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "YjuSXLWEpXw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "CxPtOnDvssw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "DrGWILCXOXg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "tGaBaBeb2iE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "d7m6501JoU4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "-nDsTS_NFHw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Y7CrFgyuL38",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "D0_EFvwfM-8",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "XFsqtn-8JlE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "kFNcV-ri1Gg",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "ie5ohs7C3-Q",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "tvo8Z6KLCNI",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "6Simm5-CqUo",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "IxhiOGdGYAo",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "s4LNHJ5palA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "MtKCaiWejLE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "3ClOjdIe0dc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "zYj4UJg18aA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "G91jPEnBr5A",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "SNcPtsnxuHk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "U8QjaXHW5oc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Kn2Dd6hReQk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "M58xChIigAc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "5HVn6wMzdRU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "LFbzs84RXqc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "IYJLCf9pOQY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "JOfiJD6oLsY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "585dYSxYo5U",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "cAcMYhtPp_k",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "EFZ0vC37fN4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "_tyhk-GB4GM",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "mc_hdSVB_Pk",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "NkeBxLOTOJY",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Rb0YFmyPaZ4",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "nMliQyRtiKM",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "F_0FWgtjkoU",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "a9Ldyx2oGtc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "KY_IzGmMFho",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "zv-2yzOvzOA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "GQYNBGFSpyI",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "iyEnvwgUoWw",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "ip1Kz3i8iwA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "y6CCuJI0hRc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "ZRi1SFOYrzc",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "ETAV2e6AEyA",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "3-8ERwzENAI",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "BgBTqpN8wS0",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "Bol4DSRrvAE",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "V39gXQ1heJI",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    },
+    {
+      "id": "J68LQRhW5MQ",
+      "views1h": null,
+      "views24h": null,
+      "views168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 4
+    }
+  ],
+  "events": [
+    {
+      "id": "FPa3OquFUHQ:publication:1796404240000",
+      "videoId": "FPa3OquFUHQ",
+      "kind": "publication",
+      "at": "2026-12-04T17:10:40.000Z"
+    },
+    {
+      "id": "CehR7wqdMgI:publication:1796229027000",
+      "videoId": "CehR7wqdMgI",
+      "kind": "publication",
+      "at": "2026-12-02T16:30:27.000Z"
+    },
+    {
+      "id": "8WYS42G1WNI:publication:1796058774000",
+      "videoId": "8WYS42G1WNI",
+      "kind": "publication",
+      "at": "2026-11-30T17:12:54.000Z"
+    },
+    {
+      "id": "CWLd3CSnxoY:publication:1795969770000",
+      "videoId": "CWLd3CSnxoY",
+      "kind": "publication",
+      "at": "2026-11-29T16:29:30.000Z"
+    }
+  ]
+}
