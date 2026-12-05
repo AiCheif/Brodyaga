@@ -31,7 +31,8 @@
       if(!notes.length){root.append(el('p','rank-empty','Для этого проекта пока нет аналитических записок.'));return;}
       const select=el('select','rank-research-filter');select.setAttribute('aria-label','Рубрика исследований');const all=el('option','','Все рубрики');all.value='';select.append(all);
       for(const category of [...new Set(notes.map(n=>n.category).filter(Boolean))]){const option=el('option','',category);option.value=category;select.append(option);}
-      const toolbar=el('div','rank-research-toolbar');toolbar.append(el('span','',`${project.title} · ${notes.length} записок`),select);root.append(toolbar);
+      const countLabel=notes.length%100>=11&&notes.length%100<=14?'записок':notes.length%10===1?'записка':notes.length%10>=2&&notes.length%10<=4?'записки':'записок';
+      const toolbar=el('div','rank-research-toolbar');toolbar.append(el('span','',`${project.title} · ${notes.length} ${countLabel}`),select);select.hidden=select.options.length<=2;root.append(toolbar);
       const list=el('div','rank-research-list');root.append(list);
       const requested=new URLSearchParams(location.search).get('note');
       function draw(){
@@ -44,7 +45,7 @@
           for(const section of note.sections||[]){const part=el('section','rank-research-part');part.append(el('h4','',section.title));for(const p of section.paragraphs||[])part.append(el('p','',p));if(section.items?.length){const ul=el('ul');for(const item of section.items)ul.append(el('li','',item));part.append(ul);}
             if(section.videos?.length){const grid=el('div','rank-research-videos');for(const v of section.videos){if(!/^[A-Za-z0-9_-]{11}$/.test(v.id))continue;const card=link(videoURL(v.id),'','rank-research-video');const img=el('img');img.src=`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`;img.alt='';img.loading='lazy';const copy=el('div');copy.append(el('strong','',v.author),el('small','',`${fmt(v.views)} просмотров · ${fmt(v.likes)} лайков`),el('p','',v.caption));card.append(img,copy);grid.append(card);}part.append(grid);}body.append(part);}
           if(note.confidence){const confidence=el('aside','rank-research-confidence');confidence.append(el('strong','','Достоверность выводов'),el('p','',note.confidence));body.append(confidence);}
-          const permalink=`remixes.html?song=${encodeURIComponent(project.id)}&mode=research&note=${encodeURIComponent(note.id)}`;const actions=el('div','rank-research-actions');actions.append(link(permalink,'Ссылка на записку ↗','outline'));body.append(actions);article.append(body);list.append(article);
+          const permalink=`remixes.html?song=${encodeURIComponent(project.id)}&mode=research&note=${encodeURIComponent(note.id)}`;const actions=el('div','rank-research-actions'),share=el('button','outline','Поделиться');share.type='button';const feedback=el('span','rank-research-feedback');feedback.setAttribute('role','status');share.addEventListener('click',async()=>{const url=new URL(permalink,location.href).href;try{if(navigator.share){await navigator.share({title:note.title,url});return;}await navigator.clipboard.writeText(url);feedback.textContent='Ссылка скопирована';}catch(error){if(error.name!=='AbortError')feedback.textContent='Откройте ссылку и скопируйте адрес.';}});actions.append(share,link(permalink,'Открыть отдельно ↗','outline'),feedback);body.prepend(actions);article.append(body);list.append(article);
         });
       }
       select.addEventListener('change',draw);draw();
@@ -57,7 +58,7 @@
     if(!Number.isFinite(Date.parse(updatedAt))||!videos.some(v=>Number.isFinite(v.views))){root.append(el('p','rank-empty','Для анализа пока недостаточно статистики.'));return;}
     const a=remixAnalysis.analyze(videos,authors,snapshots,updatedAt),b=a.buckets;
     const panel=(title,desc)=>{const box=el('section','rank-analysis-panel');box.append(el('h3','',title));if(desc)box.append(el('p','rank-analysis-note',desc));root.append(box);return box;};
-    const table=(box,headers,rows)=>{const wrap=el('div','rank-history-table-wrap'),t=el('table','rank-analysis-table'),head=el('thead'),hr=el('tr');for(const h of headers){const th=el('th','',h);th.scope='col';hr.append(th);}head.append(hr);t.append(head);const body=el('tbody');for(const values of rows){const row=el('tr');for(const v of values){const td=el('td');if(v instanceof Node)td.append(v);else td.textContent=v??'—';row.append(td);}body.append(row);}t.append(body);wrap.append(t);box.append(wrap);};
+    const table=(box,headers,rows)=>{const wrap=el('div','rank-history-table-wrap'),t=el('table',`rank-analysis-table${headers.length>3?' rank-analysis-responsive':''}`),head=el('thead'),hr=el('tr');for(const h of headers){const th=el('th','',h);th.scope='col';hr.append(th);}head.append(hr);t.append(head);const body=el('tbody');for(const values of rows){const row=el('tr');values.forEach((v,i)=>{const td=el('td');td.dataset.label=headers[i];const mobileLabel=el('span','rank-cell-label',headers[i]);mobileLabel.setAttribute('aria-hidden','true');const content=el('span','rank-cell-value');if(v instanceof Node)content.append(v);else content.textContent=v??'—';td.append(mobileLabel,content);row.append(td);});body.append(row);}t.append(body);wrap.append(t);box.append(wrap);};
     const change=n=>n==null?'—':el('span',n<0?'rank-metric-negative':'rank-analysis-gain',signed(n));
     const overview=el('div','rank-history-summary rank-analysis-kpis');
     for(const [label,value] of [['Просмотров',fmt(a.total)],['Медиана на ролик',fmt(a.median)],['Роликов 1 000+',`${fmt(a.hits)} / ${fmt(a.knownCount)}`],['Новых за сутки',fmt(b.new.count)]]){const item=el('div');item.append(el('small','',label),el('strong','',value));overview.append(item);}root.append(overview);
@@ -67,6 +68,7 @@
     table(daily,['Группа','Роликов','Прирост'],[['Новые',fmt(b.new.count),change(b.new.views)],['Старые, около 24 ч',fmt(b.older.count),b.older.count?change(b.older.views):'—'],['Неполный период',fmt(b.partial.count),b.partial.count?change(b.partial.views):'—'],['Без замера',fmt(b.missing.count),'—']]);
     const timeline=panel('Динамика по дням','Публикации — по московскому времени. Прирост рассчитан только по роликам, присутствующим в обоих последовательных дневных замерах; он не включает впервые обнаруженные просмотры.');
     const recent=a.timeline.slice(-30),max=Math.max(1,...recent.map(d=>d.published));
+    if(recent.length){const chart=el('div','rank-publication-chart'),chartDays=recent.slice(-7),chartMax=Math.max(1,...chartDays.map(d=>d.published));chart.setAttribute('aria-label','Публикации за последние семь дат');for(const d of chartDays){const col=el('div','rank-publication-col'),bar=el('span','rank-publication-bar'),value=el('span','rank-publication-value',fmt(d.published));bar.style.height=(100*d.published/chartMax)+'%';col.title=`${d.date}: ${d.published} публикаций`;const track=el('div','rank-publication-track');track.append(bar);col.append(value,track,el('small','',d.date.slice(5).split('-').reverse().join('.')));chart.append(col);}timeline.append(chart);}
     table(timeline,['Дата','Публикации','Прирост между замерами','Роликов в замере','Интервал'],[...recent].reverse().map(d=>{const cell=el('div','rank-analysis-barcell');const bar=el('span','rank-analysis-bar');bar.style.width=(100*d.published/max)+'%';cell.append(bar,el('b','',fmt(d.published)));return [d.date,cell,change(d.growth),d.growth==null?'—':fmt(d.coverage),d.intervalDays==null?'—':`${d.intervalDays.toLocaleString('ru-RU',{maximumFractionDigits:2})} д`];}));
     const life=panel('Жизненный цикл роликов','Возраст на момент последнего сбора. Медиана просмотров — накопленная, а активность — доля роликов с положительным сопоставимым приростом за сутки.');
     table(life,['Возраст','Роликов','Медиана','Активных / измерено','Прирост'],a.lifecycle.map(d=>[d.label,fmt(d.count),fmt(d.median),`${fmt(d.active)} / ${fmt(d.measured)}`,change(d.growth)]));
@@ -100,22 +102,24 @@
       content.append(summary);
       const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
       const add=(tag,attrs,caption)=>{const node=document.createElementNS(ns,tag);for(const [key,value] of Object.entries(attrs))node.setAttribute(key,value);if(caption!=null)node.textContent=caption;svg.append(node);return node;};
-      svg.setAttribute('viewBox','0 0 640 250');svg.setAttribute('role','img');svg.setAttribute('aria-label','График просмотров по времени замеров');svg.classList.add('rank-history-chart');
-      const left=76,right=624,top=15,bottom=210;
-      const max=Math.max(1,...points.map(p=>p.views)),min=0;
+      const chartWidth=Math.min(640,Math.max(270,window.innerWidth-65));
+      svg.setAttribute('viewBox',`0 0 ${chartWidth} 250`);svg.setAttribute('role','img');svg.setAttribute('aria-label','График просмотров по времени замеров');svg.classList.add('rank-history-chart');
+      const left=55,right=chartWidth-12,top=15,bottom=210;
+      const low=Math.min(...points.map(p=>p.views)),high=Math.max(...points.map(p=>p.views)),pad=Math.max(1,Math.ceil((high-low)*.08));
+      const max=high+pad,min=Math.max(0,low-pad);
       const x=p=>points.length===1?(left+right)/2:left+(p.time-first.time)/(last.time-first.time)*(right-left);
       const y=p=>bottom-(p.views-min)/(max-min)*(bottom-top);
       for(let i=0;i<=4;i++){
         const h=top+(bottom-top)*i/4;
         add('line',{x1:left,y1:h,x2:right,y2:h,class:'history-gridline'});
-        add('text',{x:left-8,y:h+4,'text-anchor':'end',class:'history-axis'},fmt(Math.round(max*(1-i/4))));
+        add('text',{x:left-6,y:h+4,'text-anchor':'end',class:'history-axis'},fmt(Math.round(max-(max-min)*i/4)));
       }
       if(points.length>1)add('polyline',{points:points.map(p=>`${x(p)},${y(p)}`).join(' '),class:'history-line'});
       for(const p of points){const dot=add('circle',{cx:x(p),cy:y(p),r:3,class:'history-dot'});const title=document.createElementNS(ns,'title');title.textContent=`${dateTime(p.updatedAt)}: ${fmt(p.views)} просмотров`;dot.append(title);}
       const shortDate=p=>new Intl.DateTimeFormat('ru-RU',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Moscow'}).format(p.time);
       add('text',{x:left,y:237,class:'history-axis'},shortDate(first));
       if(points.length>1)add('text',{x:right,y:237,'text-anchor':'end',class:'history-axis'},shortDate(last));
-      content.append(svg,el('p','rank-history-caption','Время между точками соответствует реальным интервалам замеров.'));
+      content.append(svg,el('p','rank-history-caption',`Время между точками соответствует интервалам замеров. Шкала просмотров: ${fmt(min)}–${fmt(max)}.`));
       const wrap=el('div','rank-history-table-wrap'),table=el('table','rank-history-table'),head=el('thead'),header=el('tr');
       for(const label of ['Дата и время (МСК)','Просмотры','Прирост']){const th=el('th','',label);th.scope='col';header.append(th);}
       head.append(header);table.append(head);const tbody=el('tbody');
@@ -136,7 +140,7 @@
     if(video.categoryLabel)a.append(el('small','',video.categoryLabel+(video.song?' · '+video.song:'')));
     if(Number.isFinite(Date.parse(video.publishedAt)))a.append(el('small','',new Intl.DateTimeFormat('ru-RU',{dateStyle:'medium',timeZone:'Europe/Moscow'}).format(new Date(video.publishedAt))));
     const metric=(label,value,info)=>{const row=el('small','rank-video-metric');row.append(el('span','',label),el('b',info?.value<0?'rank-metric-negative':'',value));if(info?.from)row.title=(info.newVideo?'С публикации: ':'По снимку от ')+dateTime(info.from);a.append(row);};
-    metric('Всего просмотров',fmt(video.views));metric('За 24 часа',growthText(video.views24hInfo),video.views24hInfo);metric('За 7 дней',growthText(video.views7dInfo),video.views7dInfo);metric('В среднем за сутки',video.viewsPerDay==null?'Нет данных':fmt(Math.round(video.viewsPerDay)));metric('Лайки',fmt(video.likes));metric('Лайки / просмотры',video.likeRate==null?'—':`${video.likeRate.toLocaleString('ru-RU',{maximumFractionDigits:2})}%`);
+    metric('Просмотры',fmt(video.views));metric('24 часа',growthText(video.views24hInfo),video.views24hInfo);metric('7 дней',growthText(video.views7dInfo),video.views7dInfo);metric('В среднем/день',video.viewsPerDay==null?'Нет данных':fmt(Math.round(video.viewsPerDay)));metric('Лайки',fmt(video.likes));metric('Доля лайков',video.likeRate==null?'—':`${video.likeRate.toLocaleString('ru-RU',{maximumFractionDigits:2})}%`);
     const button=el('button','rank-history-button','📈 История');button.type='button';button.addEventListener('click',()=>showHistory(video));card.append(a,button);return card;
   }
   function mergeAuthors(original, groups, byId) {
@@ -222,7 +226,10 @@
         for(const [label,delta] of [['← Назад',-1],['Далее →',1]]){const button=el('button','outline',label);button.disabled=page+delta<1||page+delta>total;button.addEventListener('click',()=>{page+=delta;renderVideos();$('rank-count').scrollIntoView({block:'nearest'});});pager.append(button);if(delta===-1)pager.append(el('span','',`${page} / ${total}`));}
       }
       function switchMode(next){
+        const scrolled=$('rank-mode-start').getBoundingClientRect().top<0;
         mode=next;page=1;$('rank-search').value='';
+        document.querySelector('.rank-section').dataset.mode=mode;
+        for(const a of $('rank-projects').querySelectorAll('a')){const url=new URL(a.href);if(mode!=='new')url.searchParams.set('mode',mode);else url.searchParams.delete('mode');a.href=url.href;}
         $('rank-pending-section').hidden=mode!=='new'||!pending.length;
         $('rank-category-control').hidden=mode!=='videos'||!project.categories;
         for(const key of ['new','authors','videos','analysis','research'])$('rank-mode-'+key).setAttribute('aria-pressed',String(key===mode));
@@ -230,7 +237,9 @@
         $('rank-catalog-section').hidden=mode==='new'||mode==='analysis'||mode==='research';
         $('rank-analysis-section').hidden=mode!=='analysis';
         $('rank-research-section').hidden=mode!=='research';
-        if(mode==='research'){renderResearch(project);return;}
+        const scrollToMode=()=>requestAnimationFrame(()=>window.scrollTo({top:window.scrollY+$('rank-mode-start').getBoundingClientRect().top,behavior:'instant'}));
+        if(scrolled)scrollToMode();
+        if(mode==='research'){renderResearch(project).then(()=>{if(scrolled&&mode==='research'&&!new URLSearchParams(location.search).has('note'))scrollToMode();});return;}
         if(mode==='analysis'){renderAnalysis(videos,authors,snapshots,data.updatedAt);return;}
         if(mode==='new'){if(!newest.length)$('rank-new-list').replaceChildren(el('p','rank-empty',videos.length?'Новые ролики не найдены':'Пока здесь нет роликов. Совсем скоро появятся ваши видео под эту песню!'));return;}
         $('rank-heading').textContent=mode==='authors'?'Авторы':'Рейтинг роликов';
@@ -262,7 +271,8 @@
         $('rank-list').replaceChildren(...rows);if(!rows.length)$('rank-list').append(el('p','empty','Авторы не найдены'));
         $('rank-count').textContent=`Авторов: ${rows.length} из ${authors.length}`;
       }
-      $('rank-category').addEventListener('change',()=>{page=1;render();});$('rank-sort').addEventListener('change',()=>{page=1;render();});$('rank-search').addEventListener('input',()=>{page=1;render();});$('rank-mode-new').addEventListener('click',()=>switchMode('new'));$('rank-mode-authors').addEventListener('click',()=>switchMode('authors'));$('rank-mode-videos').addEventListener('click',()=>switchMode('videos'));$('rank-mode-analysis').addEventListener('click',()=>switchMode('analysis'));$('rank-mode-research').addEventListener('click',()=>switchMode('research'));switchMode(new URLSearchParams(location.search).get('mode')==='research'?'research':'new');
+      $('rank-category').addEventListener('change',()=>{page=1;render();});$('rank-sort').addEventListener('change',()=>{page=1;render();});$('rank-search').addEventListener('input',()=>{page=1;render();});
+      const modes=['new','authors','videos','analysis','research'];for(const key of modes)$('rank-mode-'+key).addEventListener('click',()=>{const url=new URL(location.href);url.searchParams.delete('note');if(key==='new')url.searchParams.delete('mode');else url.searchParams.set('mode',key);history.replaceState(null,'',url);switchMode(key);});const initial=new URLSearchParams(location.search).get('mode');switchMode(modes.includes(initial)?initial:'new');
     }catch{ const error=$('rank-load-error');error.textContent='Не удалось загрузить рейтинг. Обновите страницу.';error.hidden=false;$('rank-count').textContent=error.textContent; }
   }
   init();
