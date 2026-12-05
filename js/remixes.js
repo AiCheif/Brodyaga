@@ -250,7 +250,6 @@
           pending=[...new Set(source.manualVideoIds||[])].filter(id=>!skip.has(id)).map(id=>({id,title:'Shorts — ожидает статистику'}));
         }
       }catch{}
-      $('rank-pending-list').replaceChildren(...pending.map(clip));
       let groups=[];
       try{const response=await fetch('./Data/remixes/authors.json',{cache:'no-cache'});if(response.ok)groups=(await response.json()).authors||[];}catch{}
       const authors=mergeAuthors(data.authors||[],groups,byId);
@@ -262,9 +261,6 @@
       for(const [value,label] of Object.entries(project.categories||{})){
         const option=el('option','',label);option.value=value;$('rank-category').append(option);
       }
-      const newest=data.updatedAt?[...videos].filter(v=>Number.isFinite(Date.parse(v.publishedAt))).sort((a,b)=>Date.parse(b.publishedAt)-Date.parse(a.publishedAt)||a.id.localeCompare(b.id)):[...videos];
-      $('rank-new-list').replaceChildren(...newest.slice(0,8).map(clip));
-      $('rank-new-section').hidden=!newest.length;
       $('rank-song').textContent=project.title;
       $('rank-videos').textContent=fmt(data.stats?.videoCount??videos.length);$('rank-authors').textContent=fmt(data.updatedAt?authors.length:null);$('rank-views').textContent=fmt(data.stats?.views);
       const best=videos.filter(v=>v.views!=null).sort((a,b)=>b.views-a.views)[0];
@@ -273,20 +269,25 @@
       const stale=Number.isFinite(updated)&&Date.now()-updated>86400000;
       $('rank-updated').textContent=Number.isFinite(updated)?`Статистика на ${dateTime(data.updatedAt)}`:'Статистика пока отсутствует.';
       $('rank-freshness').hidden=!stale;
-      let mode='new',page=1,analysisSection=window.RemixAnalysisLayout.normalize(new URLSearchParams(location.search).get('analysis'));
-      const eventTab=el('button','outline','События');eventTab.id='rank-mode-events';eventTab.setAttribute('aria-pressed','false');$('rank-mode-analysis').before(eventTab);
-      const journalTab=el('button','outline','Журнал');journalTab.id='rank-mode-journal';journalTab.setAttribute('aria-pressed','false');$('rank-mode-research').before(journalTab);await window.RemixJournal.load();
-      const videoOptions=[['views','По всем просмотрам'],['views24h','За 24 часа'],['views7d','За 7 дней'],['viewsPerDay','В среднем за сутки'],['likes','По лайкам'],['likeRate','По доле лайков']];
+      const catalog=window.RemixCatalog,params=new URLSearchParams(location.search),initialRoute=catalog.resolve(params.get('mode'),params.get('filter'));
+      let mode=initialRoute.mode,page=1,videoFilter=initialRoute.filter,analysisSection=window.RemixAnalysisLayout.normalize(params.get('analysis')),videoSort='date',authorSort='date';
+      const eventTab=$('rank-mode-events');await window.RemixJournal.load();
+      const videoOptions=catalog.sortOptions;
       const options={authors:videoOptions,videos:videoOptions};
-      const compareVideos=(a,b,sort)=>(b[sort]??-Infinity)-(a[sort]??-Infinity)||(b.views??-1)-(a.views??-1)||a.id.localeCompare(b.id);
+      const compareVideos=catalog.compare;
+      function route(url,target=mode){return window.RemixAnalysisLayout.applyRoute(catalog.applyRoute(url,target,videoFilter),target,analysisSection);}
+      function updateProjectLinks(){for(const a of $('rank-projects').querySelectorAll('a'))a.href=route(a.href).href;}
+      const filterButtons=new Map();for(const [id,label] of catalog.filters){const n=catalog.select(videos,pending,data.updatedAt,id).length,b=el('button','outline rank-filter-chip');b.type='button';b.setAttribute('aria-pressed','false');b.append(el('span','',label),el('small','',fmt(n)));b.addEventListener('click',()=>{if(mode!=='videos')return;videoFilter=id;page=1;if(id==='pending')$('rank-category').value='';history.replaceState(null,'',route(location.href));updateProjectLinks();renderVideos();window.RemixUX?.event('remix_filter',{filter_value:id,result_count:Number($('rank-count').dataset.results)});});filterButtons.set(id,b);$('rank-video-filters').append(b);}
       function renderVideos(){
         const sort=$('rank-sort').value,query=$('rank-search').value.trim().toLocaleLowerCase('ru');
-        const category=$('rank-category').value;
-        const ordered=[...videos].filter(v=>(!category||v.category===category)&&`${v.title||''} ${v.authorName||''} ${v.song||''}`.toLocaleLowerCase('ru').includes(query)).sort((a,b)=>compareVideos(a,b,sort));
+        const category=videoFilter==='pending'?'':$('rank-category').value,source=catalog.select(videos,pending,data.updatedAt,videoFilter);
+        for(const [id,b] of filterButtons)b.setAttribute('aria-pressed',String(id===videoFilter));$('rank-category-control').hidden=!project.categories||videoFilter==='pending';
+        const descriptions={all:'Каталог роликов проекта. Сортировка и фильтры помогают найти нужные видео.',new:'Опубликованы за 24 часа до последнего сбора статистики.',week:'Опубликованы за 7 дней до последнего сбора статистики.',active:'Ролики с положительным известным приростом за сутки или неполный период.',popular:'Ролики, набравшие не менее 1 000 просмотров.',missing:'Ролики, для которых пока нет данных о приросте за сутки.',pending:'Добавлены в отслеживание, но ещё не включены в общую статистику.'};$('rank-description').textContent=descriptions[videoFilter];
+        const ordered=[...source].filter(v=>(!category||v.category===category)&&`${v.title||''} ${v.authorName||''} ${v.song||''} ${v.id||''}`.toLocaleLowerCase('ru').includes(query)).sort((a,b)=>compareVideos(a,b,sort));
         const size=24,total=Math.max(1,Math.ceil(ordered.length/size));page=Math.min(page,total);
         const grid=el('div','rank-clips rank-video-grid');for(const v of ordered.slice((page-1)*size,page*size))grid.append(clip(v));
         $('rank-list').replaceChildren(ordered.length?grid:el('p','empty','Ролики не найдены'));
-        $('rank-count').textContent=`Роликов: ${ordered.length} из ${videos.length}`;$('rank-count').dataset.results=ordered.length;
+        $('rank-count').textContent=`Роликов: ${ordered.length} из ${source.length}${videoFilter!=='all'&&videoFilter!=='pending'?` · в каталоге ${videos.length}`:''}`;$('rank-count').dataset.results=ordered.length;
         const pager=$('rank-pagination');pager.hidden=total<=1;pager.replaceChildren();
         for(const [label,delta] of [['← Назад',-1],['Далее →',1]]){const button=el('button','outline',label);button.disabled=page+delta<1||page+delta>total;button.addEventListener('click',()=>{page+=delta;window.RemixUX?.event('remix_pagination',{page_number:page});renderVideos();$('rank-count').scrollIntoView({block:'nearest'});});pager.append(button);if(delta===-1)pager.append(el('span','',`${page} / ${total}`));}
       }
@@ -295,11 +296,10 @@
         mode=next;page=1;$('rank-search').value='';
         window.RemixUX?.section(mode);
         document.querySelector('.rank-section').dataset.mode=mode;
-        const updateProjectLinks=()=>{for(const a of $('rank-projects').querySelectorAll('a')){const url=new URL(a.href);if(mode!=='new')url.searchParams.set('mode',mode);else url.searchParams.delete('mode');a.href=window.RemixAnalysisLayout.applyRoute(url,mode,analysisSection).href;}};updateProjectLinks();
-        $('rank-pending-section').hidden=mode!=='new'||!pending.length;
+        updateProjectLinks();
         $('rank-category-control').hidden=mode!=='videos'||!project.categories;
-        for(const key of ['new','authors','videos','events','analysis','journal','research','classify'])$('rank-mode-'+key).setAttribute('aria-pressed',String(key===mode));
-        $('rank-new-section').hidden=mode!=='new';
+        $('rank-video-filters').hidden=mode!=='videos';
+        for(const key of catalog.modes)$('rank-mode-'+key).setAttribute('aria-pressed',String(key===mode));
         $('rank-catalog-section').hidden=!['authors','videos'].includes(mode);
         $('rank-analysis-section').hidden=mode!=='analysis';
         $('rank-events-section').hidden=mode!=='events';
@@ -313,11 +313,10 @@
         if(mode==='events'){window.RemixEvents.render($('rank-events-section'),videos,authors,snapshots,data.updatedAt,showHistory);return;}
         if(mode==='journal'){window.RemixJournal.render($('rank-journal-section'),project);return;}
         if(mode==='analysis'){const layout=renderAnalysis(videos,authors,snapshots,data.updatedAt,project.id,analysisSection,(id)=>{analysisSection=id;const url=window.RemixAnalysisLayout.applyRoute(location.href,'analysis',id);history.replaceState(null,'',url);updateProjectLinks();window.RemixUX?.event('remix_analysis_section',{analysis_section:id});});const preview=el('section','rank-analysis-panel rank-events-preview'),operational=layout.groups.operational;operational.children[1]?.after(preview);window.RemixEvents.render(preview,videos,authors,snapshots,data.updatedAt,showHistory,true,()=>eventTab.click());const experimental=layout.groups.experimental;window.RemixClassify.appendAnalysis(experimental,videos,snapshots,data.updatedAt,project.id);const formatPanel=experimental.lastElementChild;if(formatPanel)experimental.children[0]?.after(formatPanel);return;}
-        if(mode==='new'){if(!newest.length)$('rank-new-list').replaceChildren(el('p','rank-empty',videos.length?'Новые ролики не найдены':'Пока здесь нет роликов. Совсем скоро появятся ваши видео под эту песню!'));return;}
-        $('rank-heading').textContent=mode==='authors'?'Авторы':'Рейтинг роликов';
+        $('rank-heading').textContent=mode==='authors'?'Авторы':'Ролики';
         $('rank-description').textContent=mode==='authors'?'Авторы расположены по алфавиту. Сортировка меняет порядок роликов внутри каждого автора.':'Ролики без данных за выбранный период находятся в конце списка.';
         $('rank-search').placeholder=mode==='authors'?'Найти автора':'Найти ролик или автора';$('rank-search').setAttribute('aria-label',$('rank-search').placeholder);
-        $('rank-sort').replaceChildren(...options[mode].map(([value,label])=>{const o=el('option','',label);o.value=value;return o;}));render();
+        $('rank-sort').replaceChildren(...options[mode].map(([value,label])=>{const o=el('option','',label);o.value=value;return o;}));$('rank-sort').value=mode==='videos'?videoSort:authorSort;render();
       }
       function render(){
         if(mode==='videos'){renderVideos();return;}
@@ -333,7 +332,7 @@
           const identity=el('span','rank-identity');const copy=el('span','rank-name');copy.append(el('strong','',author.name),el('small','',author.channelIds.length>1?`YouTube · ${author.channelIds.length} канала`:`YouTube · ${author.channelId.slice(-6)}`));identity.append(avatar(author),copy);
           summary.append(identity,el('span','rank-expand','⌄'));
           const body=el('div','rank-details');const actions=el('div','rank-actions');author.channelIds.forEach((id,i)=>actions.append(link(channelURL(id),author.channelIds.length>1?`Канал ${i+1}`:'Канал автора','outline')));
-          if(author.bestVideoId)actions.append(link(videoURL(author.bestVideoId),'Лучший Shorts','outline'));
+          if(author.bestVideoId)actions.append(link(videoURL(author.bestVideoId),'Ролик с макс. просмотрами','outline'));
           body.append(actions);details.append(summary,body);
           const loadClips=()=>{if(!details.open||body.dataset.loaded)return;body.dataset.loaded='true';const grid=el('div','rank-clips');for(const v of (author.videoIds||[]).map(id=>byId.get(id)).filter(Boolean).sort((a,b)=>compareVideos(a,b,sort)))grid.append(clip(v));body.append(grid);};
           details.addEventListener('toggle',loadClips);
@@ -343,9 +342,9 @@
         $('rank-list').replaceChildren(...rows);if(!rows.length)$('rank-list').append(el('p','empty','Авторы не найдены'));
         $('rank-count').textContent=`Авторов: ${rows.length} из ${authors.length}`;$('rank-count').dataset.results=rows.length;
       }
-      $('rank-category').addEventListener('change',()=>{page=1;render();window.RemixUX?.event('remix_filter',{filter_value:$('rank-category').value||'all',result_count:Number($('rank-count').dataset.results)});});$('rank-sort').addEventListener('change',()=>{page=1;render();window.RemixUX?.event('remix_sort',{sort_order:$('rank-sort').value});});$('rank-search').addEventListener('input',()=>{page=1;render();if($('rank-search').value.trim())window.RemixUX?.search(Number($('rank-count').dataset.results));else window.RemixUX?.cancelSearch();});
-      const modes=['new','authors','videos','events','analysis','journal','research','classify'];for(const key of modes)$('rank-mode-'+key).addEventListener('click',()=>{const url=new URL(location.href);url.searchParams.delete('note');url.searchParams.delete('date');if(key==='new')url.searchParams.delete('mode');else url.searchParams.set('mode',key);history.replaceState(null,'',window.RemixAnalysisLayout.applyRoute(url,key,analysisSection));switchMode(key);});const initial=new URLSearchParams(location.search).get('mode');switchMode(modes.includes(initial)?initial:'new');
-    }catch{ const error=$('rank-load-error');error.textContent='Не удалось загрузить рейтинг. Обновите страницу.';error.hidden=false;$('rank-count').textContent=error.textContent;window.RemixUX?.event('remix_load_error',{error_area:'ranking'}); }
+      $('rank-category').addEventListener('change',()=>{page=1;render();window.RemixUX?.event('remix_filter',{filter_value:$('rank-category').value||'all',result_count:Number($('rank-count').dataset.results)});});$('rank-sort').addEventListener('change',()=>{page=1;if(mode==='videos')videoSort=$('rank-sort').value;else authorSort=$('rank-sort').value;render();window.RemixUX?.event('remix_sort',{sort_order:$('rank-sort').value});});$('rank-search').addEventListener('input',()=>{page=1;render();if($('rank-search').value.trim())window.RemixUX?.search(Number($('rank-count').dataset.results));else window.RemixUX?.cancelSearch();});
+      for(const key of catalog.modes)$('rank-mode-'+key).addEventListener('click',()=>{const url=new URL(location.href);url.searchParams.delete('note');url.searchParams.delete('date');history.replaceState(null,'',route(url,key));switchMode(key);});history.replaceState(null,'',route(location.href,initialRoute.mode));switchMode(initialRoute.mode);
+    }catch{ const error=$('rank-load-error');error.textContent='Не удалось загрузить статистику. Обновите страницу.';error.hidden=false;$('rank-count').textContent=error.textContent;window.RemixUX?.event('remix_load_error',{error_area:'ranking'}); }
   }
   init();
 })();

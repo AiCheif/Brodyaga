@@ -6,6 +6,7 @@
 !/Tools/Test-RemixSample.mjs
 !/Tools/Test-RemixJournal.mjs
 !/Tools/Test-RemixAnalysisLayout.mjs
+!/Tools/Test-RemixCatalog.mjs
 !/Tools/Export-RemixAI.ps1
 !/Tools/Export-RemixAI.mjs
 /Exports/

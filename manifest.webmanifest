@@ -1,6 +1,6 @@
 {
   "id": "./",
-  "name": "Brodyaga — Аудиотека",
+  "name": "Brodyaga",
   "short_name": "Brodyaga",
   "lang": "ru",
   "start_url": "./audio.html",
@@ -9,8 +9,8 @@
   "background_color": "#15080a",
   "theme_color": "#15080a",
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-    {"src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {"src": "icon-brodyaga-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-brodyaga-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-brodyaga-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
   ]
 }

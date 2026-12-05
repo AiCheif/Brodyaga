@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
   <title>Аналитика ремиксов — Brodyaga</title>
-  <link rel="icon" href="icon-192.png">
+  <link rel="icon" href="icon-brodyaga-192.png" type="image/png" sizes="192x192">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="apple-touch-icon" href="icon-brodyaga-180.png">
   <meta name="theme-color" content="#15080a">
   <script src="site-settings.js"></script>
   <link rel="stylesheet" href="css/site-fonts.css?v=2">
@@ -18,13 +18,13 @@
   <link rel="stylesheet" href="css/remix-studies.css?v=5">
   <link rel="stylesheet" href="css/remix-journal.css?v=1">
   <link rel="stylesheet" href="css/remix-analysis-layout.css?v=1">
-  <link rel="stylesheet" href="css/brodyaga-shell.css?v=2">
+  <link rel="stylesheet" href="css/brodyaga-shell.css?v=3">
 </head>
 <body class="brodyaga-body">
 <main class="wrap brodyaga-page shorts-page rank-page">
 <section class="shorts-section rank-section brodyaga-panel">
 <header class="brodyaga-header">
-  <div class="brodyaga-brand"><img src="icon-192.png" width="40" height="40" alt=""><div><strong>Brodyaga</strong><small>Ника Моисеева</small></div></div>
+  <div class="brodyaga-brand"><img src="icon-brodyaga-192.png" width="44" height="44" alt=""><div><strong>Бродяга</strong></div></div>
   <nav class="brodyaga-nav" aria-label="Разделы Brodyaga"><a href="audio.html">♫ Аудиотека</a><a href="remixes.html" aria-current="page">▥ Ремиксы</a></nav>
   <div class="brodyaga-controls"><label class="brodyaga-theme-control"><span>Тема</span><select id="theme-picker" aria-label="Цветовая тема"><option value="scarlet">Красно-золотая</option><option value="berry">Клубничная</option><option value="winter">Зимняя сказка</option><option value="lavender">Лавандовая</option><option value="honey">Медовая</option><option value="lime">Лаймовая</option><option value="coral">Коралловая</option></select></label><button type="button" class="outline brodyaga-install" id="app-install" aria-label="Установить приложение" title="Установить приложение">↓ <span>Установить</span></button></div>
 </header>
@@ -35,22 +35,21 @@
 <h2 id="rank-song">Песня</h2><p id="rank-load-error" class="rank-load-error" role="status" hidden></p>
 <div class="rank-data-status"><strong id="rank-updated">Загрузка статистики…</strong><span id="rank-freshness" hidden>Ожидает обновления (данные старше суток)</span></div>
 <div class="rank-stats" aria-label="Общая статистика">
-<div><strong id="rank-videos">-</strong><span>Shorts</span></div><div><strong id="rank-authors">-</strong><span>Авторов</span></div><div><strong id="rank-views">-</strong><span>Просмотров</span></div><div><strong id="rank-best">-</strong><span id="rank-best-label">Лучший ролик</span><a id="rank-best-link" target="_blank" rel="noopener noreferrer" hidden>Лучший ролик</a></div>
+<div><strong id="rank-videos">-</strong><span>Shorts</span></div><div><strong id="rank-authors">-</strong><span>Авторов</span></div><div><strong id="rank-views">-</strong><span>Просмотров</span></div><div><strong id="rank-best">-</strong><span id="rank-best-label">Макс. просмотров</span><a id="rank-best-link" target="_blank" rel="noopener noreferrer" hidden>Макс. просмотров</a></div>
 </div>
 <details class="rank-metric-help"><summary>Как считаются просмотры?</summary><p>Всего — просмотры с публикации. За 24 часа и за 7 дней — прирост к указанной дате сбора статистики. Для более новых роликов — все просмотры с публикации. Знак ≈ означает, что использован снимок, близкий к началу периода (до 2 часов для суток и до 12 часов для недели). Если подходящего снимка нет, показывается «Нет данных». В среднем за сутки — все просмотры, делённые на возраст ролика в днях (минимум одни сутки).</p></details>
-<div id="rank-mode-start"></div><div class="rank-mode brodyaga-tabs" role="group" aria-label="Вид рейтинга"><button class="outline" id="rank-mode-new" aria-pressed="true">Новые</button><button class="outline" id="rank-mode-authors" aria-pressed="false">Авторы</button><button class="outline" id="rank-mode-videos" aria-pressed="false">Ролики</button><button class="outline" id="rank-mode-analysis" aria-pressed="false">Аналитика</button><button class="outline" id="rank-mode-research" aria-pressed="false">Исследования</button><button class="outline" id="rank-mode-classify" aria-pressed="false" title="Классификация роликов">Разметка</button></div>
+<div id="rank-mode-start"></div><div class="rank-mode brodyaga-tabs" role="group" aria-label="Разделы ремиксов"><button class="outline" id="rank-mode-events" aria-pressed="true">События</button><button class="outline" id="rank-mode-research" aria-pressed="false">Исследования</button><button class="outline" id="rank-mode-videos" aria-pressed="false">Ролики</button><button class="outline" id="rank-mode-authors" aria-pressed="false">Авторы</button><button class="outline" id="rank-mode-analysis" aria-pressed="false">Аналитика</button><button class="outline" id="rank-mode-classify" aria-pressed="false" title="Классификация роликов">Разметка</button><button class="outline" id="rank-mode-journal" aria-pressed="false">Журнал</button></div>
 <section id="rank-events-section" class="rank-events" hidden></section>
 <section id="rank-journal-section" class="rank-journal" hidden></section>
 <section id="rank-analysis-section" class="rank-analysis" hidden></section>
 <section id="rank-research-section" class="rank-research" hidden></section>
 <section id="rank-classify-section" class="rank-classify" hidden></section>
-<section id="rank-new-section" class="rank-new-section" hidden><h2>Новые ролики</h2><div id="rank-new-list" class="rank-clips"></div></section>
-  <section id="rank-pending-section" class="rank-new-section" hidden><h2>Ожидают статистику</h2><p>Ролики добавлены в отслеживание. Просмотры пока не включены в общий итог.</p><div id="rank-pending-list" class="rank-clips"></div></section>
 <div id="rank-catalog-section" hidden>
 <div class="rank-intro"><h2 id="rank-heading">Авторы</h2><p id="rank-description">Авторы упорядочены по алфавиту.</p></div>
+<div id="rank-video-filters" class="rank-video-filters" role="group" aria-label="Фильтры роликов" hidden></div>
 <div class="shorts-controls"><div class="search"><span aria-hidden="true">⌕</span><input type="search" id="rank-search" placeholder="Найти автора" aria-label="Найти автора"></div><label class="shorts-sort">Сортировка роликов: <select id="rank-sort"><option value="views">По всем просмотрам</option><option value="views24h">За 24 часа</option><option value="views7d">За 7 дней</option><option value="viewsPerDay">В среднем за сутки</option><option value="likes">По лайкам</option><option value="likeRate">По доле лайков</option></select></label></div>
 <label class="shorts-sort" id="rank-category-control" hidden>Категория: <select id="rank-category"><option value="">Все категории</option></select></label>
-<p id="rank-count" class="shorts-count" role="status">Загрузка рейтинга…</p><div id="rank-list"></div>
+<p id="rank-count" class="shorts-count" role="status">Загрузка роликов…</p><div id="rank-list"></div>
 <div id="rank-pagination" class="rank-pagination" hidden></div>
 </div>
 <footer class="brodyaga-footer"><a class="outline" id="rank-create" target="_blank" rel="noopener noreferrer" hidden>Снять свой Shorts</a><button type="button" id="analytics-settings" hidden>Настройки статистики</button></footer>
@@ -69,8 +68,9 @@
 <script src="js/remix-sample.js?v=1"></script>
 <script src="js/remix-journal.js?v=1"></script>
 <script src="js/remix-analysis-layout.js?v=1"></script>
+<script src="js/remix-catalog.js?v=1"></script>
 <script src="js/remix-classify.js?v=4"></script>
 <script src="js/remix-events.js?v=3"></script>
-<script src="js/remixes.js?v=31"></script>
+<script src="js/remixes.js?v=32"></script>
 <script src="js/app-install.js?v=1"></script>
 </body></html>
