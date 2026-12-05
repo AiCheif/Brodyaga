@@ -27,7 +27,8 @@
       const data=await researchPromise;
       if(!root.contains(status))return;
       status.remove();
-      const notes=(data.notes||[]).filter(n=>n.projectId===project.id||!n.projectId).sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt)||b.id.localeCompare(a.id));
+      const noteTime=n=>Date.parse(/^\d{4}-\d{2}-\d{2}$/.test(n.publishedAt||'')?(n.dataAsOf||n.publishedAt):n.publishedAt)||0;
+      const notes=(data.notes||[]).filter(n=>n.projectId===project.id||!n.projectId).sort((a,b)=>String(b.publishedAt||'').slice(0,10).localeCompare(String(a.publishedAt||'').slice(0,10))||noteTime(b)-noteTime(a));
       if(!notes.length){root.append(el('p','rank-empty','Для этого проекта пока нет аналитических записок.'));return;}
       const select=el('select','rank-research-filter');select.setAttribute('aria-label','Рубрика исследований');const all=el('option','','Все рубрики');all.value='';select.append(all);
       for(const category of [...new Set(notes.map(n=>n.category).filter(Boolean))]){const option=el('option','',category);option.value=category;select.append(option);}
