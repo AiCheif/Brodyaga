@@ -220,6 +220,7 @@
       $('rank-updated').textContent=Number.isFinite(updated)?`Статистика на ${dateTime(data.updatedAt)}`:'Статистика пока отсутствует.';
       $('rank-freshness').hidden=!stale;
       let mode='new',page=1;
+      const eventTab=el('button','outline','События');eventTab.id='rank-mode-events';eventTab.setAttribute('aria-pressed','false');$('rank-mode-analysis').before(eventTab);
       const videoOptions=[['views','По всем просмотрам'],['views24h','За 24 часа'],['views7d','За 7 дней'],['viewsPerDay','В среднем за сутки'],['likes','По лайкам'],['likeRate','По доле лайков']];
       const options={authors:videoOptions,videos:videoOptions};
       const compareVideos=(a,b,sort)=>(b[sort]??-Infinity)-(a[sort]??-Infinity)||(b.views??-1)-(a.views??-1)||a.id.localeCompare(b.id);
@@ -242,17 +243,19 @@
         for(const a of $('rank-projects').querySelectorAll('a')){const url=new URL(a.href);if(mode!=='new')url.searchParams.set('mode',mode);else url.searchParams.delete('mode');a.href=url.href;}
         $('rank-pending-section').hidden=mode!=='new'||!pending.length;
         $('rank-category-control').hidden=mode!=='videos'||!project.categories;
-        for(const key of ['new','authors','videos','analysis','research','classify'])$('rank-mode-'+key).setAttribute('aria-pressed',String(key===mode));
+        for(const key of ['new','authors','videos','events','analysis','research','classify'])$('rank-mode-'+key).setAttribute('aria-pressed',String(key===mode));
         $('rank-new-section').hidden=mode!=='new';
         $('rank-catalog-section').hidden=!['authors','videos'].includes(mode);
         $('rank-analysis-section').hidden=mode!=='analysis';
+        $('rank-events-section').hidden=mode!=='events';
         $('rank-research-section').hidden=mode!=='research';
         $('rank-classify-section').hidden=mode!=='classify';
         const scrollToMode=()=>requestAnimationFrame(()=>window.scrollTo({top:window.scrollY+$('rank-mode-start').getBoundingClientRect().top,behavior:'instant'}));
         if(scrolled)scrollToMode();
         if(mode==='classify'){window.RemixClassify.render($('rank-classify-section'),videos,data.updatedAt).then(()=>{if(scrolled&&mode==='classify')scrollToMode();});return;}
         if(mode==='research'){renderResearch(project).then(()=>{if(scrolled&&mode==='research'&&!new URLSearchParams(location.search).has('note'))scrollToMode();});return;}
-        if(mode==='analysis'){renderAnalysis(videos,authors,snapshots,data.updatedAt);window.RemixClassify.appendAnalysis($('rank-analysis-section'),videos,snapshots,data.updatedAt);return;}
+        if(mode==='events'){window.RemixEvents.render($('rank-events-section'),videos,authors,snapshots,data.updatedAt,showHistory);return;}
+        if(mode==='analysis'){renderAnalysis(videos,authors,snapshots,data.updatedAt);const preview=el('section','rank-analysis-panel rank-events-preview');$('rank-analysis-section').children[1]?.after(preview);window.RemixEvents.render(preview,videos,authors,snapshots,data.updatedAt,showHistory,true,()=>eventTab.click());window.RemixClassify.appendAnalysis($('rank-analysis-section'),videos,snapshots,data.updatedAt);return;}
         if(mode==='new'){if(!newest.length)$('rank-new-list').replaceChildren(el('p','rank-empty',videos.length?'Новые ролики не найдены':'Пока здесь нет роликов. Совсем скоро появятся ваши видео под эту песню!'));return;}
         $('rank-heading').textContent=mode==='authors'?'Авторы':'Рейтинг роликов';
         $('rank-description').textContent=mode==='authors'?'Авторы расположены по алфавиту. Сортировка меняет порядок роликов внутри каждого автора.':'Ролики без данных за выбранный период находятся в конце списка.';
@@ -284,7 +287,7 @@
         $('rank-count').textContent=`Авторов: ${rows.length} из ${authors.length}`;$('rank-count').dataset.results=rows.length;
       }
       $('rank-category').addEventListener('change',()=>{page=1;render();window.RemixUX?.event('remix_filter',{filter_value:$('rank-category').value||'all',result_count:Number($('rank-count').dataset.results)});});$('rank-sort').addEventListener('change',()=>{page=1;render();window.RemixUX?.event('remix_sort',{sort_order:$('rank-sort').value});});$('rank-search').addEventListener('input',()=>{page=1;render();if($('rank-search').value.trim())window.RemixUX?.search(Number($('rank-count').dataset.results));else window.RemixUX?.cancelSearch();});
-      const modes=['new','authors','videos','analysis','research','classify'];for(const key of modes)$('rank-mode-'+key).addEventListener('click',()=>{const url=new URL(location.href);url.searchParams.delete('note');if(key==='new')url.searchParams.delete('mode');else url.searchParams.set('mode',key);history.replaceState(null,'',url);switchMode(key);});const initial=new URLSearchParams(location.search).get('mode');switchMode(modes.includes(initial)?initial:'new');
+      const modes=['new','authors','videos','events','analysis','research','classify'];for(const key of modes)$('rank-mode-'+key).addEventListener('click',()=>{const url=new URL(location.href);url.searchParams.delete('note');if(key==='new')url.searchParams.delete('mode');else url.searchParams.set('mode',key);history.replaceState(null,'',url);switchMode(key);});const initial=new URLSearchParams(location.search).get('mode');switchMode(modes.includes(initial)?initial:'new');
     }catch{ const error=$('rank-load-error');error.textContent='Не удалось загрузить рейтинг. Обновите страницу.';error.hidden=false;$('rank-count').textContent=error.textContent;window.RemixUX?.event('remix_load_error',{error_area:'ranking'}); }
   }
   init();

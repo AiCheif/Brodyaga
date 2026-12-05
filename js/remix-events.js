@@ -1,0 +1,92 @@
+(function(root){
+  const hour=3600000, day=24*hour, known=n=>Number.isFinite(n)&&n>=0;
+  const thresholds=[500,1000,1500,2000,5000,10000,50000,100000];
+  const fmt=n=>new Intl.NumberFormat('ru-RU').format(n);
+  const signed=n=>(n>0?'+':'')+fmt(n);
+  const date=t=>new Intl.DateTimeFormat('ru-RU',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Moscow'}).format(t);
+  const duration=ms=>{const m=Math.max(1,Math.round(ms/60000)),h=Math.floor(m/60),d=Math.floor(h/24);return d?`${d} д ${h%24} ч`:h?`${h} ч ${m%60} мин`:`${m} мин`;};
+  function collect(videos,authors,snapshots,updatedAt,period='latest'){
+    const end=Date.parse(updatedAt),result={events:[],start:null,end,coverage:0,growth:0,newCount:0,total:0};
+    if(!Number.isFinite(end))return result;
+    const current=Object.fromEntries(videos.filter(v=>known(v.views)).map(v=>[v.id,v.views]));
+    const points=new Map();
+    for(const s of snapshots){const t=Date.parse(s.updatedAt);if(Number.isFinite(t)&&t<end)points.set(t,{time:t,views:s.views||{}});}
+    const series=[...points.values()].sort((a,b)=>a.time-b.time);series.push({time:end,views:current});
+    result.total=Object.values(current).reduce((a,b)=>a+b,0);
+    const start=period==='latest'?series.at(-2):series.find(s=>s.time>=end-(period==='7d'?7:1)*day);
+    if(!start||start.time>=end)return result;
+    result.start=start.time;
+    const inWindow=series.filter(s=>s.time>=start.time),byId=new Map(videos.map(v=>[v.id,v]));
+    const firstByAuthor=new Map();
+    for(const a of authors){const first=(a.videoIds||[]).map(id=>byId.get(id)).filter(v=>v&&Number.isFinite(Date.parse(v.publishedAt))).sort((a,b)=>Date.parse(a.publishedAt)-Date.parse(b.publishedAt))[0];if(first)firstByAuthor.set(first.id,a.name);}
+    for(const v of videos){
+      if(!known(v.views))continue;
+      const pub=Date.parse(v.publishedAt),fresh=pub>start.time&&pub<=end;
+      const past=series.filter(s=>known(s.views[v.id]));
+      const base=known(start.views[v.id])?start.views[v.id]:null;
+      const delta=base===null?null:v.views-base;
+      if(delta!==null){result.coverage++;result.growth+=delta;}
+      if(fresh)result.newCount++;
+      const event=(type,label,detail,score,time=end)=>result.events.push({type,label,detail,score,time,video:v});
+      if(fresh&&firstByAuthor.has(v.id)&&!past.some(s=>s.time<=start.time))event('author','Новый участник проекта',`${firstByAuthor.get(v.id)} · первый известный ролик в каталоге`,85,pub);
+      const early=past.filter(s=>s.time>=pub&&s.time-pub<=2*day&&s.views[v.id]>=300).at(0);
+      if(fresh&&early)event('start','Успешный старт',`${fmt(early.views[v.id])} просмотров за ${duration(early.time-pub)} с публикации`,65+Math.min(25,early.views[v.id]/100),early.time);
+      else if(fresh&&period==='latest')event('publication','Новый ролик',`${fmt(v.views)} просмотров · опубликован ${date(pub)} МСК`,55,pub);
+      if(delta!==null&&delta>=30&&delta/((end-start.time)/hour)>=5)event('growth',end-pub>=2*day?'Старый ролик набирает просмотры':'Заметный прирост',`${signed(delta)} просмотров за ${duration(end-start.time)} · всего ${fmt(v.views)}`,65+Math.min(30,delta/10));
+      let highest=Math.max(-1,...past.filter(s=>s.time<=start.time).map(s=>s.views[v.id]));
+      let last=known(start.views[v.id])?start:null,hit=null,correction=null;
+      for(const s of inWindow.slice(1)){
+        const n=s.views[v.id];if(!known(n)){last=null;continue;}
+        if(last||fresh){const crossed=thresholds.filter(t=>t>highest&&n>=t);if(crossed.length)hit={threshold:crossed.at(-1),time:s.time,views:n};}
+        if(last&&n-last.views[v.id]<=-10&&(!correction||n-last.views[v.id]<correction.delta))correction={delta:n-last.views[v.id],from:last.views[v.id],to:n,time:s.time};
+        highest=Math.max(highest,n);last=s;
+      }
+      if(hit)event('milestone',`${fmt(hit.threshold)} просмотров`, `В замере зафиксировано ${fmt(hit.views)} просмотров`,75+Math.min(20,hit.threshold/100),hit.time);
+      if(correction)event('correction','Счётчик уменьшился',`${signed(correction.delta)} · ${fmt(correction.from)} → ${fmt(correction.to)} просмотров`,80+Math.min(20,-correction.delta/10),correction.time);
+      // Compare equal-duration rates, not raw increments from unequal collection intervals.
+      const previous=past.filter(s=>s.time<start.time).at(-1);
+      if(previous&&base!==null&&delta!==null&&start.time-previous.time>=hour&&end-start.time>=hour&&start.time-previous.time<=2*(end-start.time)&&end-start.time<=2*(start.time-previous.time)){
+        const before=(base-previous.views[v.id])/((start.time-previous.time)/hour),after=delta/((end-start.time)/hour);
+        if(before>=0&&delta>=30&&after>=Math.max(5,3*before))event('acceleration',start.time-pub>=2*day&&before<=2?'Старый ролик снова растёт':'Прирост ускорился',`${fmt(Math.round(before))} → ${fmt(Math.round(after))} просмотров/ч · ${signed(delta)} за период`,70+Math.min(20,delta/20));
+        if(before>=10&&after>=0&&after<=before/4)event('slowdown','Прирост замедлился',`${fmt(Math.round(before))} → ${fmt(Math.round(after))} просмотров/ч`,50);
+      }
+    }
+    // A project milestone is comparable only if every newly counted clip was published in the interval.
+    const previousIds=Object.keys(start.views).filter(id=>known(start.views[id]));
+    if(previousIds.length&&previousIds.every(id=>known(current[id]))&&Object.keys(current).every(id=>known(start.views[id])||Date.parse(byId.get(id)?.publishedAt)>start.time)){
+      const former=previousIds.reduce((sum,id)=>sum+start.views[id],0),marks=[1000,5000,10000,25000,50000,100000,250000,500000,1000000,2000000,5000000,10000000];
+      const reached=marks.filter(t=>former<t&&result.total>=t).at(-1);
+      if(reached)result.events.push({type:'project',label:`Проект преодолел ${fmt(reached)} просмотров`,detail:`${fmt(former)} → ${fmt(result.total)} просмотров в каталоге`,score:120,time:end});
+    }
+    result.events.sort((a,b)=>b.score-a.score||b.time-a.time);
+    return result;
+  }
+  function render(container,videos,authors,snapshots,updatedAt,showHistory,preview=false,onOpen){
+    const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n;};
+    const periods=[['latest','Последнее обновление'],['24h','24 часа'],['7d','7 дней']];
+    container.replaceChildren(el(preview?'h3':'h2','',preview?'Что изменилось':'События проекта'));
+    const toolbar=el('div','rank-events-period'),body=el('div','rank-events-body');
+    if(!preview)container.append(el('p','rank-analysis-note','Автоматическая сводка заметных изменений по сохранённым замерам. Не рейтинг авторов и не объяснение алгоритмов YouTube.'),toolbar);
+    container.append(body);
+    function draw(period){
+      const r=collect(videos,authors,snapshots,updatedAt,period);body.replaceChildren();
+      for(const b of toolbar.children)b.setAttribute('aria-pressed',String(b.value===period));
+      if(r.start===null){body.append(el('p','rank-empty','Для выбранного периода пока недостаточно замеров.'));return;}
+      body.append(el('p','rank-analysis-note',`${date(r.start)} — ${date(r.end)} МСК · ${duration(r.end-r.start)}`));
+      const metrics=el('div','rank-history-summary rank-events-kpis');for(const [label,value,negative] of [['Прирост сопоставимых роликов',r.coverage?signed(r.growth):'—',r.growth<0],['Роликов в обоих замерах',fmt(r.coverage)],['Новых публикаций',fmt(r.newCount)]]){const item=el('div');item.append(el('small','',label),el('strong',negative?'rank-metric-negative':'',value));metrics.append(item);}body.append(metrics);
+      if(!r.events.length){body.append(el('p','rank-empty','Заметных событий не обнаружено.'));return;}
+      const list=el('div','rank-events-list');body.append(list);
+      function add(e){const card=el('article',`rank-event-card rank-event-${e.type}`),copy=el('div','rank-event-copy');
+        if(e.video){const a=el('a','rank-event-thumb');a.href=`https://www.youtube.com/shorts/${encodeURIComponent(e.video.id)}`;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label','Открыть ролик');const img=el('img');img.src=`https://i.ytimg.com/vi/${encodeURIComponent(e.video.id)}/hqdefault.jpg`;img.alt='';img.loading='lazy';a.append(img);card.append(a);}
+        copy.append(el('strong','rank-event-label',e.label),el('p','rank-event-detail',e.detail));
+        if(e.video){const name=el('a','rank-analysis-link rank-event-title',e.video.title||'Shorts');name.href=`https://www.youtube.com/shorts/${encodeURIComponent(e.video.id)}`;name.target='_blank';name.rel='noopener noreferrer';copy.append(name,el('small','',e.video.authorName||e.video.channelTitle||''));const history=el('button','outline rank-event-history','История ↗');history.type='button';history.addEventListener('click',()=>showHistory(e.video));copy.append(history);}
+        copy.append(el('small','rank-event-date',date(e.time)+' МСК'));card.append(copy);list.append(card);}
+      const limit=preview?3:12;const visible=preview?r.events.filter((e,i,all)=>!e.video||all.findIndex(other=>other.video?.id===e.video.id)===i):r.events;visible.slice(0,limit).forEach(add);
+      if(!preview&&r.events.length>limit){const more=el('button','outline',`Показать ещё (${r.events.length-limit})`);more.addEventListener('click',()=>{r.events.slice(limit).forEach(add);more.remove();});body.append(more);}
+    }
+    if(!preview)for(const [value,label] of periods){const b=el('button','outline',label);b.type='button';b.value=value;b.addEventListener('click',()=>{root.RemixUX?.event('remix_events_period',{period:value});draw(value);});toolbar.append(b);}
+    draw('latest');
+    if(preview){const more=el('button','outline','Все события →');more.type='button';more.addEventListener('click',onOpen);container.append(more);}
+  }
+  const api={collect,render};if(typeof module==='object'&&module.exports)module.exports=api;else root.RemixEvents=api;
+})(globalThis);
