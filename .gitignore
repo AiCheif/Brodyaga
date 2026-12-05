@@ -1,1 +1,2 @@
-/Tools/
+/Tools/*
+!/Tools/Test-RemixUX.mjs

@@ -38,19 +38,20 @@
       function draw(){
         list.replaceChildren();const filtered=notes.filter(n=>!select.value||n.category===select.value);
         filtered.forEach((note,index)=>{
-          const article=el('details','rank-research-note');article.id='research-'+note.id;article.open=requested?note.id===requested:index===0;
+          const article=el('details','rank-research-note');article.id='research-'+note.id;article.dataset.noteId=note.id;article.open=requested?note.id===requested:index===0;
           const summary=el('summary','rank-research-summary'),heading=el('div');const meta=el('div','rank-research-meta');meta.append(el('span','rank-research-category',note.category),el('time','',new Intl.DateTimeFormat('ru-RU',{dateStyle:'long',timeZone:'Europe/Moscow'}).format(new Date(note.publishedAt+'T12:00:00Z'))));heading.append(meta,el('h3','',note.title),el('p','rank-research-lead',note.lead));summary.append(heading,el('span','rank-research-chevron','⌄'));article.append(summary);
-          const body=el('div','rank-research-body');const byline=el('p','rank-research-byline',`${note.author||'Аналитика Brodyaga'}${note.dataAsOf?' · Данные на '+dateTime(note.dataAsOf):''}`);body.append(byline);
+          const body=el('div','rank-research-body');const byline=el('p','rank-research-byline',`${note.author||'Аналитика Brodyaga'}${note.dataAsOf?' · Данные на '+dateTime(note.dataAsOf):''}`);byline.dataset.uxStage='start';body.append(byline);
           if(note.metrics?.length){const metrics=el('div','rank-history-summary rank-research-metrics');for(const m of note.metrics){const item=el('div');item.append(el('small','',m.label),el('strong','',m.value));metrics.append(item);}body.append(metrics);}
           for(const section of note.sections||[]){const part=el('section','rank-research-part');part.append(el('h4','',section.title));for(const p of section.paragraphs||[])part.append(el('p','',p));if(section.items?.length){const ul=el('ul');for(const item of section.items)ul.append(el('li','',item));part.append(ul);}
             if(section.videos?.length){const grid=el('div','rank-research-videos');for(const v of section.videos){if(!/^[A-Za-z0-9_-]{11}$/.test(v.id))continue;const card=link(videoURL(v.id),'','rank-research-video');const img=el('img');img.src=`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`;img.alt='';img.loading='lazy';const copy=el('div');copy.append(el('strong','',v.author),el('small','',`${fmt(v.views)} просмотров · ${fmt(v.likes)} лайков`),el('p','',v.caption));card.append(img,copy);grid.append(card);}part.append(grid);}body.append(part);}
           if(note.confidence){const confidence=el('aside','rank-research-confidence');confidence.append(el('strong','','Достоверность выводов'),el('p','',note.confidence));body.append(confidence);}
-          const permalink=`remixes.html?song=${encodeURIComponent(project.id)}&mode=research&note=${encodeURIComponent(note.id)}`;const actions=el('div','rank-research-actions'),share=el('button','outline','Поделиться');share.type='button';const feedback=el('span','rank-research-feedback');feedback.setAttribute('role','status');share.addEventListener('click',async()=>{const url=new URL(permalink,location.href).href;try{if(navigator.share){await navigator.share({title:note.title,url});return;}await navigator.clipboard.writeText(url);feedback.textContent='Ссылка скопирована';}catch(error){if(error.name!=='AbortError')feedback.textContent='Откройте ссылку и скопируйте адрес.';}});actions.append(share,link(permalink,'Открыть отдельно ↗','outline'),feedback);body.prepend(actions);article.append(body);list.append(article);
+          if(body.lastElementChild)body.lastElementChild.dataset.uxStage='end';
+          const permalink=`remixes.html?song=${encodeURIComponent(project.id)}&mode=research&note=${encodeURIComponent(note.id)}`;const actions=el('div','rank-research-actions'),share=el('button','outline','Поделиться');share.type='button';const feedback=el('span','rank-research-feedback');feedback.setAttribute('role','status');share.addEventListener('click',async()=>{const url=new URL(permalink,location.href).href;try{if(navigator.share){await navigator.share({title:note.title,url});window.RemixUX?.event('remix_note_share',{note_id:note.id,share_method:'native'});return;}await navigator.clipboard.writeText(url);feedback.textContent='Ссылка скопирована';window.RemixUX?.event('remix_note_share',{note_id:note.id,share_method:'clipboard'});}catch(error){if(error.name!=='AbortError')feedback.textContent='Откройте ссылку и скопируйте адрес.';}});actions.append(share,link(permalink,'Открыть отдельно ↗','outline'),feedback);body.prepend(actions);article.append(body);list.append(article);
         });
       }
-      select.addEventListener('change',draw);draw();
+      select.addEventListener('change',()=>{window.RemixUX?.event('remix_research_filter',{filter_value:select.value||'all'});draw();window.RemixUX?.observeNotes();});draw();window.RemixUX?.observeNotes();
       if(requested&&!root.hidden){const target=document.getElementById('research-'+requested);if(target)target.scrollIntoView({block:'start'});}
-    }catch{if(root.contains(status))status.textContent='Не удалось загрузить записки. Попробуйте открыть вкладку снова.';else if(!root.querySelector('.rank-research-list'))root.append(el('p','rank-empty','Не удалось загрузить записки.'));}
+    }catch{window.RemixUX?.event('remix_load_error',{error_area:'research'});if(root.contains(status))status.textContent='Не удалось загрузить записки. Попробуйте открыть вкладку снова.';else if(!root.querySelector('.rank-research-list'))root.append(el('p','rank-empty','Не удалось загрузить записки.'));}
   }
   function renderAnalysis(videos,authors,snapshots,updatedAt){
     const root=$('rank-analysis-section');root.replaceChildren();
@@ -87,6 +88,7 @@
     if(a.revived.length)table(revived,['Ролик','Автор','Просмотры','Прирост'],a.revived.map(v=>[link(videoURL(v.id),v.title||'Shorts','rank-analysis-link'),v.authorName||v.channelTitle,fmt(v.views),change(v.views24h)]));else revived.append(el('p','rank-empty','Пока нет подходящих замеров.'));
   }
   function showHistory(video){
+    window.RemixUX?.event('remix_history_open',{video_id:video.id});
     const dialog=$('rank-history-dialog');
     $('rank-history-video').textContent=video.title||'Shorts';
     $('rank-history-link').href=videoURL(video.id);
@@ -167,9 +169,10 @@
       const requested=new URLSearchParams(location.search).get('song');
       const project=projects.find(p=>p.id===requested)||projects.find(p=>p.id===registry.defaultProject)||projects[0];
       if(!project)throw new Error('project');
+      window.RemixUX?.setProject(project.id);
       $('rank-song').textContent=project.title;
       for(const item of projects){
-        const card=el('a','rank-project');card.href=`remixes.html?song=${encodeURIComponent(item.id)}`;
+        const card=el('a','rank-project');card.href=`remixes.html?song=${encodeURIComponent(item.id)}`;card.dataset.project=item.id;
         if(item.id===project.id)card.setAttribute('aria-current','page');
         const cover=el('span','rank-project-cover','♫');
         if(item.coverVideoId){const img=el('img');img.src=`https://i.ytimg.com/vi/${encodeURIComponent(item.coverVideoId)}/hqdefault.jpg`;img.alt='';img.addEventListener('error',()=>img.remove());cover.replaceChildren(img);}
@@ -221,13 +224,14 @@
         const size=24,total=Math.max(1,Math.ceil(ordered.length/size));page=Math.min(page,total);
         const grid=el('div','rank-clips rank-video-grid');for(const v of ordered.slice((page-1)*size,page*size))grid.append(clip(v));
         $('rank-list').replaceChildren(ordered.length?grid:el('p','empty','Ролики не найдены'));
-        $('rank-count').textContent=`Роликов: ${ordered.length} из ${videos.length}`;
+        $('rank-count').textContent=`Роликов: ${ordered.length} из ${videos.length}`;$('rank-count').dataset.results=ordered.length;
         const pager=$('rank-pagination');pager.hidden=total<=1;pager.replaceChildren();
-        for(const [label,delta] of [['← Назад',-1],['Далее →',1]]){const button=el('button','outline',label);button.disabled=page+delta<1||page+delta>total;button.addEventListener('click',()=>{page+=delta;renderVideos();$('rank-count').scrollIntoView({block:'nearest'});});pager.append(button);if(delta===-1)pager.append(el('span','',`${page} / ${total}`));}
+        for(const [label,delta] of [['← Назад',-1],['Далее →',1]]){const button=el('button','outline',label);button.disabled=page+delta<1||page+delta>total;button.addEventListener('click',()=>{page+=delta;window.RemixUX?.event('remix_pagination',{page_number:page});renderVideos();$('rank-count').scrollIntoView({block:'nearest'});});pager.append(button);if(delta===-1)pager.append(el('span','',`${page} / ${total}`));}
       }
       function switchMode(next){
         const scrolled=$('rank-mode-start').getBoundingClientRect().top<0;
         mode=next;page=1;$('rank-search').value='';
+        window.RemixUX?.section(mode);
         document.querySelector('.rank-section').dataset.mode=mode;
         for(const a of $('rank-projects').querySelectorAll('a')){const url=new URL(a.href);if(mode!=='new')url.searchParams.set('mode',mode);else url.searchParams.delete('mode');a.href=url.href;}
         $('rank-pending-section').hidden=mode!=='new'||!pending.length;
@@ -269,11 +273,11 @@
           rows.push(details);
         });
         $('rank-list').replaceChildren(...rows);if(!rows.length)$('rank-list').append(el('p','empty','Авторы не найдены'));
-        $('rank-count').textContent=`Авторов: ${rows.length} из ${authors.length}`;
+        $('rank-count').textContent=`Авторов: ${rows.length} из ${authors.length}`;$('rank-count').dataset.results=rows.length;
       }
-      $('rank-category').addEventListener('change',()=>{page=1;render();});$('rank-sort').addEventListener('change',()=>{page=1;render();});$('rank-search').addEventListener('input',()=>{page=1;render();});
+      $('rank-category').addEventListener('change',()=>{page=1;render();window.RemixUX?.event('remix_filter',{filter_value:$('rank-category').value||'all',result_count:Number($('rank-count').dataset.results)});});$('rank-sort').addEventListener('change',()=>{page=1;render();window.RemixUX?.event('remix_sort',{sort_order:$('rank-sort').value});});$('rank-search').addEventListener('input',()=>{page=1;render();if($('rank-search').value.trim())window.RemixUX?.search(Number($('rank-count').dataset.results));else window.RemixUX?.cancelSearch();});
       const modes=['new','authors','videos','analysis','research'];for(const key of modes)$('rank-mode-'+key).addEventListener('click',()=>{const url=new URL(location.href);url.searchParams.delete('note');if(key==='new')url.searchParams.delete('mode');else url.searchParams.set('mode',key);history.replaceState(null,'',url);switchMode(key);});const initial=new URLSearchParams(location.search).get('mode');switchMode(modes.includes(initial)?initial:'new');
-    }catch{ const error=$('rank-load-error');error.textContent='Не удалось загрузить рейтинг. Обновите страницу.';error.hidden=false;$('rank-count').textContent=error.textContent; }
+    }catch{ const error=$('rank-load-error');error.textContent='Не удалось загрузить рейтинг. Обновите страницу.';error.hidden=false;$('rank-count').textContent=error.textContent;window.RemixUX?.event('remix_load_error',{error_area:'ranking'}); }
   }
   init();
 })();

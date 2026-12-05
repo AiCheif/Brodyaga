@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const id = 'G-BCEL40JP3T';
-  const key = 'brodyaga-analytics-consent';
+  const key = document.getElementById('rank-mode-new') ? 'brodyaga-remix-analytics-consent' : 'brodyaga-analytics-consent';
   const local = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
   const debug = local && new URLSearchParams(location.search).get('analyticsDebug') === '1';
   const supported = !local || debug;
@@ -22,6 +22,7 @@
   }
   window.BrodyagaAnalytics = {
     event: send,
+    isEnabled: () => enabled,
     track(value) { flush(); track = value; started = false; previousTime = null; }
   };
   function enable() {
@@ -46,6 +47,7 @@
     else { enabled = false; listened = 0; window['ga-disable-' + id] = true; }
     panel.hidden = true;
     settings.hidden = false;
+    window.dispatchEvent(new CustomEvent('brodyaga:analytics-consent', {detail: {enabled}}));
   }
   if (supported) {
     let saved;
@@ -53,35 +55,35 @@
     if (saved === 'yes') enable();
     panel.hidden = saved === 'yes' || saved === 'no';
     settings.hidden = false;
-    settings.onclick = () => { panel.hidden = !panel.hidden; };
+    settings.onclick = () => { panel.hidden = !panel.hidden; if(!panel.hidden&&document.getElementById('rank-mode-new'))panel.scrollIntoView({block:'center'}); };
     document.getElementById('analytics-allow').onclick = () => choice('yes');
     document.getElementById('analytics-deny').onclick = () => choice('no');
   }
-  audio.addEventListener('playing', () => {
+  audio?.addEventListener('playing', () => {
     previousTime = audio.currentTime;
     if (enabled && track && !started) { started = true; send('audio_play', metadata()); }
   });
-  audio.addEventListener('timeupdate', () => {
+  audio?.addEventListener('timeupdate', () => {
     const current = audio.currentTime;
     const delta = current - previousTime;
     if (enabled && !audio.paused && !audio.seeking && previousTime !== null && delta > 0 && delta < 2) listened += delta;
     previousTime = current;
     if (listened >= 30) flush();
   });
-  audio.addEventListener('seeking', () => { previousTime = null; });
-  audio.addEventListener('pause', flush);
-  audio.addEventListener('ended', () => { flush(); if (track) send('audio_complete', metadata()); });
+  audio?.addEventListener('seeking', () => { previousTime = null; });
+  audio?.addEventListener('pause', flush);
+  audio?.addEventListener('ended', () => { flush(); if (track) send('audio_complete', metadata()); });
   window.addEventListener('pagehide', flush);
   window.addEventListener('appinstalled', () => send('pwa_install'));
-  document.getElementById('app-install').addEventListener('click', () => send('pwa_install_click'));
-  document.getElementById('theme-picker').addEventListener('change', event => send('theme_change', {theme: event.target.value}));
-  document.getElementById('audio-mode-songs').addEventListener('click', () => send('audio_mode', {mode:'songs'}));
-  document.getElementById('audio-mode-streams').addEventListener('click', () => send('audio_mode', {mode:'streams'}));
+  document.getElementById('app-install')?.addEventListener('click', () => send('pwa_install_click'));
+  document.getElementById('theme-picker')?.addEventListener('change', event => send('theme_change', {theme: event.target.value}));
+  document.getElementById('audio-mode-songs')?.addEventListener('click', () => send('audio_mode', {mode:'songs'}));
+  document.getElementById('audio-mode-streams')?.addEventListener('click', () => send('audio_mode', {mode:'streams'}));
   document.addEventListener('click', event => {
     if (event.target.closest('a[data-video-player="always"]')) send('stream_video_open');
   });
   let searchTimer;
-  document.getElementById('audio-search').addEventListener('input', event => {
+  document.getElementById('audio-search')?.addEventListener('input', event => {
     clearTimeout(searchTimer);
     if (event.target.value.trim()) searchTimer = setTimeout(() => send('audio_search'), 700);
   });
