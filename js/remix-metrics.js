@@ -33,5 +33,13 @@
       views7dInfo:weekly
     };
   }
-  if(typeof module==='object'&&module.exports)module.exports={calculate};else root.remixMetrics={calculate};
+  function history(id,snapshots=[]){
+    const points=new Map();
+    for(const s of snapshots){
+      const time=Date.parse(s.updatedAt),views=s.views?.[id];
+      if(Number.isFinite(time)&&Number.isFinite(views)&&views>=0)points.set(time,{time,updatedAt:s.updatedAt,views});
+    }
+    return [...points.values()].sort((a,b)=>a.time-b.time);
+  }
+  if(typeof module==='object'&&module.exports)module.exports={calculate,history};else root.remixMetrics={calculate,history};
 })(globalThis);

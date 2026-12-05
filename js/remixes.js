@@ -15,19 +15,62 @@
   const channelURL = id => `https://www.youtube.com/channel/${id}`;
   const videoURL = id => `https://www.youtube.com/shorts/${id}`;
   const link = (url, label, cls) => { const a=el('a',cls,label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a; };
+  let historySnapshots=[];
+  const signed=n=>(n>0?'+':'')+fmt(n);
+  function showHistory(video){
+    const dialog=$('rank-history-dialog');
+    $('rank-history-video').textContent=video.title||'Shorts';
+    $('rank-history-link').href=videoURL(video.id);
+    const points=remixMetrics.history(video.id,historySnapshots);
+    const content=$('rank-history-content');content.replaceChildren();
+    if(!points.length){content.append(el('p','rank-empty','Для этого ролика пока нет сохранённых замеров.'));}
+    else {
+      const first=points[0],last=points.at(-1),delta=last.views-first.views;
+      const summary=el('div','rank-history-summary');
+      for(const [label,value,negative] of [['Замеров',fmt(points.length),false],['Последний замер',fmt(last.views),false],['За всё время наблюдения',points.length>1?signed(delta):'—',delta<0]]){
+        const item=el('div');item.append(el('small','',label),el('strong',negative?'rank-metric-negative':'',value));summary.append(item);
+      }
+      content.append(summary);
+      const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
+      const add=(tag,attrs,caption)=>{const node=document.createElementNS(ns,tag);for(const [key,value] of Object.entries(attrs))node.setAttribute(key,value);if(caption!=null)node.textContent=caption;svg.append(node);return node;};
+      svg.setAttribute('viewBox','0 0 640 250');svg.setAttribute('role','img');svg.setAttribute('aria-label','График просмотров по времени замеров');svg.classList.add('rank-history-chart');
+      const left=76,right=624,top=15,bottom=210;
+      const max=Math.max(1,...points.map(p=>p.views)),min=0;
+      const x=p=>points.length===1?(left+right)/2:left+(p.time-first.time)/(last.time-first.time)*(right-left);
+      const y=p=>bottom-(p.views-min)/(max-min)*(bottom-top);
+      for(let i=0;i<=4;i++){
+        const h=top+(bottom-top)*i/4;
+        add('line',{x1:left,y1:h,x2:right,y2:h,class:'history-gridline'});
+        add('text',{x:left-8,y:h+4,'text-anchor':'end',class:'history-axis'},fmt(Math.round(max*(1-i/4))));
+      }
+      if(points.length>1)add('polyline',{points:points.map(p=>`${x(p)},${y(p)}`).join(' '),class:'history-line'});
+      for(const p of points){const dot=add('circle',{cx:x(p),cy:y(p),r:3,class:'history-dot'});const title=document.createElementNS(ns,'title');title.textContent=`${dateTime(p.updatedAt)}: ${fmt(p.views)} просмотров`;dot.append(title);}
+      const shortDate=p=>new Intl.DateTimeFormat('ru-RU',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Moscow'}).format(p.time);
+      add('text',{x:left,y:237,class:'history-axis'},shortDate(first));
+      if(points.length>1)add('text',{x:right,y:237,'text-anchor':'end',class:'history-axis'},shortDate(last));
+      content.append(svg,el('p','rank-history-caption','Время между точками соответствует реальным интервалам замеров.'));
+      const wrap=el('div','rank-history-table-wrap'),table=el('table','rank-history-table'),head=el('thead'),header=el('tr');
+      for(const label of ['Дата и время (МСК)','Просмотры','Прирост']){const th=el('th','',label);th.scope='col';header.append(th);}
+      head.append(header);table.append(head);const tbody=el('tbody');
+      for(let i=points.length-1;i>=0;i--){const p=points[i],change=i?p.views-points[i-1].views:null,row=el('tr');row.append(el('td','',dateTime(p.updatedAt).replace(/ МСК$/,'')),el('td','',fmt(p.views)),el('td',change<0?'rank-metric-negative':'',change==null?'—':signed(change)));tbody.append(row);}
+      table.append(tbody);wrap.append(table);content.append(wrap);
+    }
+    dialog.showModal();
+  }
   function avatar(author) {
     const wrap=el('span','rank-avatar',author.name?.trim().slice(0,1)||'♪');
     if(author.avatar?.startsWith('https://')) { const image=el('img');image.src=author.avatar;image.alt='';image.loading='lazy';image.addEventListener('error',()=>image.remove());wrap.append(image); }
     return wrap;
   }
   function clip(video) {
-    const a=link(videoURL(video.id),'','rank-clip');const img=el('img');img.src=video.thumbnail?.startsWith('https://')?video.thumbnail:`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`;img.alt='';img.loading='lazy';
+    const card=el('article','rank-clip'),a=link(videoURL(video.id),'','rank-clip-link');const img=el('img');img.src=video.thumbnail?.startsWith('https://')?video.thumbnail:`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`;img.alt='';img.loading='lazy';
     a.append(img,el('strong','',video.title||'Shorts'));
     if(video.authorName)a.append(el('small','',video.authorName));
     if(video.categoryLabel)a.append(el('small','',video.categoryLabel+(video.song?' · '+video.song:'')));
     if(Number.isFinite(Date.parse(video.publishedAt)))a.append(el('small','',new Intl.DateTimeFormat('ru-RU',{dateStyle:'medium',timeZone:'Europe/Moscow'}).format(new Date(video.publishedAt))));
-    const metric=(label,value,info)=>{const row=el('small','rank-video-metric');row.append(el('span','',label),el('b','',value));if(info?.from)row.title=(info.newVideo?'С публикации: ':'По снимку от ')+dateTime(info.from);a.append(row);};
-    metric('Всего просмотров',fmt(video.views));metric('За 24 часа',growthText(video.views24hInfo),video.views24hInfo);metric('За 7 дней',growthText(video.views7dInfo),video.views7dInfo);metric('В среднем за сутки',video.viewsPerDay==null?'Нет данных':fmt(Math.round(video.viewsPerDay)));metric('Лайки',fmt(video.likes));metric('Лайки / просмотры',video.likeRate==null?'—':`${video.likeRate.toLocaleString('ru-RU',{maximumFractionDigits:2})}%`);return a;
+    const metric=(label,value,info)=>{const row=el('small','rank-video-metric');row.append(el('span','',label),el('b',info?.value<0?'rank-metric-negative':'',value));if(info?.from)row.title=(info.newVideo?'С публикации: ':'По снимку от ')+dateTime(info.from);a.append(row);};
+    metric('Всего просмотров',fmt(video.views));metric('За 24 часа',growthText(video.views24hInfo),video.views24hInfo);metric('За 7 дней',growthText(video.views7dInfo),video.views7dInfo);metric('В среднем за сутки',video.viewsPerDay==null?'Нет данных':fmt(Math.round(video.viewsPerDay)));metric('Лайки',fmt(video.likes));metric('Лайки / просмотры',video.likeRate==null?'—':`${video.likeRate.toLocaleString('ru-RU',{maximumFractionDigits:2})}%`);
+    const button=el('button','rank-history-button','📈 История');button.type='button';button.addEventListener('click',()=>showHistory(video));card.append(a,button);return card;
   }
   function mergeAuthors(original, groups, byId) {
     const channels=new Map(original.map(a=>[a.channelId,a]));
@@ -79,6 +122,7 @@
       const authors=mergeAuthors(data.authors||[],groups,byId);
       let snapshots=[];
       try{const response=await fetch(`./${project.history}`,{cache:'no-cache'});if(response.ok)snapshots=(await response.json()).snapshots||[];}catch{}
+      historySnapshots=snapshots;
       const names=new Map(authors.flatMap(a=>a.channelIds.map(id=>[id,a.name])));
       for(const v of videos)Object.assign(v,remixMetrics.calculate(v,data.updatedAt,snapshots),{authorName:names.get(v.channelId),categoryLabel:project.categories?.[v.category]});
       for(const [value,label] of Object.entries(project.categories||{})){

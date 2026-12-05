@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="css/site-fonts.css?v=2">
   <link rel="stylesheet" href="css/site-themes.css">
   <link rel="stylesheet" href="css/site-common.css?v=12">
-  <link rel="stylesheet" href="css/remixes.css">
+  <link rel="stylesheet" href="css/remixes.css?v=3">
 </head>
 <body>
 <main class="wrap shorts-page">
@@ -36,6 +36,12 @@
 </div>
 <div class="shorts-footer"><a class="outline" id="rank-create" target="_blank" rel="noopener noreferrer" hidden>Снять свой Shorts</a></div>
 </section></main>
-<script src="js/remix-metrics.js?v=4"></script>
-<script src="js/remixes.js?v=14"></script>
+<dialog id="rank-history-dialog" aria-labelledby="rank-history-title">
+  <form method="dialog" class="rank-history-close"><button class="outline" type="submit" aria-label="Закрыть историю">✕</button></form>
+  <h2 id="rank-history-title">История просмотров</h2>
+  <p id="rank-history-video"></p><a id="rank-history-link" class="rank-history-link" target="_blank" rel="noopener noreferrer">Открыть ролик ↗</a>
+  <div id="rank-history-content"></div>
+</dialog>
+<script src="js/remix-metrics.js?v=5"></script>
+<script src="js/remixes.js?v=16"></script>
 </body></html>
