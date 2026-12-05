@@ -1,6 +1,7 @@
 /Tools/*
 !/Tools/Test-RemixUX.mjs
 !/Tools/Test-RemixEvents.mjs
+!/Tools/Test-RemixStudies.mjs
 !/Tools/Export-RemixAI.ps1
 !/Tools/Export-RemixAI.mjs
 /Exports/

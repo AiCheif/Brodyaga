@@ -1,5 +1,6 @@
 (function(root){
   const hour=3600000, day=24*hour, known=n=>Number.isFinite(n)&&n>=0;
+  const studies=typeof module==='object'&&module.exports?require('./remix-studies.js'):root.RemixStudies;
   const thresholds=[500,1000,1500,2000,5000,10000,50000,100000];
   const fmt=n=>new Intl.NumberFormat('ru-RU').format(n);
   const signed=n=>(n>0?'+':'')+fmt(n);
@@ -58,6 +59,7 @@
       const reached=marks.filter(t=>former<t&&result.total>=t).at(-1);
       if(reached)result.events.push({type:'project',label:`Проект преодолел ${fmt(reached)} просмотров`,detail:`${fmt(former)} → ${fmt(result.total)} просмотров в каталоге`,score:120,time:end});
     }
+    if(studies){const bursts=studies.delayedBursts(videos,studies.histories(videos,snapshots,updatedAt)),seen=new Set();for(const b of bursts){if(b.to<=start.time||b.to>end||seen.has(b.video.id))continue;seen.add(b.video.id);const labels={second:'Вторая волна просмотров',burst:'Отложенный всплеск просмотров',late:'Заметный рост после суток',uncertain:'Большой прирост между редкими замерами'};const detail=b.beforeRate!==null?`${signed(b.delta)} за ${duration(b.hours*hour)} · ${fmt(Math.round(b.beforeRate))} → ${fmt(Math.round(b.rate))} просмотров/ч`:`${signed(b.delta)} за ${duration(b.hours*hour)} · ${b.kind==='uncertain'?'точное время роста неизвестно':'ускорение не подтверждено'}`;result.events.push({type:'burst',label:labels[b.kind],detail,score:(b.kind==='uncertain'?74:b.kind==='late'?85:100)+Math.min(15,b.delta/100),time:b.to,video:b.video});}}
     result.events.sort((a,b)=>b.score-a.score||b.time-a.time);
     return result;
   }

@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url),s=require('../js/remix-studies.js'),events=require('../js/remix-events.js');
+const t=n=>new Date(Date.UTC(2026,11,1)+n*3600000).toISOString();
+const videos=[{id:'a',publishedAt:t(0),views:350,title:'Музыка #Музыка #музыка #тест'},{id:'b',publishedAt:t(0),views:900,title:'#музыка'},{id:'c',publishedAt:t(0),views:1100,title:'#музыка'},{id:'missing',publishedAt:t(0),views:null,title:'Без тегов'}];
+const snapshots=[{updatedAt:t(5.5),views:{a:100,b:20,c:30}},{updatedAt:t(6),views:{a:150}},{updatedAt:t(12),views:{a:250}},{updatedAt:t(24),views:{a:250,c:200}},{updatedAt:t(26),views:{a:250,c:300}},{updatedAt:t(28),views:{a:350,c:400}},{updatedAt:t(50),views:{a:350,b:900,c:1100}}];
+const a=s.analyze(videos,snapshots,t(50));
+assert.equal(a.distribution.known,3);assert.equal(a.distribution.rows.reduce((n,r)=>n+r.count,0),3);assert.equal(a.distribution.rows.reduce((n,r)=>n+r.views,0),2350);
+assert.equal(a.ages[0].measured,3);assert.equal(a.ages[0].values.get('a'),150);assert.equal(a.ages[0].observations.get('a').actualAge,6);assert.equal(a.ages[0].eligible,4);
+assert.equal(a.ages[2].values.get('a'),250);assert(!a.ages[2].values.has('b'));assert.equal(a.ages[4].eligible,0);
+assert(a.lifecycle[0].measured>0);assert(a.bursts.some(e=>e.video.id==='a'&&e.kind==='second'));assert(a.bursts.some(e=>e.video.id==='b'&&e.kind==='uncertain'));assert(a.bursts.some(e=>e.video.id==='c'&&e.kind==='late'));
+assert.deepEqual(s.tags('#МУЗЫКА #музыка #test_1'),['#музыка','#test_1']);const tags=s.titleStudy(videos,a.ages[0]);assert.equal(tags.tags[0].count,3);assert.equal(tags.tags[0].measured,3);assert.equal(tags.tags[0].median,30);
+const r=events.collect(videos,[],snapshots,t(50),'7d');assert(r.events.some(e=>e.type==='burst'&&e.video.id==='a'));assert(r.events.some(e=>e.type==='burst'&&e.video.id==='b'&&e.detail.includes('неизвестно')));
+const empty=s.analyze(videos,[],null);assert.equal(empty.bursts.length,0);assert(empty.ages.every(d=>!d.measured));
+console.log('Remix studies: distribution, age checkpoints, per-video rates, burst confidence and hashtags passed.');
