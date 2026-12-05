@@ -6,6 +6,19 @@
   const signed=n=>(n>0?'+':'')+fmt(n);
   const date=t=>new Intl.DateTimeFormat('ru-RU',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Moscow'}).format(t);
   const duration=ms=>{const m=Math.max(1,Math.round(ms/60000)),h=Math.floor(m/60),d=Math.floor(h/24);return d?`${d} д ${h%24} ч`:h?`${h} ч ${m%60} мин`:`${m} мин`;};
+  function updates(videos,snapshots,updatedAt){
+    const end=Date.parse(updatedAt),points=new Map();
+    for(const s of snapshots){const time=Date.parse(s.updatedAt);if(Number.isFinite(time)&&time<=end)points.set(time,s);}
+    if(Number.isFinite(end)&&!points.has(end))points.set(end,{updatedAt,views:Object.fromEntries(videos.filter(v=>known(v.views)).map(v=>[v.id,v.views]))});
+    return [...points.entries()].sort((a,b)=>a[0]-b[0]).map(([time,snapshot])=>({time,snapshot}));
+  }
+  function collectUpdate(videos,authors,snapshots,updatedAt,time){
+    const series=updates(videos,snapshots,updatedAt),index=series.findIndex(p=>p.time===time);
+    if(index<0)return null;
+    const s=series[index].snapshot,metadata=new Map(videos.map(v=>[v.id,v]));
+    const historical=Object.entries(s.views||{}).filter(([,views])=>known(views)).map(([id,views])=>({...metadata.get(id),id,views,likes:s.likes?.[id]??null,observedAt:s.observedAt?.[id]||s.updatedAt}));
+    return collect(historical,authors,series.slice(0,index+1).map(p=>p.snapshot),s.updatedAt,'latest');
+  }
   function collect(videos,authors,snapshots,updatedAt,period='latest'){
     const end=Date.parse(updatedAt),result={events:[],start:null,end,coverage:0,growth:0,newCount:0,total:0};
     if(!Number.isFinite(end))return result;
@@ -69,10 +82,18 @@
     const periods=[['latest','Последнее обновление'],['24h','24 часа'],['7d','7 дней']];
     container.replaceChildren(el(preview?'h3':'h2','',preview?'Что изменилось':'События проекта'));
     const toolbar=el('div','rank-events-period'),body=el('div','rank-events-body');
+    const journal=el('div','rank-events-journal'),select=el('select','rank-research-filter'),older=el('button','outline','← Старее'),newer=el('button','outline','Новее →');
+    const entries=updates(videos,snapshots,updatedAt).slice(1).reverse();
+    select.setAttribute('aria-label','Выберите обновление');
+    for(const [i,p] of entries.entries()){const o=el('option','',`${date(p.time)} МСК${i===0?' · последнее':''}${p.snapshot.collectionMode==='add-only'?' · добавление роликов':''}`);o.value=String(i);select.append(o);}
+    older.type=newer.type='button';journal.append(el('strong','','История обновлений'),select,older,newer);journal.hidden=true;
     if(!preview)container.append(el('p','rank-analysis-note','Автоматическая сводка заметных изменений по сохранённым замерам. Не рейтинг авторов и не объяснение алгоритмов YouTube.'),toolbar);
+    if(!preview)container.append(journal);
     container.append(body);
     function draw(period){
-      const r=collect(videos,authors,snapshots,updatedAt,period);body.replaceChildren();
+      const historical=period==='history',index=Number(select.value)||0;
+      journal.hidden=!historical;older.disabled=index>=entries.length-1;newer.disabled=index<=0;select.disabled=!entries.length;
+      const r=historical&&entries[index]?collectUpdate(videos,authors,snapshots,updatedAt,entries[index].time):collect(videos,authors,snapshots,updatedAt,period);body.replaceChildren();
       for(const b of toolbar.children)b.setAttribute('aria-pressed',String(b.value===period));
       if(r.start===null){body.append(el('p','rank-empty','Для выбранного периода пока недостаточно замеров.'));return;}
       body.append(el('p','rank-analysis-note',`${date(r.start)} — ${date(r.end)} МСК · ${duration(r.end-r.start)}`));
@@ -87,9 +108,9 @@
       const limit=preview?3:12;const visible=preview?r.events.filter((e,i,all)=>!e.video||all.findIndex(other=>other.video?.id===e.video.id)===i):r.events;visible.slice(0,limit).forEach(add);
       if(!preview&&r.events.length>limit){const more=el('button','outline',`Показать ещё (${r.events.length-limit})`);more.addEventListener('click',()=>{r.events.slice(limit).forEach(add);more.remove();});body.append(more);}
     }
-    if(!preview)for(const [value,label] of periods){const b=el('button','outline',label);b.type='button';b.value=value;b.addEventListener('click',()=>{root.RemixUX?.event('remix_events_period',{period:value});draw(value);});toolbar.append(b);}
+    if(!preview){periods.push(['history','История обновлений']);for(const [value,label] of periods){const b=el('button','outline',label);b.type='button';b.value=value;b.addEventListener('click',()=>{root.RemixUX?.event('remix_events_period',{period:value});draw(value);});toolbar.append(b);}select.addEventListener('change',()=>draw('history'));older.addEventListener('click',()=>{select.selectedIndex++;draw('history');});newer.addEventListener('click',()=>{select.selectedIndex--;draw('history');});}
     draw('latest');
     if(preview){const more=el('button','outline','Все события →');more.type='button';more.addEventListener('click',onOpen);container.append(more);}
   }
-  const api={collect,render};if(typeof module==='object'&&module.exports)module.exports=api;else root.RemixEvents=api;
+  const api={collect,updates,collectUpdate,render};if(typeof module==='object'&&module.exports)module.exports=api;else root.RemixEvents=api;
 })(globalThis);

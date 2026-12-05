@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url);
-const {collect}=require('../js/remix-events.js');
+const {collect,updates,collectUpdate}=require('../js/remix-events.js');
 const t=n=>new Date(Date.UTC(2026,11,5,n)).toISOString();
 const video=(id,views,publishedAt=t(-72))=>({id,views,publishedAt});
 const videos=[video('old',1100),video('drop',90),video('new',400,t(10)),video('late',1000)];
@@ -22,4 +22,12 @@ const project=collect([video('old',990),video('new',30,t(10))],[],[{updatedAt:t(
 assert(project.events.some(e=>e.type==='project'));
 const incomplete=collect([video('old',990),video('late',30)],[],[{updatedAt:t(9),views:{old:980}}],t(12));
 assert(!incomplete.events.some(e=>e.type==='project'));
+const archive=[...history,{updatedAt:t(15),views:{old:2000,drop:100,new:800,future:500}}];
+const current=[video('old',2000),video('drop',100),video('new',800,t(10)),video('future',500,t(14))];
+assert.equal(updates(current,archive,t(15)).length,4);
+const past=collectUpdate(current,[{name:'New',videoIds:['new']}],archive,t(15),Date.parse(t(12)));
+assert.equal(past.start,Date.parse(t(9)));assert.equal(past.end,Date.parse(t(12)));assert.equal(past.growth,120);assert.equal(past.total,2590);
+assert(past.events.some(e=>e.type==='milestone'&&e.video.id==='old'&&e.video.views===1100));
+assert(!past.events.some(e=>e.video?.id==='future'));
+assert.equal(collectUpdate(current,[],archive,t(15),Date.parse(t(6))).start,null);
 console.log('Remix events: periods, growth, milestones, corrections, first participants and missing data passed.');
