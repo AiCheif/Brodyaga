@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-05T20:44:32.7886159Z",
+  "updatedAt": "2026-12-05T22:43:41.7517918Z",
   "projectId": "paren-udaloy",
   "matchTerms": [
     "Парень удалой"
   ],
-  "candidates": []
+  "candidates": [
+    {
+      "id": "Qc3UCdH7a2s",
+      "url": "https://www.youtube.com/shorts/Qc3UCdH7a2s",
+      "title": "@Risha_Kuznetsova#хочешь#сниппет#авторскаяпесня#аринакузнецова#ариша#singer#музыка#dance#врек#ok",
+      "channelId": "UCTwqpmDkCM5H90coD9_bMOQ",
+      "channelTitle": "Галчонок из Балашихи",
+      "publishedAt": "2026-12-05T22:18:47Z",
+      "durationSeconds": 24.0,
+      "evidence": null,
+      "status": "review"
+    }
+  ]
 }
