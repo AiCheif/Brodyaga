@@ -21,22 +21,23 @@
   <link rel="stylesheet" href="css/site-common.css?v=12">
   <link rel="stylesheet" href="css/audio-player.css?v=14">
   <link rel="stylesheet" href="css/site-video-player.css?v=1">
+  <link rel="stylesheet" href="css/brodyaga-shell.css?v=1">
   <script src="js/site-video-player.js?v=1" defer></script>
-  <script src="js/analytics.js?v=2" defer></script>
+  <script src="js/analytics.js?v=3" defer></script>
   <script src="js/audio-player.js?v=11" defer></script>
   <script src="js/app-install.js?v=1" defer></script>
 </head>
-<body>
+<body class="brodyaga-body">
 <style>
   :root { --audio-header-height: 0px; }
 </style>
-<main class="wrap audio-page">
-  <div class="eyebrow">МУЗЫКА ИЗ ЭФИРОВ</div>
-  <div class="audio-page-heading">
-    <a class="outline" href="remixes.html">Ремиксы</a>
-    <h1>Аудиотека</h1>
-    <div class="audio-page-controls">
-    <label class="audio-theme-control">
+<main class="wrap brodyaga-page audio-page">
+  <section class="brodyaga-panel">
+  <header class="brodyaga-header">
+    <div class="brodyaga-brand"><img src="icon-192.png" width="40" height="40" alt=""><div><strong>Brodyaga</strong><small>Ника Моисеева</small></div></div>
+    <nav class="brodyaga-nav" aria-label="Разделы Brodyaga"><a href="audio.html" aria-current="page">♫ Аудиотека</a><a href="remixes.html">▥ Ремиксы</a></nav>
+    <div class="brodyaga-controls">
+    <label class="brodyaga-theme-control">
       <span>Тема</span>
       <select id="theme-picker" aria-label="Цветовая тема">
         <option value="scarlet">Красно-золотая</option>
@@ -48,17 +49,17 @@
         <option value="coral">Коралловая</option>
       </select>
     </label>
-    <button type="button" class="outline" id="app-install" aria-label="Установить приложение">↓ Установить</button>
+    <button type="button" class="outline brodyaga-install" id="app-install" aria-label="Установить приложение" title="Установить приложение">↓ <span>Установить</span></button>
     </div>
-  </div>
+  </header>
+  <div class="brodyaga-title"><div class="eyebrow">Музыка из эфиров</div><h1>Аудиотека</h1><p>Любимые песни и живые исполнения</p></div>
   <p id="app-install-help" role="status" hidden></p>
-  <div class="analytics-preference" id="analytics-preference" hidden>
+  <div class="analytics-preference brodyaga-consent" id="analytics-preference" hidden>
     <span>Разрешить Google Analytics собирать статистику использования плеера?</span>
     <button type="button" class="outline" id="analytics-allow">Разрешить</button>
     <button type="button" class="outline" id="analytics-deny">Нет, спасибо</button>
   </div>
-  <button type="button" id="analytics-settings" hidden>Настройки статистики</button>
-  <div class="audio-modes" role="group" aria-label="Вид аудиотеки"><button id="audio-mode-songs" aria-pressed="true">Песни</button><button id="audio-mode-streams" aria-pressed="false">Эфиры</button></div>
+  <div class="audio-modes brodyaga-tabs" role="group" aria-label="Вид аудиотеки"><button id="audio-mode-songs" aria-pressed="true">Песни</button><button id="audio-mode-streams" aria-pressed="false">Эфиры</button></div>
   <div class="audio-searchbar">
     <input id="audio-search" type="search" placeholder="Поиск песен, исполнителей и дат эфиров" aria-label="Поиск песен">
   </div>
@@ -73,6 +74,8 @@
   <div id="audio-list"></div>
   <p id="audio-notice" class="audio-notice" role="status" hidden></p>
   <button class="outline audio-more" id="audio-more" hidden>Показать ещё</button>
+  <footer class="brodyaga-footer"><button type="button" id="analytics-settings" hidden>Настройки статистики</button></footer>
+  </section>
 </main>
 <dialog id="audio-versions-panel" class="audio-versions-panel" aria-labelledby="audio-versions-title"><header class="audio-versions-head"><div><small>ВСЕ ИСПОЛНЕНИЯ</small><h2 id="audio-versions-title"></h2><p id="audio-versions-meta"></p><button id="audio-versions-play" class="primary">▶ Слушать все исполнения</button></div><button id="audio-versions-close" aria-label="Закрыть исполнения">×</button></header><div id="audio-versions-items" class="audio-versions-items"></div></dialog>
 <dialog id="audio-track-menu" class="audio-track-menu" aria-labelledby="audio-menu-title"><h2 id="audio-menu-title"></h2><button id="audio-menu-next">Слушать следующим</button><button id="audio-menu-add">Добавить в конец очереди</button><button id="audio-menu-share">Поделиться исполнением</button><button id="audio-menu-close">Отмена</button></dialog>

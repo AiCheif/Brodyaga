@@ -65,7 +65,13 @@
     for(const [label,value] of [['Просмотров',fmt(a.total)],['Медиана на ролик',fmt(a.median)],['Роликов 1 000+',`${fmt(a.hits)} / ${fmt(a.knownCount)}`],['Новых за сутки',fmt(b.new.count)]]){const item=el('div');item.append(el('small','',label),el('strong','',value));overview.append(item);}root.append(overview);
     const daily=panel('Откуда приходит прирост','Новые ролики учитываются с публикации, старые — по замерам около 24 часов. Неполные интервалы показаны отдельно.');
     const comparable=b.new.views+b.older.views;
-    if(b.new.views>=0&&b.older.views>=0&&comparable>0){const pct=100*b.new.views/comparable,bar=el('div','rank-analysis-split');const left=el('span','rank-analysis-new'),right=el('span','rank-analysis-old');left.style.width=pct+'%';right.style.width=(100-pct)+'%';bar.append(left,right);daily.append(el('strong','rank-analysis-highlight',`${Math.round(pct)}% сопоставимого прироста — новые ролики`),bar);}
+    if(b.new.views>=0&&b.older.views>=0&&comparable>0){
+      const pct=100*b.new.views/comparable,newPct=Math.round(pct),oldPct=100-newPct;
+      const bar=el('div','rank-analysis-split');bar.setAttribute('role','img');bar.setAttribute('aria-label',`Новые ролики: ${newPct}%, старые ролики: ${oldPct}%`);
+      const left=el('span','rank-analysis-new',pct>=12?`${newPct}%`:''),right=el('span','rank-analysis-old',100-pct>=12?`${oldPct}%`:'');left.style.width=pct+'%';right.style.width=(100-pct)+'%';bar.append(left,right);
+      const legend=el('div','rank-analysis-legend');for(const [kind,label,share,value] of [['new','Новые ролики',newPct,b.new.views],['old','Старые ролики',oldPct,b.older.views]]){const item=el('span','rank-analysis-legend-item');item.append(el('i',`rank-analysis-swatch rank-analysis-${kind}`),el('span','',`${label}: ${share}%`),el('strong','',signed(value)));legend.append(item);}
+      daily.append(el('strong','rank-analysis-highlight',`${newPct}% сопоставимого прироста — новые ролики`),bar,legend);
+    }
     table(daily,['Группа','Роликов','Прирост'],[['Новые',fmt(b.new.count),change(b.new.views)],['Старые, около 24 ч',fmt(b.older.count),b.older.count?change(b.older.views):'—'],['Неполный период',fmt(b.partial.count),b.partial.count?change(b.partial.views):'—'],['Без замера',fmt(b.missing.count),'—']]);
     const timeline=panel('Динамика по дням','Публикации — по московскому времени. Прирост рассчитан только по роликам, присутствующим в обоих последовательных дневных замерах; он не включает впервые обнаруженные просмотры.');
     const recent=a.timeline.slice(-30),max=Math.max(1,...recent.map(d=>d.published));

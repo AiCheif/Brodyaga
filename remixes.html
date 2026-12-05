@@ -6,17 +6,27 @@
   <meta name="robots" content="noindex,nofollow">
   <title>Аналитика ремиксов — Brodyaga</title>
   <link rel="icon" href="icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <meta name="theme-color" content="#15080a">
   <script src="site-settings.js"></script>
   <link rel="stylesheet" href="css/site-fonts.css?v=2">
   <link rel="stylesheet" href="css/site-themes.css">
   <link rel="stylesheet" href="css/site-common.css?v=12">
-  <link rel="stylesheet" href="css/remixes.css?v=7">
+  <link rel="stylesheet" href="css/remixes.css?v=8">
+  <link rel="stylesheet" href="css/brodyaga-shell.css?v=1">
 </head>
-<body>
-<main class="wrap shorts-page rank-page">
-<section class="shorts-section rank-section">
-<header class="sectionhead rank-header"><div><div class="eyebrow">Brodyaga · Аналитика Shorts</div><h1>Ремиксы</h1><p>Статистика, авторы и исследования</p></div><nav aria-label="Разделы Brodyaga"><a class="outline" href="audio.html">♫ Аудиотека</a></nav></header>
-<div class="rank-analytics-preference" id="analytics-preference" hidden><span>Разрешить Google Analytics собирать статистику использования страницы для улучшения интерфейса? Текст поиска не сохраняется.</span><button type="button" class="outline" id="analytics-allow">Разрешить</button><button type="button" class="outline" id="analytics-deny">Нет, спасибо</button></div>
+<body class="brodyaga-body">
+<main class="wrap brodyaga-page shorts-page rank-page">
+<section class="shorts-section rank-section brodyaga-panel">
+<header class="brodyaga-header">
+  <div class="brodyaga-brand"><img src="icon-192.png" width="40" height="40" alt=""><div><strong>Brodyaga</strong><small>Ника Моисеева</small></div></div>
+  <nav class="brodyaga-nav" aria-label="Разделы Brodyaga"><a href="audio.html">♫ Аудиотека</a><a href="remixes.html" aria-current="page">▥ Ремиксы</a></nav>
+  <div class="brodyaga-controls"><label class="brodyaga-theme-control"><span>Тема</span><select id="theme-picker" aria-label="Цветовая тема"><option value="scarlet">Красно-золотая</option><option value="berry">Клубничная</option><option value="winter">Зимняя сказка</option><option value="lavender">Лавандовая</option><option value="honey">Медовая</option><option value="lime">Лаймовая</option><option value="coral">Коралловая</option></select></label><button type="button" class="outline brodyaga-install" id="app-install" aria-label="Установить приложение" title="Установить приложение">↓ <span>Установить</span></button></div>
+</header>
+<div class="brodyaga-title"><div class="eyebrow">Аналитика Shorts</div><h1>Ремиксы</h1><p>Статистика, авторы и исследования</p></div>
+<p id="app-install-help" role="status" hidden></p>
+<div class="rank-analytics-preference brodyaga-consent" id="analytics-preference" hidden><span>Разрешить Google Analytics собирать статистику использования страницы для улучшения интерфейса? Текст поиска не сохраняется.</span><button type="button" class="outline" id="analytics-allow">Разрешить</button><button type="button" class="outline" id="analytics-deny">Нет, спасибо</button></div>
 <div class="rank-projects-label">Выбрать проект</div><div class="rank-projects" id="rank-projects" aria-label="Проекты"></div>
 <h2 id="rank-song">Песня</h2><p id="rank-load-error" class="rank-load-error" role="status" hidden></p>
 <div class="rank-data-status"><strong id="rank-updated">Загрузка статистики…</strong><span id="rank-freshness" hidden>Ожидает обновления (данные старше суток)</span></div>
@@ -24,7 +34,7 @@
 <div><strong id="rank-videos">-</strong><span>Shorts</span></div><div><strong id="rank-authors">-</strong><span>Авторов</span></div><div><strong id="rank-views">-</strong><span>Просмотров</span></div><div><strong id="rank-best">-</strong><span id="rank-best-label">Лучший ролик</span><a id="rank-best-link" target="_blank" rel="noopener noreferrer" hidden>Лучший ролик</a></div>
 </div>
 <details class="rank-metric-help"><summary>Как считаются просмотры?</summary><p>Всего — просмотры с публикации. За 24 часа и за 7 дней — прирост к указанной дате сбора статистики. Для более новых роликов — все просмотры с публикации. Знак ≈ означает, что использован снимок, близкий к началу периода (до 2 часов для суток и до 12 часов для недели). Если подходящего снимка нет, показывается «Нет данных». В среднем за сутки — все просмотры, делённые на возраст ролика в днях (минимум одни сутки).</p></details>
-<div id="rank-mode-start"></div><div class="rank-mode" aria-label="Вид рейтинга"><button class="outline" id="rank-mode-new" aria-pressed="true">Новые</button><button class="outline" id="rank-mode-authors" aria-pressed="false">Авторы</button><button class="outline" id="rank-mode-videos" aria-pressed="false">Ролики</button><button class="outline" id="rank-mode-analysis" aria-pressed="false">Аналитика</button><button class="outline" id="rank-mode-research" aria-pressed="false">Исследования</button></div>
+<div id="rank-mode-start"></div><div class="rank-mode brodyaga-tabs" role="group" aria-label="Вид рейтинга"><button class="outline" id="rank-mode-new" aria-pressed="true">Новые</button><button class="outline" id="rank-mode-authors" aria-pressed="false">Авторы</button><button class="outline" id="rank-mode-videos" aria-pressed="false">Ролики</button><button class="outline" id="rank-mode-analysis" aria-pressed="false">Аналитика</button><button class="outline" id="rank-mode-research" aria-pressed="false">Исследования</button></div>
 <section id="rank-analysis-section" class="rank-analysis" hidden></section>
 <section id="rank-research-section" class="rank-research" hidden></section>
 <section id="rank-new-section" class="rank-new-section" hidden><h2>Новые ролики</h2><div id="rank-new-list" class="rank-clips"></div></section>
@@ -36,7 +46,7 @@
 <p id="rank-count" class="shorts-count" role="status">Загрузка рейтинга…</p><div id="rank-list"></div>
 <div id="rank-pagination" class="rank-pagination" hidden></div>
 </div>
-<div class="shorts-footer"><a class="outline" id="rank-create" target="_blank" rel="noopener noreferrer" hidden>Снять свой Shorts</a><button type="button" id="analytics-settings" hidden>Настройки статистики</button></div>
+<footer class="brodyaga-footer"><a class="outline" id="rank-create" target="_blank" rel="noopener noreferrer" hidden>Снять свой Shorts</a><button type="button" id="analytics-settings" hidden>Настройки статистики</button></footer>
 </section></main>
 <dialog id="rank-history-dialog" aria-labelledby="rank-history-title">
   <form method="dialog" class="rank-history-close"><button class="outline" type="submit" aria-label="Закрыть историю">✕</button></form>
@@ -46,7 +56,8 @@
 </dialog>
 <script src="js/remix-metrics.js?v=5"></script>
 <script src="js/remix-analysis.js?v=2"></script>
-<script src="js/analytics.js?v=2"></script>
+<script src="js/analytics.js?v=3"></script>
 <script src="js/remix-ux.js?v=1"></script>
-<script src="js/remixes.js?v=21"></script>
+<script src="js/remixes.js?v=22"></script>
+<script src="js/app-install.js?v=1"></script>
 </body></html>

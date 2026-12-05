@@ -55,7 +55,7 @@
     if (saved === 'yes') enable();
     panel.hidden = saved === 'yes' || saved === 'no';
     settings.hidden = false;
-    settings.onclick = () => { panel.hidden = !panel.hidden; if(!panel.hidden&&document.getElementById('rank-mode-new'))panel.scrollIntoView({block:'center'}); };
+    settings.onclick = () => { panel.hidden = !panel.hidden; if(!panel.hidden)panel.scrollIntoView({block:'center'}); };
     document.getElementById('analytics-allow').onclick = () => choice('yes');
     document.getElementById('analytics-deny').onclick = () => choice('no');
   }
