@@ -5,6 +5,32 @@
   const median=values=>{const sorted=[...values].sort((a,b)=>a-b),mid=Math.floor(sorted.length/2);return sorted.length?(sorted[mid]+sorted[Math.floor((sorted.length-1)/2)])/2:null;};
   const date=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Moscow',year:'numeric',month:'2-digit',day:'2-digit'});
   const dayKey=time=>date.format(time);
+  const hourFormat=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Moscow',hour:'2-digit',hourCycle:'h23'});
+  function publicationStudy(videos,authors,snapshots,end){
+    if(!Number.isFinite(end))return {eligible:0,measured:0,slots:[],frequency:[]};
+    const hour=3600000,measurements=new Map(),names=new Map();
+    for(const a of authors)for(const id of a.videoIds||[])names.set(id,a.channelId||a.name);
+    const eligible=videos.filter(v=>{const t=Date.parse(v.publishedAt);return Number.isFinite(t)&&end-t>=26*hour;});
+    for(const v of eligible){
+      const target=Date.parse(v.publishedAt)+day;
+      const best=root.remixMetrics.history(v.id,snapshots).filter(p=>p.time<=end&&Math.abs(p.time-target)<=2*hour)
+        .sort((a,b)=>Math.abs(a.time-target)-Math.abs(b.time-target))[0];
+      if(best)measurements.set(v.id,best.views);
+    }
+    const summarize=clips=>{const counts=clips.filter(v=>measurements.has(v.id)).map(v=>measurements.get(v.id));return {count:clips.length,measured:counts.length,median:median(counts),average:counts.length?sum(counts)/counts.length:null,hits:counts.filter(n=>n>=1000).length};};
+    const slots=Array.from({length:6},(_,i)=>{const lo=i*4,hi=lo+4;const clips=eligible.filter(v=>{const h=Number(hourFormat.format(Date.parse(v.publishedAt)));return h>=lo&&h<hi;});return {label:`${String(lo).padStart(2,'0')}:00–${String(hi).padStart(2,'0')}:00`,...summarize(clips)};});
+    // Group by author and calendar day, including all their known publications for that day.
+    const groups=new Map();
+    for(const v of videos){const t=Date.parse(v.publishedAt);if(!Number.isFinite(t)||t>end)continue;const key=JSON.stringify([names.get(v.id)||v.channelId,dayKey(t)]);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(v);}
+    // Only completed Moscow days whose youngest possible publication has passed the 26h window.
+    const cutoff=dayKey(end-26*hour);
+    const completeDays=[...groups.values()].filter(clips=>dayKey(Date.parse(clips[0].publishedAt))<cutoff);
+    const frequency=[[1,1,'1 ролик'],[2,2,'2 ролика'],[3,4,'3–4 ролика'],[5,Infinity,'5+ роликов']].map(([lo,hi,label])=>{
+      const groups=completeDays.filter(g=>g.length>=lo&&g.length<=hi),clips=groups.flat(),complete=groups.filter(g=>g.every(v=>measurements.has(v.id)));
+      return {label,days:groups.length,completeDays:complete.length,medianDay:median(complete.map(g=>sum(g.map(v=>measurements.get(v.id))))),...summarize(clips)};
+    });
+    return {eligible:eligible.length,measured:measurements.size,slots,frequency};
+  }
   function analyze(videos,authors,snapshots,updatedAt){
     const end=Date.parse(updatedAt),valid=videos.filter(v=>known(v.views)),byId=new Map(videos.map(v=>[v.id,v]));
     const buckets={new:{count:0,views:0},older:{count:0,views:0},partial:{count:0,views:0},missing:{count:0,views:0}};
@@ -26,7 +52,7 @@
     for(const v of valid){const pub=Date.parse(v.publishedAt);if(!Number.isFinite(pub))continue;const points=root.remixMetrics.history(v.id,snapshots).filter(p=>p.time>=pub&&p.time<=end);const hit=points.find(p=>p.views>=1000);if(hit)milestones.push({id:v.id,title:v.title,author:v.authorName||v.channelTitle,hours:(hit.time-pub)/3600000,views:hit.views});}
     milestones.sort((a,b)=>a.hours-b.hours);
     const revived=valid.filter(v=>Number.isFinite(v.views24h)&&!v.views24hInfo.newVideo&&!v.views24hInfo.partial&&v.views24h>0).sort((a,b)=>b.views24h-a.views24h).slice(0,8);
-    return {total,knownCount:valid.length,median:median(valid.map(v=>v.views)),hits:valid.filter(v=>v.views>=1000).length,buckets,timeline,authorRows,lifecycle,milestones,revived};
+    return {total,knownCount:valid.length,median:median(valid.map(v=>v.views)),hits:valid.filter(v=>v.views>=1000).length,buckets,timeline,authorRows,lifecycle,milestones,revived,publication:publicationStudy(videos,authors,snapshots,end)};
   }
   root.remixAnalysis={analyze};
 })(globalThis);
