@@ -14,7 +14,7 @@
         return time>=published&&time<end&&Math.abs(time-target)<=tolerance&&Number.isFinite(count)&&count>=0;
       }).sort((a,b)=>Math.abs(Date.parse(a.updatedAt)-target)-Math.abs(Date.parse(b.updatedAt)-target))[0];
       const previous=baseline?.views[video.id];
-      if(!Number.isFinite(previous)||previous>views)return {value:null};
+      if(!Number.isFinite(previous))return {value:null};
       return {value:views-previous,from:baseline.updatedAt,approximate:Math.abs(Date.parse(baseline.updatedAt)-target)>60000};
     }
     const daily=growth(1,2*3600000),weekly=growth(7,12*3600000);

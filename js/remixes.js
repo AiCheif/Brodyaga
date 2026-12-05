@@ -90,11 +90,11 @@
       let mode='new',page=1;
       const videoOptions=[['views','По всем просмотрам'],['views24h','За 24 часа'],['views7d','За 7 дней'],['viewsPerDay','В среднем за сутки'],['likes','По лайкам'],['likeRate','По доле лайков']];
       const options={authors:videoOptions,videos:videoOptions};
-      const compareVideos=(a,b,sort)=>(b[sort]??-1)-(a[sort]??-1)||(b.views??-1)-(a.views??-1)||a.id.localeCompare(b.id);
+      const compareVideos=(a,b,sort)=>(b[sort]??-Infinity)-(a[sort]??-Infinity)||(b.views??-1)-(a.views??-1)||a.id.localeCompare(b.id);
       function renderVideos(){
         const sort=$('rank-sort').value,query=$('rank-search').value.trim().toLocaleLowerCase('ru');
         const category=$('rank-category').value;
-        const ordered=[...videos].filter(v=>(!category||v.category===category)&&`${v.title||''} ${v.authorName||''} ${v.song||''}`.toLocaleLowerCase('ru').includes(query)).sort((a,b)=>(b[sort]??-1)-(a[sort]??-1)||(b.views??-1)-(a.views??-1)||a.id.localeCompare(b.id));
+        const ordered=[...videos].filter(v=>(!category||v.category===category)&&`${v.title||''} ${v.authorName||''} ${v.song||''}`.toLocaleLowerCase('ru').includes(query)).sort((a,b)=>compareVideos(a,b,sort));
         const size=24,total=Math.max(1,Math.ceil(ordered.length/size));page=Math.min(page,total);
         const grid=el('div','rank-clips rank-video-grid');for(const v of ordered.slice((page-1)*size,page*size))grid.append(clip(v));
         $('rank-list').replaceChildren(ordered.length?grid:el('p','empty','Ролики не найдены'));
