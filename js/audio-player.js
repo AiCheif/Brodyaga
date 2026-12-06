@@ -134,8 +134,7 @@
     index = i; const t = queue[i]; window.BrodyagaAnalytics?.track(t); dock.hidden = false; document.body.classList.add('audio-playing');
     remaining.delete(i);pendingSeek=Math.max(0,position);setLoading(autoplay);
     $('title').textContent = t.title; $('meta').textContent = [t.artist, date(t.date)].filter(Boolean).join(' · ');
-    $('queue').textContent = `≡ ${i+1} / ${queue.length}`;videoLink($('video'),t);cover.src=/^[\w-]{11}$/.test(t.videoId)?`https://i.ytimg.com/vi/${t.videoId}/mqdefault.jpg`:'icon-brodyaga-192.png';updateFavorites();renderQueue(); audio.src = base + '/audio/' + encodeURIComponent(t.id); $('error').textContent=''; playbackState();if(autoplay)resume();store.set('last',{id:t.id,position});
-    if ('mediaSession' in navigator && typeof MediaMetadata !== 'undefined') navigator.mediaSession.metadata = new MediaMetadata({title:t.title,artist:'Ника Моисеева',album:t.artist ? 'Кавер: ' + t.artist : 'Песни из эфиров',artwork:[{src:new URL('icon-brodyaga-192.png',location.href).href,sizes:'192x192',type:'image/png'}]});
+    $('queue').textContent = `≡ ${i+1} / ${queue.length}`;videoLink($('video'),t);cover.src=/^[\w-]{11}$/.test(t.videoId)?`https://i.ytimg.com/vi/${t.videoId}/mqdefault.jpg`:'icon-brodyaga-192.png';updateFavorites();renderQueue(); audio.src = base + '/audio/' + encodeURIComponent(t.id); $('error').textContent=''; syncMediaSession();playbackState();if(autoplay)resume();store.set('last',{id:t.id,position});
   }
   function next(auto=false) {if(index<0)return;if(auto&&repeat==='one'){audio.currentTime=0;resume();return;}if(shuffle){if(!remaining.size){if(auto&&repeat!=='all')return;remaining=new Set(shuffledIndices());if(queue.length===1)remaining.add(index);}const pool=[...remaining];if(pool.length)playTrack(pool[0]);}else if(index+1<queue.length)playTrack(index+1);else if(!auto||repeat==='all')playTrack(0);}
   function prev() {if(index<0)return;if(audio.currentTime>3)audio.currentTime=0;else if(history.length){if(shuffle)remaining=new Set([index,...remaining]);playTrack(history.pop(),{record:false});}else if(!shuffle&&index>0)playTrack(index-1,{record:false});else audio.currentTime=0;}
@@ -183,8 +182,44 @@
   $('favorites').onclick=()=>{$('favorites').setAttribute('aria-pressed',String($('favorites').getAttribute('aria-pressed')!=='true'));render();};
   $('retry').onclick=load;
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!versionsPanel.open&&!document.querySelector('#video-modal[open]')){if(!$('queue-list').hidden){showQueue(false);$('queue').focus();return;}if(playerExpanded){setPlayerExpanded(false);return;}}if(index<0||e.ctrlKey||e.altKey||e.metaKey||e.target.closest?.('input,select,textarea,button,a,[contenteditable]'))return;if(e.code==='KeyL'){e.preventDefault();toggleFavorite(currentId());}else if(e.code==='Space'){e.preventDefault();audio.paused?resume():audio.pause();}else if(Number.isFinite(audio.duration)&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){e.preventDefault();audio.currentTime=Math.max(0,Math.min(audio.duration,audio.currentTime+(e.key==='ArrowRight'?5:-5)));}});
-  if ('mediaSession' in navigator) {
-    for(const [action,handler] of Object.entries({play:resume,pause:()=>audio.pause(),previoustrack:prev,nexttrack:next,seekto:d=>{if(Number.isFinite(audio.duration)) audio.currentTime=Math.max(0,Math.min(audio.duration,d.seekTime));}})) { try {navigator.mediaSession.setActionHandler(action,handler);}catch{} }
+  function syncMediaSession() {
+    const session=navigator.mediaSession,t=queue[index];
+    if(!session||!t)return;
+    if(typeof MediaMetadata !== 'undefined')try {
+      session.metadata=new MediaMetadata({title:t.title,artist:'Ника Моисеева',album:[t.artist,date(t.date)].filter(Boolean).join(' · '),artwork:[{src:new URL('icon-brodyaga-512.png',location.href).href,sizes:'512x512',type:'image/png'}]});
+    }catch(error){console.warn('Media metadata:',error);}
+    for(const [action,handler] of Object.entries({play:resume,pause:()=>audio.pause(),previoustrack:()=>prev(),nexttrack:()=>next(),seekto:d=>{if(Number.isFinite(audio.duration)&&Number.isFinite(d.seekTime))audio.currentTime=Math.max(0,Math.min(audio.duration,d.seekTime));}})) {
+      try {session.setActionHandler(action,handler);}catch(error){console.warn('Media action:',action,error);}
+    }
+  }
+  audio.addEventListener('playing',syncMediaSession);
+
+  // Telegram has its own integration with the native Back button and history.
+  if(!document.querySelector('script[src*="tg-audio-ext.js"]')) {
+    const marker='brodyagaSiteAudioOverlay';
+    let removingMarker=false;
+    const needsBack=()=>trackMenu.open||versionsPanel.open||!$('queue-list').hidden||playerExpanded;
+    function syncBack(){
+      if(removingMarker)return;
+      if(needsBack()&&!window.history.state?.[marker])window.history.pushState({...window.history.state,[marker]:true},'');
+      else if(!needsBack()&&window.history.state?.[marker]){removingMarker=true;window.history.back();}
+    }
+    window.addEventListener('popstate',()=>{
+      if(removingMarker){removingMarker=false;syncBack();return;}
+      if(!window.history.state?.[marker]&&needsBack()){
+        if(trackMenu.open)trackMenu.close();
+        else if(versionsPanel.open)versionsPanel.close();
+        else if(!$('queue-list').hidden)showQueue(false);
+        else setPlayerExpanded(false);
+      }
+      syncBack();
+    });
+    const observer=new MutationObserver(syncBack);
+    for(const dialog of [trackMenu,versionsPanel])observer.observe(dialog,{attributes:true,attributeFilter:['open']});
+    observer.observe($('queue-list'),{attributes:true,attributeFilter:['hidden']});
+    observer.observe(dock,{attributes:true,attributeFilter:['class']});
+    window.addEventListener('clubnika:navigation-changed',syncBack);
+    syncBack();
   }
   window.ClubnikaAudio = {
     base,
@@ -208,7 +243,5 @@
       return false;
     }
   };
-  load();
-
   load();
 })();
