@@ -1,10 +1,21 @@
 {
-  "updatedAt": "2026-12-05T22:42:31.3038013Z",
+  "updatedAt": "2026-12-06T05:42:22.5242708Z",
   "projectId": "new-song",
   "matchTerms": [
     "Окаянная"
   ],
   "candidates": [
+    {
+      "id": "dubAc7kQW7I",
+      "url": "https://www.youtube.com/shorts/dubAc7kQW7I",
+      "title": "@gellertlera#сменяхватит#сниппет#авторскаяпесня#лерагеллерт#singer#музыка#панда#врек#втоп#хит#ok",
+      "channelId": "UCTwqpmDkCM5H90coD9_bMOQ",
+      "channelTitle": "Галчонок из Балашихи",
+      "publishedAt": "2026-12-05T23:37:54Z",
+      "durationSeconds": 26.0,
+      "evidence": null,
+      "status": "review"
+    },
     {
       "id": "Qc3UCdH7a2s",
       "url": "https://www.youtube.com/shorts/Qc3UCdH7a2s",

@@ -185,5 +185,29 @@
   if ('mediaSession' in navigator) {
     for(const [action,handler] of Object.entries({play:resume,pause:()=>audio.pause(),previoustrack:prev,nexttrack:next,seekto:d=>{if(Number.isFinite(audio.duration)) audio.currentTime=Math.max(0,Math.min(audio.duration,d.seekTime));}})) { try {navigator.mediaSession.setActionHandler(action,handler);}catch{} }
   }
+  window.ClubnikaAudio = {
+    base,
+    getTracks: () => tracks,
+    getMenuTrack: () => menuTrack,
+    closeMenu: () => trackMenu.close(),
+    playList: (list, random = false, startIndex = 0) => {
+      if (!list.length) return;
+      setQueue(list, 'custom');
+      setShuffle(random);
+      playTrack(random ? Math.floor(Math.random() * list.length) : startIndex);
+    },
+    notify,
+    rowFor: t => rowFor(t, true, false, false),
+    setCatalogMode: m => setMode(m),
+    closeOverlays: () => {
+      if (versionsPanel.open) { versionsPanel.close(); return true; }
+      if (trackMenu.open) { trackMenu.close(); return true; }
+      if (!$('queue-list').hidden) { showQueue(false); return true; }
+      if (playerExpanded) { setPlayerExpanded(false); return true; }
+      return false;
+    }
+  };
+  load();
+
   load();
 })();

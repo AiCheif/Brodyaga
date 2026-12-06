@@ -1,0 +1,326 @@
+(() => {
+  'use strict';
+  const tg = window.Telegram?.WebApp;
+  const cloud = tg?.CloudStorage;
+  const api = () => window.ClubnikaAudio;
+
+  if (tg) {
+    document.body.classList.add('is-tg');
+    tg.ready();
+    tg.expand();
+    tg.disableVerticalSwipes?.();
+  }
+
+  const haptic = (type = 'light') => tg?.HapticFeedback?.impactOccurred(type);
+
+  // Хранилище: Telegram CloudStorage (с откатом на localStorage для браузера)
+  const kv = {
+    get: key => new Promise(res => {
+      if (cloud && tg.isVersionAtLeast('6.9')) {
+        cloud.getItem(key, (err, val) => res(!err && val ? val : null));
+      } else {
+        res(localStorage.getItem('tg-audio-' + key));
+      }
+    }),
+    set: (key, val) => new Promise((res, rej) => {
+      const str = String(val);
+      if (cloud && tg.isVersionAtLeast('6.9')) {
+        cloud.setItem(key, str, (err, ok) => (err ? rej(err) : res(ok)));
+      } else {
+        localStorage.setItem('tg-audio-' + key, str);
+        res(true);
+      }
+    }),
+    remove: key => new Promise(res => {
+      if (cloud && tg.isVersionAtLeast('6.9')) {
+        cloud.removeItem(key, () => res());
+      } else {
+        localStorage.removeItem('tg-audio-' + key);
+        res();
+      }
+    })
+  };
+
+  const store = {
+    index: [],
+    tracks: new Map(),
+    async load() {
+      try { this.index = JSON.parse((await kv.get('pl_index')) || '[]'); }
+      catch { this.index = []; }
+      await Promise.all(this.index.map(async pl => {
+        try { this.tracks.set(pl.id, JSON.parse((await kv.get('pl_' + pl.id)) || '[]')); }
+        catch { this.tracks.set(pl.id, []); }
+      }));
+    },
+    async create(name) {
+      const clean = name.trim().slice(0, 40);
+      if (!clean) return null;
+      const id = Date.now().toString(36);
+      this.index.unshift({ id, name: clean });
+      this.tracks.set(id, []);
+      await kv.set('pl_index', JSON.stringify(this.index));
+      await kv.set('pl_' + id, '[]');
+      return id;
+    },
+    async remove(id) {
+      this.index = this.index.filter(p => p.id !== id);
+      this.tracks.delete(id);
+      await kv.set('pl_index', JSON.stringify(this.index));
+      await kv.remove('pl_' + id);
+    },
+    async toggle(plId, trackId) {
+      const cur = this.tracks.get(plId) || [];
+      const has = cur.includes(trackId);
+      const next = has ? cur.filter(id => id !== trackId) : [...cur, trackId];
+      const json = JSON.stringify(next);
+      if (json.length > 4000) throw new Error('Лимит треков в плейлисте (~450)');
+      this.tracks.set(plId, next);
+      await kv.set('pl_' + plId, json);
+      return !has;
+    }
+  };
+
+  // Элементы DOM
+  const $id = id => document.getElementById(id);
+  const tabSongs = $id('audio-mode-songs');
+  const tabStreams = $id('audio-mode-streams');
+  const tabPlaylists = $id('audio-mode-playlists');
+  const catalogControls = $id('audio-catalog-controls');
+  const playlistsView = $id('tg-playlists-view');
+  const playlistsIndex = $id('tg-playlists-index');
+  const playlistsList = $id('tg-playlists-list');
+  const playlistDetail = $id('tg-playlist-detail');
+  const picker = $id('tg-playlist-picker');
+
+  let activePlId = null;
+  let pickerTrackId = null;
+
+  function resolveTracks(ids) {
+    const byId = new Map((api()?.getTracks() || []).map(t => [t.id, t]));
+    return ids.map(id => byId.get(id)).filter(Boolean);
+  }
+
+  // Переключение на вкладку «Плейлисты»
+  function showPlaylistsTab(open) {
+    tabPlaylists.setAttribute('aria-pressed', String(open));
+    catalogControls.hidden = open;
+    playlistsView.hidden = !open;
+    if (open) {
+      tabSongs.setAttribute('aria-pressed', 'false');
+      tabStreams.setAttribute('aria-pressed', 'false');
+      renderPlaylists();
+    }
+    syncBackButton();
+  }
+
+  tabPlaylists.onclick = () => showPlaylistsTab(true);
+  tabSongs.addEventListener('click', () => { if (!playlistsView.hidden) showPlaylistsTab(false); }, true);
+  tabStreams.addEventListener('click', () => { if (!playlistsView.hidden) showPlaylistsTab(false); }, true);
+
+  function renderPlaylists() {
+    if (activePlId) { renderPlaylistDetail(); return; }
+    playlistsIndex.hidden = false;
+    playlistDetail.hidden = true;
+    playlistsList.replaceChildren();
+
+    if (!store.index.length) {
+      const empty = document.createElement('p');
+      empty.className = 'tg-empty';
+      empty.textContent = 'Пока нет плейлистов. Создайте первый выше или добавьте песню через меню «⋯».';
+      playlistsList.append(empty);
+      return;
+    }
+
+    for (const pl of store.index) {
+      const count = (store.tracks.get(pl.id) || []).length;
+      const card = document.createElement('button');
+      card.type = 'button';
+      card.className = 'tg-playlist-card';
+      card.innerHTML = `<strong></strong><small></small>`;
+      card.querySelector('strong').textContent = pl.name;
+      card.querySelector('small').textContent = `${count} трек(ов)`;
+      card.onclick = () => { activePlId = pl.id; renderPlaylistDetail(); syncBackButton(); };
+      playlistsList.append(card);
+    }
+  }
+
+  function renderPlaylistDetail() {
+    const pl = store.index.find(p => p.id === activePlId);
+    if (!pl) { activePlId = null; renderPlaylists(); return; }
+    playlistsIndex.hidden = true;
+    playlistDetail.hidden = false;
+
+    const list = resolveTracks(store.tracks.get(pl.id) || []);
+    $id('tg-pl-title').textContent = pl.name;
+    $id('tg-pl-meta').textContent = `${list.length} трек(ов)`;
+    $id('tg-pl-play').disabled = $id('tg-pl-shuffle').disabled = $id('tg-pl-send').disabled = !list.length;
+
+    const box = $id('tg-pl-tracks');
+    box.replaceChildren();
+    if (!list.length) {
+      const p = document.createElement('p');
+      p.className = 'tg-empty';
+      p.textContent = 'В плейлисте пока пусто. Откройте «Песни» и нажмите «⋯» → «Добавить в плейлист».';
+      box.append(p);
+      return;
+    }
+
+    list.forEach((t, idx) => {
+      const row = api().rowFor(t);
+      // По клику на трек внутри плейлиста запускаем именно очередь этого плейлиста
+      row.addEventListener('click', e => {
+        if (e.target.closest('button:not(.audio-row-play),a')) return;
+        e.stopImmediatePropagation();
+        api().playList(list, false, idx);
+      }, true);
+      box.append(row);
+    });
+  }
+
+  $id('tg-pl-back').onclick = () => { activePlId = null; renderPlaylists(); syncBackButton(); };
+  $id('tg-pl-play').onclick = () => {
+    const list = resolveTracks(store.tracks.get(activePlId) || []);
+    haptic('medium');
+    api().playList(list, false, 0);
+  };
+  $id('tg-pl-shuffle').onclick = () => {
+    const list = resolveTracks(store.tracks.get(activePlId) || []);
+    haptic('medium');
+    api().playList(list, true, 0);
+  };
+  $id('tg-pl-delete').onclick = async () => {
+    if (!activePlId) return;
+    await store.remove(activePlId);
+    activePlId = null;
+    haptic('light');
+    renderPlaylists();
+    syncBackButton();
+  };
+
+  // Создание плейлиста
+  $id('tg-playlist-create').onsubmit = async e => {
+    e.preventDefault();
+    const input = $id('tg-playlist-name');
+    const id = await store.create(input.value);
+    if (id) { input.value = ''; haptic('light'); renderPlaylists(); }
+  };
+
+  // Диалог «Добавить в плейлист» из меню трека
+  function renderPicker() {
+    const list = $id('tg-picker-list');
+    list.replaceChildren();
+    if (!store.index.length) {
+      const p = document.createElement('p');
+      p.className = 'tg-empty';
+      p.textContent = 'Создайте первый плейлист ниже';
+      list.append(p);
+      return;
+    }
+    for (const pl of store.index) {
+      const has = (store.tracks.get(pl.id) || []).includes(pickerTrackId);
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'tg-picker-item';
+      btn.textContent = `${has ? '✓ ' : '+ '}${pl.name}`;
+      btn.onclick = async () => {
+        try {
+          const added = await store.toggle(pl.id, pickerTrackId);
+          haptic('light');
+          api().notify(added ? `Добавлено в «${pl.name}»` : `Удалено из «${pl.name}»`);
+          renderPicker();
+          if (!playlistsView.hidden) renderPlaylists();
+        } catch (err) {
+          api().notify(err.message);
+        }
+      };
+      list.append(btn);
+    }
+  }
+
+  $id('audio-menu-playlist').onclick = () => {
+    const t = api()?.getMenuTrack();
+    if (!t) return;
+    pickerTrackId = t.id;
+    $id('tg-picker-title').textContent = t.title;
+    api().closeMenu();
+    renderPicker();
+    picker.showModal();
+    syncBackButton();
+  };
+
+  $id('tg-picker-create').onsubmit = async e => {
+    e.preventDefault();
+    const input = $id('tg-picker-new-name');
+    const id = await store.create(input.value);
+    if (!id) return;
+    input.value = '';
+    if (pickerTrackId) await store.toggle(id, pickerTrackId);
+    haptic('light');
+    renderPicker();
+    if (!playlistsView.hidden) renderPlaylists();
+  };
+  $id('tg-picker-close').onclick = () => { picker.close(); syncBackButton(); };
+
+  // Отправка треков в чат Telegram через Worker
+  async function sendToChat(ids) {
+    if (!tg?.initData) {
+      api().notify('Откройте плеер внутри Telegram, чтобы получать треки в чат');
+      return;
+    }
+    api().notify(ids.length > 1 ? `Отправляем ${ids.length} трек(ов) в чат…` : 'Отправляем трек в чат…');
+    try {
+      const res = await fetch(api().base + '/send-to-chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ initData: tg.initData, ids })
+      });
+      const data = await res.json();
+      if (!data.ok) {
+        api().notify(data.error || 'Не удалось отправить в чат');
+        return;
+      }
+      haptic('medium');
+      api().notify(`Отправлено в чат с ботом: ${data.sent}`);
+    } catch {
+      api().notify('Ошибка сети при отправке в чат');
+    }
+  }
+
+  $id('audio-menu-send').onclick = () => {
+    const t = api()?.getMenuTrack();
+    api().closeMenu();
+    if (t) sendToChat([t.id]);
+  };
+
+  $id('tg-pl-send').onclick = () => {
+    const ids = (store.tracks.get(activePlId) || []).slice(0, 10);
+    if (ids.length) sendToChat(ids);
+  };
+
+  // Нативная кнопка «Назад» в шапке Telegram
+  function syncBackButton() {
+    if (!tg?.BackButton) return;
+    const needBack = picker.open || !!activePlId;
+    needBack ? tg.BackButton.show() : tg.BackButton.hide();
+  }
+
+  tg?.BackButton?.onClick(() => {
+    if (picker.open) { picker.close(); syncBackButton(); return; }
+    if (api()?.closeOverlays()) return;
+    if (activePlId) { activePlId = null; renderPlaylists(); syncBackButton(); }
+  });
+
+  // Открытие ссылок на YouTube во внешнем браузере, чтобы не ломать WebView
+  document.addEventListener('click', e => {
+    const link = e.target.closest('a[href^="https://www.youtube.com/"]');
+    if (!link || !tg?.openLink) return;
+    e.preventDefault();
+    tg.openLink(link.href);
+  });
+
+  // Инициализация
+  store.load().then(() => { if (!playlistsView.hidden) renderPlaylists(); });
+  window.addEventListener('clubnika:catalog-ready', () => {
+    if (!playlistsView.hidden) renderPlaylists();
+  });
+})();

@@ -1,0 +1,81 @@
+body.tg-app {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+body.is-tg {
+  background: var(--tg-theme-bg-color, #15080a);
+  color: var(--tg-theme-text-color, #f6ecec);
+}
+
+.tg-playlist-create {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.tg-playlist-create input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.06);
+  color: inherit;
+}
+
+.tg-playlists-list {
+  display: grid;
+  gap: 8px;
+}
+
+.tg-playlist-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.tg-playlist-card small {
+  opacity: 0.7;
+}
+
+.tg-playlist-head {
+  margin: 12px 0 16px;
+}
+
+.tg-playlist-head h2 {
+  margin: 10px 0 4px;
+}
+
+.tg-pl-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.tg-picker-list {
+  display: grid;
+  gap: 6px;
+  max-height: 40vh;
+  overflow-y: auto;
+  margin: 10px 0;
+}
+
+.tg-picker-item {
+  text-align: left;
+  padding: 10px 12px;
+  border-radius: 8px;
+}
+
+.tg-empty {
+  opacity: 0.7;
+  padding: 16px 0;
+}
