@@ -2,7 +2,7 @@
   'use strict';
   const id = 'G-BCEL40JP3T';
   const telegram = document.body.classList.contains('tg-app');
-  const key = telegram ? 'brodyaga-tg-analytics-consent-v1' : 'brodyaga-site-analytics-consent-v1';
+  const key = 'brodyaga-site-analytics-consent-v1';
   const context = telegram ? {app_surface: 'telegram', page_location: location.origin + location.pathname, page_referrer: ''} : {app_surface: 'web'};
   const local = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
   const debug = local && new URLSearchParams(location.search).get('analyticsDebug') === '1';
@@ -55,11 +55,13 @@
     settings.hidden = false;
     window.dispatchEvent(new CustomEvent('brodyaga:analytics-consent', {detail: {enabled}}));
   }
-  if (supported) {
+  if (supported && telegram) {
+    enable();
+  } else if (supported) {
     let saved;
     try {
       saved = localStorage.getItem(key);
-      if(!telegram&&saved!=='yes'&&saved!=='no'){
+      if(saved!=='yes'&&saved!=='no'){
         const audioChoice=localStorage.getItem('brodyaga-analytics-consent'),remixChoice=localStorage.getItem('brodyaga-remix-analytics-consent');
         // Never extend a consent given to just one page to the other page.
         saved=audioChoice==='no'||remixChoice==='no'?'no':audioChoice==='yes'&&remixChoice==='yes'?'yes':null;
