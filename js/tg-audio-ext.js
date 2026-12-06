@@ -338,15 +338,84 @@
   // Нативная кнопка «Назад» в шапке Telegram
   function syncBackButton() {
     if (!tg?.BackButton) return;
-    const needBack = picker.open || !!activePlId;
+    const needBack = !!topDialog() || (!$id('audio-queue-list').hidden) ||
+      $id('audio-dock').classList.contains('is-expanded') || (!playlistsView.hidden && !!activePlId);
     needBack ? tg.BackButton.show() : tg.BackButton.hide();
   }
 
+  const dialogs = [picker, $id('audio-track-menu'), $id('audio-versions-panel')];
+  function topDialog() {
+    // The track menu can be opened above the versions dialog.
+    return dialogs.find(dialog => dialog.open);
+  }
+
+  function goBack() {
+    const dialog = topDialog();
+    if (dialog) dialog.close();
+    else if (!api()?.closeOverlays() && !playlistsView.hidden && activePlId) {
+      activePlId = null;
+      renderPlaylists();
+    }
+    syncBackButton();
+  }
+
+  // Keep the native Telegram Back button in sync with all modal entry points.
+  const backObserver = new MutationObserver(syncBackButton);
+  for (const dialog of dialogs) {
+    backObserver.observe(dialog, { attributes: true, attributeFilter: ['open'] });
+    dialog.addEventListener('close', syncBackButton);
+  }
+  backObserver.observe($id('audio-queue-list'), { attributes: true, attributeFilter: ['hidden'] });
+  backObserver.observe($id('audio-dock'), { attributes: true, attributeFilter: ['class'] });
+
+  let lastEdgeBack = -Infinity;
   tg?.BackButton?.onClick(() => {
-    if (picker.open) { picker.close(); syncBackButton(); return; }
-    if (api()?.closeOverlays()) return;
-    if (activePlId) { activePlId = null; renderPlaylists(); syncBackButton(); }
+    // Avoid closing a second overlay if the same edge gesture also raised a native event.
+    if (performance.now() - lastEdgeBack > 350) goBack();
   });
+
+  // Dismiss bottom sheets by tapping their backdrop, without swallowing taps inside.
+  for (const dialog of [picker, $id('audio-track-menu')]) {
+    dialog.addEventListener('click', e => {
+      if (e.target !== dialog) return;
+      const rect = dialog.getBoundingClientRect();
+      if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) goBack();
+    });
+  }
+
+  // Fallback for WebViews that deliver the edge swipe to the web page instead of Telegram.
+  let edgeTouch = null;
+  document.addEventListener('touchstart', e => {
+    edgeTouch = null;
+    const dialog = topDialog();
+    if (!dialog || e.touches.length !== 1) return;
+    const touch = e.touches[0];
+    const width = document.documentElement.clientWidth;
+    const side = touch.clientX <= 24 ? 1 : touch.clientX >= width - 24 ? -1 : 0;
+    if (side) edgeTouch = { dialog, side, x: touch.clientX, y: touch.clientY };
+  }, { capture: true, passive: true });
+  document.addEventListener('touchcancel', () => { edgeTouch = null; }, { capture: true, passive: true });
+  document.addEventListener('touchend', e => {
+    const start = edgeTouch;
+    edgeTouch = null;
+    if (!start || topDialog() !== start.dialog || !e.changedTouches.length) return;
+    const touch = e.changedTouches[0];
+    const dx = (touch.clientX - start.x) * start.side;
+    const dy = Math.abs(touch.clientY - start.y);
+    if (dx < 65 || dx < dy * 1.5) return;
+    if (e.cancelable) e.preventDefault();
+    lastEdgeBack = performance.now();
+    goBack();
+  }, { capture: true, passive: false });
+
+  document.addEventListener('keydown', e => {
+    if ((e.key === 'Escape' || e.key === 'BrowserBack') && topDialog()) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      goBack();
+    }
+  }, true);
+  syncBackButton();
 
   // Открытие ссылок на YouTube во внешнем браузере, чтобы не ломать WebView
   document.addEventListener('click', e => {
