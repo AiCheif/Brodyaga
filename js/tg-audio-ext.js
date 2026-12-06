@@ -116,7 +116,7 @@
 
   tabPlaylists.onclick = () => showPlaylistsTab(true);
   tabSongs.addEventListener('click', () => showPlaylistsTab(false), true);
-tabStreams.addEventListener('click', () => showPlaylistsTab(false), true);
+  tabStreams.addEventListener('click', () => showPlaylistsTab(false), true);
 
   function renderPlaylists() {
     if (activePlId) { renderPlaylistDetail(); return; }
@@ -170,7 +170,7 @@ tabStreams.addEventListener('click', () => showPlaylistsTab(false), true);
       const row = api().rowFor(t);
       // По клику на трек внутри плейлиста запускаем именно очередь этого плейлиста
       row.addEventListener('click', e => {
-        if (e.target.closest('button:not(.audio-row-play),a')) return;
+        if (e.target.closest('button:not(.audio-row-play):not(.audio-track-play),a')) return;
         e.stopImmediatePropagation();
         api().playList(list, false, idx);
       }, true);
@@ -275,11 +275,24 @@ tabStreams.addEventListener('click', () => showPlaylistsTab(false), true);
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ initData: tg.initData, ids })
       });
-      const data = await res.json();
-      if (!data.ok) {
-        api().notify(data.error || 'Не удалось отправить в чат');
+      let data = {};
+      try { data = await res.json(); } catch {}
+
+      if (!res.ok || !data.ok) {
+        if (data.code === 'BOT_BLOCKED') {
+          const botUser = tg?.initDataUnsafe?.receiver?.username || 'ClubnikaAudioBot';
+          api().notify('Сначала нажмите /start в чате с ботом');
+          tg?.openTelegramLink?.(`https://t.me/${botUser}?start=1`);
+          return;
+        }
+        if (res.status === 503 || res.status === 404 || data.error === 'Service unavailable') {
+          api().notify('Отправка в чат ещё не настроена на сервере');
+          return;
+        }
+        api().notify(data.error || 'Не удалось отправить трек в чат');
         return;
       }
+
       haptic('medium');
       api().notify(`Отправлено в чат с ботом: ${data.sent}`);
     } catch {
