@@ -346,6 +346,8 @@
   function syncBackButton() {
     const needBack = needsBack();
     if (tg?.BackButton) needBack ? tg.BackButton.show() : tg.BackButton.hide();
+    if (needBack) tg?.enableClosingConfirmation?.();
+    else tg?.disableClosingConfirmation?.();
 
     // Some Android WebViews route an OS back gesture through browser history.
     // Keep exactly one same-page entry while an overlay is open.
@@ -358,9 +360,6 @@
       }
     }
 
-    // If the host intercepts the gesture altogether, prevent accidental app exit.
-    if (needBack) tg?.enableClosingConfirmation?.();
-    else tg?.disableClosingConfirmation?.();
   }
 
   const dialogs = [picker, $id('audio-track-menu'), $id('audio-versions-panel')];
@@ -397,6 +396,12 @@
   }
   backObserver.observe($id('audio-queue-list'), { attributes: true, attributeFilter: ['hidden'] });
   backObserver.observe($id('audio-dock'), { attributes: true, attributeFilter: ['class'] });
+  // The player explicitly notifies us immediately after opening or closing a view.
+  window.addEventListener('clubnika:navigation-changed', syncBackButton);
+  tg?.onEvent?.('activated', () => {
+    if (needsBack()) tg?.BackButton?.hide();
+    syncBackButton();
+  });
 
   let lastEdgeBack = -Infinity;
   tg?.BackButton?.onClick(() => {
@@ -417,8 +422,8 @@
   let edgeTouch = null;
   document.addEventListener('touchstart', e => {
     edgeTouch = null;
+    if (!needsBack() || e.touches.length !== 1) return;
     const dialog = topDialog();
-    if (!dialog || e.touches.length !== 1) return;
     const touch = e.touches[0];
     const width = document.documentElement.clientWidth;
     const side = touch.clientX <= 24 ? 1 : touch.clientX >= width - 24 ? -1 : 0;
@@ -428,12 +433,13 @@
   document.addEventListener('touchend', e => {
     const start = edgeTouch;
     edgeTouch = null;
-    if (!start || topDialog() !== start.dialog || !e.changedTouches.length) return;
+    if (!start || !needsBack() || topDialog() !== start.dialog || !e.changedTouches.length) return;
     const touch = e.changedTouches[0];
     const dx = (touch.clientX - start.x) * start.side;
     const dy = Math.abs(touch.clientY - start.y);
     if (dx < 65 || dx < dy * 1.5) return;
     if (e.cancelable) e.preventDefault();
+    e.stopPropagation();
     lastEdgeBack = performance.now();
     goBack();
   }, { capture: true, passive: false });

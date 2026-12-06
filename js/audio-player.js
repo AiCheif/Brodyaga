@@ -45,6 +45,7 @@
   function setPlayerExpanded(open){open=!!open&&mobilePlayer.matches&&!dock.hidden;if(open===playerExpanded)return;playerExpanded=open;dock.classList.toggle('is-expanded',open);document.body.classList.toggle('audio-player-expanded',open);expandPlayer.setAttribute('aria-expanded',String(open));expandPlayer.setAttribute('aria-label',open?'Свернуть плеер':'Развернуть плеер');collapsePlayer.hidden=!open;if(open){inertElements=[...document.body.children].filter(el=>el!==dock&&!el.matches('dialog,script,style')&&!el.inert);inertElements.forEach(el=>el.inert=true);collapsePlayer.focus({preventScroll:true});}else{inertElements.forEach(el=>el.inert=false);inertElements=[];showQueue(false);if(mobilePlayer.matches)expandPlayer.focus({preventScroll:true});}}
   function syncPlayerSize(){expandPlayer.disabled=!mobilePlayer.matches;if(!mobilePlayer.matches)setPlayerExpanded(false);}
   expandPlayer.onclick=()=>setPlayerExpanded(!playerExpanded);collapsePlayer.onclick=()=>setPlayerExpanded(false);$('title').addEventListener('click',()=>{if(mobilePlayer.matches&&!playerExpanded)setPlayerExpanded(true);});mobilePlayer.addEventListener('change',syncPlayerSize);syncPlayerSize();
+  for(const control of [expandPlayer,collapsePlayer,$('title')])control.addEventListener('click',()=>window.dispatchEvent(new Event('clubnika:navigation-changed')));
   let touchStart=null;dock.addEventListener('touchstart',e=>{if(!mobilePlayer.matches||e.target.closest('input,a,.audio-queue-list')||(e.target.closest('button')&&!e.target.closest('.audio-cover-button')))return;touchStart={x:e.touches[0].clientX,y:e.touches[0].clientY};},{passive:true});dock.addEventListener('touchend',e=>{if(touchStart===null)return;const dy=e.changedTouches[0].clientY-touchStart.y,dx=e.changedTouches[0].clientX-touchStart.x;touchStart=null;if(playerExpanded&&Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)){dx<0?next():prev();}else if(dy < -55&&!playerExpanded)setPlayerExpanded(true);else if(dy>65&&playerExpanded)setPlayerExpanded(false);},{passive:true});dock.addEventListener('touchcancel',()=>{touchStart=null;});
   function shuffledIndices(){const list=[...queue.keys()].filter(i=>i!==index);for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]];}return list;}
   function setShuffle(value){shuffle=value;history=[];remaining=new Set(value?shuffledIndices():queue.keys());remaining.delete(index);$('shuffle').setAttribute('aria-pressed',String(shuffle));renderQueue();}
@@ -68,7 +69,7 @@
     return row;
   }
   const trackMenu=$('track-menu');let menuTrack=null,menuTrigger=null;
-  function openTrackMenu(t,trigger){menuTrack=t;menuTrigger=trigger;$('menu-title').textContent=t.title;trackMenu.showModal();}
+  function openTrackMenu(t,trigger){menuTrack=t;menuTrigger=trigger;$('menu-title').textContent=t.title;trackMenu.showModal();window.dispatchEvent(new Event('clubnika:navigation-changed'));}
   $('menu-close').onclick=()=>trackMenu.close();trackMenu.addEventListener('close',()=>{menuTrigger?.focus({preventScroll:true});});
   $('menu-share').onclick=()=>{trackMenu.close();shareTrack(menuTrack);};$('menu-next').onclick=()=>{trackMenu.close();enqueue(menuTrack,true);};$('menu-add').onclick=()=>{trackMenu.close();enqueue(menuTrack,false);};
   function groupFor(list){
