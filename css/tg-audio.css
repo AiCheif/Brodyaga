@@ -1,12 +1,50 @@
-body.tg-app {
+html,
+body.tg-app,
+body.tg-app.is-tg {
+  background: #15080a !important;
+  color: #f6ecec !important;
+  margin: 0;
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
-body.is-tg {
-  background: var(--tg-theme-bg-color, #15080a);
-  color: var(--tg-theme-text-color, #f6ecec);
+body.tg-app [hidden] {
+  display: none !important;
 }
 
+/* Убираем белые поля и рамки вокруг панели внутри окна Telegram */
+body.tg-app .wrap,
+body.tg-app .brodyaga-page {
+  padding: 0 !important;
+  margin: 0 !important;
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+body.tg-app .brodyaga-panel {
+  border-radius: 0 !important;
+  border: 0 !important;
+  margin: 0 !important;
+  min-height: 100vh;
+}
+
+/* Светлый цвет названий песен, дат эфиров и заголовков в плеере и диалогах */
+body.tg-app .audio-track-info strong,
+body.tg-app .audio-stream-info strong,
+body.tg-app #audio-title,
+body.tg-app .audio-dock strong,
+body.tg-app dialog,
+body.tg-app dialog h2 {
+  color: #f6ecec !important;
+}
+
+body.tg-app .audio-dock {
+  left: 0;
+  right: 0;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+/* Плейлисты */
 .tg-playlist-create {
   display: flex;
   gap: 8px;
@@ -20,7 +58,12 @@ body.is-tg {
   border-radius: 10px;
   border: 1px solid rgba(255, 255, 255, 0.16);
   background: rgba(255, 255, 255, 0.06);
-  color: inherit;
+  color: #f6ecec;
+  font: inherit;
+}
+
+.tg-playlist-create input::placeholder {
+  color: rgba(246, 236, 236, 0.55);
 }
 
 .tg-playlists-list {
@@ -32,18 +75,25 @@ body.is-tg {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 12px;
   width: 100%;
   padding: 14px 16px;
   border-radius: 12px;
   border: 1px solid rgba(255, 255, 255, 0.12);
   background: rgba(255, 255, 255, 0.05);
-  color: inherit;
+  color: #f6ecec;
   text-align: left;
+  font: inherit;
   cursor: pointer;
+}
+
+.tg-playlist-card strong {
+  color: #f6ecec;
 }
 
 .tg-playlist-card small {
   opacity: 0.7;
+  flex-shrink: 0;
 }
 
 .tg-playlist-head {
@@ -52,6 +102,12 @@ body.is-tg {
 
 .tg-playlist-head h2 {
   margin: 10px 0 4px;
+  color: #f6ecec;
+}
+
+.tg-playlist-head p {
+  margin: 0;
+  opacity: 0.72;
 }
 
 .tg-pl-actions {
@@ -61,6 +117,7 @@ body.is-tg {
   margin-top: 10px;
 }
 
+/* Диалог выбора плейлиста */
 .tg-picker-list {
   display: grid;
   gap: 6px;
@@ -70,12 +127,9 @@ body.is-tg {
 }
 
 .tg-picker-item {
+  width: 100%;
   text-align: left;
   padding: 10px 12px;
   border-radius: 8px;
-}
-
-.tg-empty {
-  opacity: 0.7;
-  padding: 16px 0;
-}
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background:
