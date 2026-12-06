@@ -9,6 +9,28 @@
   let history = [], remaining = new Set(), repeat = 'off', lastSave = 0, pendingSeek = null;
   let retryTimer=0,retryAttempts=0,retryPosition=0,wantsPlayback=false,noticeTimer=0;
   let switchingTrack=false;
+  let prefetchId=null,prefetchController=null,prefetchedBlob=null,activeBlobUrl=null;
+  const audioUrl=t=>base+'/audio/'+encodeURIComponent(t.id);
+  function prefetchNext(){
+    if(index<0||audio.paused||switchingTrack)return;
+    const nextIndex=shuffle?remaining.values().next().value:(index+1)%queue.length;
+    const t=queue[nextIndex],connection=navigator.connection;
+    if(!t||t.id===currentId()||connection?.saveData||/2g/.test(connection?.effectiveType||'')||!(Number(t.bytes)>0&&Number(t.bytes)<=12*1024*1024))return;
+    if(prefetchId===t.id)return;
+    prefetchController?.abort();prefetchedBlob=null;prefetchId=t.id;
+    const controller=new AbortController();prefetchController=controller;
+    fetch(audioUrl(t),{signal:controller.signal}).then(response=>{
+      if(!response.ok||response.status!==200)throw Error('Prefetch unavailable');
+      return response.blob();
+    }).then(blob=>{if(prefetchController===controller&&blob.size>0&&blob.size<=12*1024*1024)prefetchedBlob=blob;}).catch(()=>{});
+  }
+  function sourceFor(t){
+    const blob=prefetchId===t.id?prefetchedBlob:null;
+    prefetchController?.abort();prefetchController=null;prefetchId=null;prefetchedBlob=null;
+    const previous=activeBlobUrl;activeBlobUrl=blob?URL.createObjectURL(blob):null;
+    audio.src=activeBlobUrl||audioUrl(t);
+    if(previous)URL.revokeObjectURL(previous);
+  }
   const store = {get(key, fallback) {try {return JSON.parse(localStorage.getItem('clubnika-audio-'+key)) ?? fallback;} catch {return fallback;}}, set(key,value) {try {localStorage.setItem('clubnika-audio-'+key, JSON.stringify(value));} catch {}}};
   const icons = {play:'M8 5v14l11-7z',pause:'M6 5h4v14H6zM14 5h4v14h-4z',prev:'M6 6h2v12H6zM9.5 12 18 6v12z',next:'M16 6h2v12h-2zM6 18V6l8.5 6z',shuffle:'M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5',repeat:'M17 1l4 4-4 4M3 11V9a4 4 0 0 1 4-4h14M7 23l-4-4 4-4M21 13v2a4 4 0 0 1-4 4H3',close:'M6 6l12 12M18 6 6 18',heart:'M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'};
   Object.assign(icons,{volume:'M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14',muted:'M3 9h4l5-4v14l-5-4H3zM16 9l6 6M22 9l-6 6'});
@@ -135,7 +157,7 @@
     index = i; const t = queue[i]; window.BrodyagaAnalytics?.track(t); dock.hidden = false; document.body.classList.add('audio-playing');
     remaining.delete(i);pendingSeek=Math.max(0,position);setLoading(autoplay);
     $('title').textContent = t.title; $('meta').textContent = [t.artist, date(t.date)].filter(Boolean).join(' · ');
-    $('queue').textContent = `≡ ${i+1} / ${queue.length}`;videoLink($('video'),t);cover.src=/^[\w-]{11}$/.test(t.videoId)?`https://i.ytimg.com/vi/${t.videoId}/mqdefault.jpg`:'icon-brodyaga-192.png';updateFavorites();renderQueue(); syncMediaSession();if(autoplay&&navigator.mediaSession)navigator.mediaSession.playbackState='playing';audio.src = base + '/audio/' + encodeURIComponent(t.id); $('error').textContent='';if(autoplay)resume();playbackState();store.set('last',{id:t.id,position});
+    $('queue').textContent = `≡ ${i+1} / ${queue.length}`;videoLink($('video'),t);cover.src=/^[\w-]{11}$/.test(t.videoId)?`https://i.ytimg.com/vi/${t.videoId}/mqdefault.jpg`:'icon-brodyaga-192.png';updateFavorites();renderQueue(); syncMediaSession();if(autoplay&&navigator.mediaSession)navigator.mediaSession.playbackState='playing';sourceFor(t); $('error').textContent='';if(autoplay)resume();playbackState();store.set('last',{id:t.id,position});
   }
   function next(auto=false) {if(index<0)return;if(auto&&repeat==='one'){audio.currentTime=0;resume();return;}if(shuffle){if(!remaining.size){if(auto&&repeat!=='all')return;remaining=new Set(shuffledIndices());if(queue.length===1)remaining.add(index);}const pool=[...remaining];if(pool.length)playTrack(pool[0]);}else if(index+1<queue.length)playTrack(index+1);else if(!auto||repeat==='all')playTrack(0);}
   function prev() {if(index<0)return;if(audio.currentTime>3)audio.currentTime=0;else if(history.length){if(shuffle)remaining=new Set([index,...remaining]);playTrack(history.pop(),{record:false});}else if(!shuffle&&index>0)playTrack(index-1,{record:false});else audio.currentTime=0;}
@@ -196,6 +218,7 @@
     }
   }
   audio.addEventListener('playing',syncMediaSession);
+  audio.addEventListener('timeupdate',()=>{if(audio.currentTime>2)prefetchNext();});
 
   // Telegram has its own integration with the native Back button and history.
   if(!document.querySelector('script[src*="tg-audio-ext.js"]')) {

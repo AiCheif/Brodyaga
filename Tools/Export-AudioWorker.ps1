@@ -114,6 +114,7 @@ export default {
 
       const responseHeaders = new Headers();
       responseHeaders.set("Content-Type", "audio/mpeg");
+      responseHeaders.set("Access-Control-Allow-Origin", "*");
       for (const name of ["Content-Length", "Content-Range", "Accept-Ranges"]) {
         const value = audio.headers.get(name);
         if (value) responseHeaders.set(name, value);
