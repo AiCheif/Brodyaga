@@ -8,6 +8,7 @@
   const pageSize = 50;
   let history = [], remaining = new Set(), repeat = 'off', lastSave = 0, pendingSeek = null;
   let retryTimer=0,retryAttempts=0,retryPosition=0,wantsPlayback=false,noticeTimer=0;
+  let switchingTrack=false;
   const store = {get(key, fallback) {try {return JSON.parse(localStorage.getItem('clubnika-audio-'+key)) ?? fallback;} catch {return fallback;}}, set(key,value) {try {localStorage.setItem('clubnika-audio-'+key, JSON.stringify(value));} catch {}}};
   const icons = {play:'M8 5v14l11-7z',pause:'M6 5h4v14H6zM14 5h4v14h-4z',prev:'M6 6h2v12H6zM9.5 12 18 6v12z',next:'M16 6h2v12h-2zM6 18V6l8.5 6z',shuffle:'M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5',repeat:'M17 1l4 4-4 4M3 11V9a4 4 0 0 1 4-4h14M7 23l-4-4 4-4M21 13v2a4 4 0 0 1-4 4H3',close:'M6 6l12 12M18 6 6 18',heart:'M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'};
   Object.assign(icons,{volume:'M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14',muted:'M3 9h4l5-4v14l-5-4H3zM16 9l6 6M22 9l-6 6'});
@@ -120,7 +121,7 @@
       catalogOffline=false;store.set('catalog',items);applyCatalog(items);restore();
     } catch (error) {if(tracks.length){catalogOffline=true;render();}else $('status').textContent = 'Не удалось загрузить аудиотеку. Проверьте подключение к интернету.'; $('retry').hidden = false; console.warn('Audio catalog:', error); }
   }
-  function resume() { if(index<0)return; wantsPlayback=true;$('error').textContent = '';if(audio.error){retryAttempts=0;reloadTrack();return;}const id=currentId();audio.play().catch(e => { if(e.name!=='AbortError'&&currentId()===id&&!retryTimer){$('error').textContent = 'Не удалось начать воспроизведение. Нажмите ▶ ещё раз.';setLoading(false);} }); }
+  function resume() { if(index<0)return; wantsPlayback=true;$('error').textContent = '';if(audio.error){retryAttempts=0;reloadTrack();return;}const id=currentId();audio.play().catch(e => { if(e.name!=='AbortError'&&currentId()===id&&!retryTimer){switchingTrack=false;wantsPlayback=false;playbackState();$('error').textContent = 'Не удалось начать воспроизведение. Нажмите ▶ ещё раз.';setLoading(false);} }); }
   function persistQueue(){store.set('queue',{mode:queueMode,ids:queue.map(t=>t.id)});}
   function setQueue(list,type='songs'){queue=list;queueMode=type;index=-1;history=[];remaining=new Set(shuffle?shuffledIndices():queue.keys());persistQueue();}
   function replaceQueue(list,pendingIds){const current=currentId(),previous=history.map(i=>queue[i]?.id);queue=list;index=queue.findIndex(t=>t.id===current);history=previous.map(id=>queue.findIndex(t=>t.id===id)).filter(i=>i>=0);remaining=new Set(pendingIds.map(id=>queue.findIndex(t=>t.id===id)).filter(i=>i>=0&&i!==index));queueMode='custom';persistQueue();$('queue').textContent=`≡ ${index+1} / ${queue.length}`;renderQueue();}
@@ -130,18 +131,18 @@
   function updateQueueDuration(){if($('queue-list').hidden||index<0)return;const length=t=>Number.isFinite(t?.duration)?Math.max(0,t.duration):0;const upcoming=shuffle?[...remaining]:queue.map((_,p)=>p).slice(index+1);const total=queue.reduce((sum,t)=>sum+length(t),0);const current=Number.isFinite(audio.duration)?audio.duration:length(queue[index]);const left=Math.max(0,current-(audio.currentTime||0))+upcoming.reduce((sum,p)=>sum+length(queue[p]),0);const format=s=>{const n=Math.ceil(s/60);return n>=60?`${Math.floor(n/60)} ч ${n%60} мин`:`${n} мин`;};$('queue-duration').textContent=`Всего ${format(total)} · осталось ${format(left)}${repeat!=='off'?' (без повторов)':''}`;}
   function playTrack(i,{autoplay=true,position=0,record=true}={}) {
     if (i < 0 || i >= queue.length) return;
-    clearTimeout(retryTimer);retryTimer=0;retryAttempts=0;retryPosition=position;wantsPlayback=autoplay;if(record&&index>=0&&index!==i)history.push(index);
+    clearTimeout(retryTimer);retryTimer=0;retryAttempts=0;retryPosition=position;wantsPlayback=autoplay;switchingTrack=autoplay;if(record&&index>=0&&index!==i)history.push(index);
     index = i; const t = queue[i]; window.BrodyagaAnalytics?.track(t); dock.hidden = false; document.body.classList.add('audio-playing');
     remaining.delete(i);pendingSeek=Math.max(0,position);setLoading(autoplay);
     $('title').textContent = t.title; $('meta').textContent = [t.artist, date(t.date)].filter(Boolean).join(' · ');
-    $('queue').textContent = `≡ ${i+1} / ${queue.length}`;videoLink($('video'),t);cover.src=/^[\w-]{11}$/.test(t.videoId)?`https://i.ytimg.com/vi/${t.videoId}/mqdefault.jpg`:'icon-brodyaga-192.png';updateFavorites();renderQueue(); audio.src = base + '/audio/' + encodeURIComponent(t.id); $('error').textContent=''; syncMediaSession();playbackState();if(autoplay)resume();store.set('last',{id:t.id,position});
+    $('queue').textContent = `≡ ${i+1} / ${queue.length}`;videoLink($('video'),t);cover.src=/^[\w-]{11}$/.test(t.videoId)?`https://i.ytimg.com/vi/${t.videoId}/mqdefault.jpg`:'icon-brodyaga-192.png';updateFavorites();renderQueue(); syncMediaSession();if(autoplay&&navigator.mediaSession)navigator.mediaSession.playbackState='playing';audio.src = base + '/audio/' + encodeURIComponent(t.id); $('error').textContent='';if(autoplay)resume();playbackState();store.set('last',{id:t.id,position});
   }
   function next(auto=false) {if(index<0)return;if(auto&&repeat==='one'){audio.currentTime=0;resume();return;}if(shuffle){if(!remaining.size){if(auto&&repeat!=='all')return;remaining=new Set(shuffledIndices());if(queue.length===1)remaining.add(index);}const pool=[...remaining];if(pool.length)playTrack(pool[0]);}else if(index+1<queue.length)playTrack(index+1);else if(!auto||repeat==='all')playTrack(0);}
   function prev() {if(index<0)return;if(audio.currentTime>3)audio.currentTime=0;else if(history.length){if(shuffle)remaining=new Set([index,...remaining]);playTrack(history.pop(),{record:false});}else if(!shuffle&&index>0)playTrack(index-1,{record:false});else audio.currentTime=0;}
   function save(force=false){if(index<0||pendingSeek!==null||(!force&&Date.now()-lastSave<3000))return;lastSave=Date.now();store.set('last',{id:currentId(),position:Math.floor(audio.currentTime||0)});}
   let scrubbing=false;
   function updateTime() { const duration = audio.duration, valid=Number.isFinite(duration)&&duration>0; if(!scrubbing){$('elapsed').textContent=time(audio.currentTime);$('seek').value=valid?audio.currentTime/duration*100:0;}$('duration').textContent=time(duration);$('seek').disabled=!valid;if(valid&&navigator.mediaSession?.setPositionState)try{navigator.mediaSession.setPositionState({duration,position:Math.max(0,Math.min(duration,audio.currentTime)),playbackRate:audio.playbackRate});}catch{} }
-  function playbackState() {icon($('play'),audio.paused?'play':'pause');markCurrent();$('play').setAttribute('aria-label',audio.paused?'Воспроизвести':'Пауза'); if ('mediaSession' in navigator) navigator.mediaSession.playbackState=index<0?'none':audio.paused?'paused':'playing'; }
+  function playbackState() {icon($('play'),audio.paused?'play':'pause');markCurrent();$('play').setAttribute('aria-label',audio.paused?'Воспроизвести':'Пауза'); if ('mediaSession' in navigator) navigator.mediaSession.playbackState=index<0?'none':switchingTrack&&wantsPlayback?'playing':audio.paused||audio.ended?'paused':'playing'; }
   function togglePlayback(){if(retryTimer){clearTimeout(retryTimer);retryTimer=0;wantsPlayback=false;setLoading(false);$('error').textContent='Загрузка приостановлена';return;}audio.paused?resume():audio.pause();}
   $('play').onclick=togglePlayback; $('next').onclick=()=>next(); $('prev').onclick=prev;
   $('shuffle').onclick=()=>setShuffle(!shuffle);
@@ -162,17 +163,17 @@
   document.addEventListener('click',e=>{if(!e.target.closest('a[data-video-player="always"]')||e.button!==0)return;clearTimeout(retryTimer);retryTimer=0;wantsPlayback=false;audio.pause();setLoading(false);},true);
   window.addEventListener('brodyaga:live-open',()=>{clearTimeout(retryTimer);retryTimer=0;wantsPlayback=false;audio.pause();setLoading(false);});
   for(const event of ['timeupdate','durationchange','seeked'])audio.addEventListener(event,updateQueueDuration);
-  for(const name of ['play','pause','ended']) audio.addEventListener(name,playbackState);
+  audio.addEventListener('play',playbackState);
   for(const name of ['timeupdate','durationchange','loadedmetadata']) audio.addEventListener(name,updateTime);
   audio.addEventListener('loadedmetadata',()=>{if(pendingSeek!==null){const value=pendingSeek;pendingSeek=null;if(value>0&&Number.isFinite(audio.duration))audio.currentTime=Math.max(0,Math.min(audio.duration,value));save(true);}});
   audio.addEventListener('timeupdate',()=>save());audio.addEventListener('pause',()=>save(true));audio.addEventListener('seeked',()=>save(true));window.addEventListener('pagehide',()=>save(true));
-  audio.addEventListener('ended',()=>next(true));
+  audio.addEventListener('ended',()=>{next(true);playbackState();});
   function setLoading(value){dock.classList.toggle('is-loading',value);document.body.classList.toggle('audio-buffering',value);}
-  function reloadTrack(){if(index<0)return;pendingSeek=retryPosition;setLoading(true);audio.load();wantsPlayback=true;const id=currentId();audio.play().catch(e=>{if(e.name!=='AbortError'&&currentId()===id&&!retryTimer){setLoading(false);$('error').textContent='Не удалось возобновить загрузку. Нажмите ▶ ещё раз.';}});}
+  function reloadTrack(){if(index<0)return;pendingSeek=retryPosition;setLoading(true);switchingTrack=true;wantsPlayback=true;audio.load();const id=currentId();audio.play().catch(e=>{if(e.name!=='AbortError'&&currentId()===id&&!retryTimer){switchingTrack=false;wantsPlayback=false;playbackState();setLoading(false);$('error').textContent='Не удалось возобновить загрузку. Нажмите ▶ ещё раз.';}});}
   audio.addEventListener('waiting',()=>{if(index>=0&&!audio.paused)setLoading(true);});
-  for(const name of ['playing','canplay'])audio.addEventListener(name,()=>{setLoading(false);if(name==='playing'){retryAttempts=0;wantsPlayback=true;}});
-  audio.addEventListener('pause',()=>{if(!audio.error&&!retryTimer){wantsPlayback=false;setLoading(false);}});
-  audio.addEventListener('error',()=>{if(index<0)return;retryPosition=pendingSeek??audio.currentTime??0;const id=currentId();if(wantsPlayback&&audio.error?.code===2&&retryAttempts<2){const wait=1000*2**retryAttempts++;setLoading(true);$('error').textContent='Связь прервалась. Повторяем загрузку…';retryTimer=setTimeout(()=>{retryTimer=0;if(currentId()===id&&wantsPlayback)reloadTrack();},wait);}else{setLoading(false);$('error').textContent='Аудиозапись недоступна. Нажмите ▶ для повторной попытки.';}});
+  for(const name of ['playing','canplay'])audio.addEventListener(name,()=>{setLoading(false);if(name==='playing'){retryAttempts=0;switchingTrack=false;wantsPlayback=true;playbackState();}});
+  audio.addEventListener('pause',()=>{if(!audio.paused)return;if(!audio.error&&!retryTimer){switchingTrack=false;wantsPlayback=false;setLoading(false);}playbackState();});
+  audio.addEventListener('error',()=>{if(index<0)return;retryPosition=pendingSeek??audio.currentTime??0;const id=currentId();if(wantsPlayback&&audio.error?.code===2&&retryAttempts<2){const wait=1000*2**retryAttempts++;setLoading(true);$('error').textContent='Связь прервалась. Повторяем загрузку…';retryTimer=setTimeout(()=>{retryTimer=0;if(currentId()===id&&wantsPlayback)reloadTrack();},wait);}else{switchingTrack=false;wantsPlayback=false;playbackState();setLoading(false);$('error').textContent='Аудиозапись недоступна. Нажмите ▶ для повторной попытки.';}});
   $('search').addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(render,250);}); $('date').onchange=render; $('sort').onchange=render;
   $('more').onclick=appendPage;
   const header=document.querySelector('.top[data-page]');if(header&&typeof ResizeObserver==='function'){const measure=()=>document.documentElement.style.setProperty('--audio-header-height',`${header.offsetHeight}px`);measure();new ResizeObserver(measure).observe(header);}
@@ -182,11 +183,13 @@
   $('favorites').onclick=()=>{$('favorites').setAttribute('aria-pressed',String($('favorites').getAttribute('aria-pressed')!=='true'));render();};
   $('retry').onclick=load;
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!versionsPanel.open&&!document.querySelector('#video-modal[open]')){if(!$('queue-list').hidden){showQueue(false);$('queue').focus();return;}if(playerExpanded){setPlayerExpanded(false);return;}}if(index<0||e.ctrlKey||e.altKey||e.metaKey||e.target.closest?.('input,select,textarea,button,a,[contenteditable]'))return;if(e.code==='KeyL'){e.preventDefault();toggleFavorite(currentId());}else if(e.code==='Space'){e.preventDefault();audio.paused?resume():audio.pause();}else if(Number.isFinite(audio.duration)&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){e.preventDefault();audio.currentTime=Math.max(0,Math.min(audio.duration,audio.currentTime+(e.key==='ArrowRight'?5:-5)));}});
+  let mediaMetadataId=null;
   function syncMediaSession() {
     const session=navigator.mediaSession,t=queue[index];
     if(!session||!t)return;
-    if(typeof MediaMetadata !== 'undefined')try {
+    if(mediaMetadataId!==t.id&&typeof MediaMetadata !== 'undefined')try {
       session.metadata=new MediaMetadata({title:t.title,artist:'Ника Моисеева',album:[t.artist,date(t.date)].filter(Boolean).join(' · '),artwork:[{src:new URL('icon-brodyaga-512.png',location.href).href,sizes:'512x512',type:'image/png'}]});
+      mediaMetadataId=t.id;
     }catch(error){console.warn('Media metadata:',error);}
     for(const [action,handler] of Object.entries({play:resume,pause:()=>audio.pause(),previoustrack:()=>prev(),nexttrack:()=>next(),seekto:d=>{if(Number.isFinite(audio.duration)&&Number.isFinite(d.seekTime))audio.currentTime=Math.max(0,Math.min(audio.duration,d.seekTime));}})) {
       try {session.setActionHandler(action,handler);}catch(error){console.warn('Media action:',action,error);}
