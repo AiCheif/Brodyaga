@@ -4,14 +4,14 @@ body.tg-app.is-tg {
   background: #15080a !important;
   color: #f6ecec !important;
   margin: 0;
-  padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+  padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px));
 }
 
 body.tg-app [hidden] {
   display: none !important;
 }
 
-/* Убираем внешние отступы и рамку панели внутри Telegram */
+/* Убираем внешние отступы и задаём ровный фон панели на всю высоту списка */
 body.tg-app .wrap,
 body.tg-app .brodyaga-page {
   padding: 0 !important;
@@ -21,6 +21,7 @@ body.tg-app .brodyaga-page {
 }
 
 body.tg-app .brodyaga-panel {
+  background: #1c0c0f !important;
   border-radius: 0 !important;
   border: 0 !important;
   margin: 0 !important;
@@ -28,7 +29,15 @@ body.tg-app .brodyaga-panel {
   min-height: 100vh;
 }
 
-/* Делаем верхнюю панель фильтров компактнее, чтобы помещалось больше песен */
+/* Отключаем sticky у поиска, чтобы он не наезжал на песни при прокрутке */
+body.tg-app .audio-controls,
+body.tg-app #audio-search {
+  position: static !important;
+  top: auto !important;
+  z-index: auto !important;
+}
+
+/* Компактная верхняя панель фильтров */
 body.tg-app .audio-tabs {
   margin-bottom: 8px !important;
 }
@@ -46,7 +55,7 @@ body.tg-app #audio-fav-toggle {
   min-height: 40px !important;
 }
 
-/* Фикс выпадающих списков: убираем вылезающую обводку и отодвигаем стрелку от края */
+/* Выпадающие списки: нормальный отступ стрелки и ровная обводка при фокусе */
 body.tg-app .audio-controls select,
 body.tg-app select {
   padding-left: 12px !important;
@@ -79,9 +88,21 @@ body.tg-app #audio-status {
   font-size: 0.85rem;
 }
 
-/* Карточка песни: убираем пустой левый отступ и сжимаем высоту */
+/* Карточки песен и эфиров: чёткая рамка и фон до самого конца списка */
 body.tg-app .audio-list {
-  gap: 6px !important;
+  gap: 7px !important;
+}
+
+body.tg-app .audio-track-row,
+body.tg-app .audio-stream-card {
+  background: rgba(255, 255, 255, 0.045) !important;
+  border: 1px solid rgba(242, 201, 109, 0.18) !important;
+  border-radius: 12px !important;
+}
+
+body.tg-app .audio-track-row.is-playing {
+  border-color: rgba(242, 201, 109, 0.65) !important;
+  background: rgba(242, 201, 109, 0.08) !important;
 }
 
 body.tg-app .audio-track-row {
@@ -191,8 +212,8 @@ body.tg-app .audio-dock {
   width: 100%;
   padding: 12px 14px;
   border-radius: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(242, 201, 109, 0.18);
+  background: rgba(255, 255, 255, 0.045);
   color: #f6ecec;
   text-align: left;
   font: inherit;
@@ -222,7 +243,7 @@ body.tg-app .audio-dock {
   opacity: 0.72;
 }
 
-/* Ровная сетка кнопок внутри плейлиста (3-й скриншот) */
+/* Сетка кнопок внутри плейлиста */
 .tg-pl-actions {
   display: grid;
   grid-template-columns: 1fr auto auto;
