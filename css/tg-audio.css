@@ -4,14 +4,14 @@ body.tg-app.is-tg {
   background: #15080a !important;
   color: #f6ecec !important;
   margin: 0;
-  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px));
 }
 
 body.tg-app [hidden] {
   display: none !important;
 }
 
-/* Убираем белые поля и рамки вокруг панели внутри окна Telegram */
+/* Убираем внешние отступы и рамку панели внутри Telegram */
 body.tg-app .wrap,
 body.tg-app .brodyaga-page {
   padding: 0 !important;
@@ -24,10 +24,88 @@ body.tg-app .brodyaga-panel {
   border-radius: 0 !important;
   border: 0 !important;
   margin: 0 !important;
+  padding: 10px 12px !important;
   min-height: 100vh;
 }
 
-/* Светлый цвет названий песен, дат эфиров и заголовков в плеере и диалогах */
+/* Делаем верхнюю панель фильтров компактнее, чтобы помещалось больше песен */
+body.tg-app .audio-tabs {
+  margin-bottom: 8px !important;
+}
+
+body.tg-app .audio-controls {
+  gap: 6px !important;
+  margin-bottom: 8px !important;
+}
+
+body.tg-app #audio-search,
+body.tg-app .audio-controls select,
+body.tg-app #audio-fav-toggle {
+  padding-top: 9px !important;
+  padding-bottom: 9px !important;
+  min-height: 40px !important;
+}
+
+/* Фикс выпадающих списков: убираем вылезающую обводку и отодвигаем стрелку от края */
+body.tg-app .audio-controls select,
+body.tg-app select {
+  padding-left: 12px !important;
+  padding-right: 34px !important;
+  background-position: right 12px center !important;
+  outline: none !important;
+}
+
+body.tg-app .audio-controls select:focus,
+body.tg-app .audio-controls select:focus-visible,
+body.tg-app #audio-search:focus,
+body.tg-app #audio-search:focus-visible {
+  outline: none !important;
+  border-color: rgba(242, 201, 109, 0.75) !important;
+  box-shadow: 0 0 0 2px rgba(242, 201, 109, 0.2) !important;
+}
+
+body.tg-app .audio-actions {
+  margin-bottom: 8px !important;
+}
+
+body.tg-app #audio-play-all,
+body.tg-app #audio-shuffle-all {
+  padding-top: 10px !important;
+  padding-bottom: 10px !important;
+}
+
+body.tg-app #audio-status {
+  margin: 4px 0 8px !important;
+  font-size: 0.85rem;
+}
+
+/* Карточка песни: убираем пустой левый отступ и сжимаем высоту */
+body.tg-app .audio-list {
+  gap: 6px !important;
+}
+
+body.tg-app .audio-track-row {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 8px 10px !important;
+  min-height: 0 !important;
+}
+
+body.tg-app .audio-track-play {
+  flex: 0 0 34px !important;
+  width: 34px !important;
+  height: 34px !important;
+  margin: 0 !important;
+}
+
+body.tg-app .audio-track-info {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
 body.tg-app .audio-track-info strong,
 body.tg-app .audio-stream-info strong,
 body.tg-app #audio-title,
@@ -37,11 +115,45 @@ body.tg-app dialog h2 {
   color: #f6ecec !important;
 }
 
+body.tg-app .audio-track-info strong {
+  display: block;
+  font-size: 0.96rem !important;
+  line-height: 1.25 !important;
+  margin: 0 0 2px !important;
+}
+
+body.tg-app .audio-track-info small {
+  display: block;
+  font-size: 0.8rem !important;
+  line-height: 1.25 !important;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+body.tg-app .audio-versions-btn {
+  margin-top: 3px !important;
+  padding: 1px 0 !important;
+  font-size: 0.78rem !important;
+}
+
+body.tg-app .audio-fav-btn,
+body.tg-app .audio-more-btn,
+body.tg-app .tg-send-btn {
+  flex: 0 0 auto !important;
+  width: 32px !important;
+  height: 32px !important;
+  padding: 0 !important;
+  display: grid !important;
+  place-items: center !important;
+}
+
+/* Нижний мини-плеер */
 body.tg-app .audio-dock {
-  left: 0;
-  right: 0;
-  border-bottom-left-radius: 0;
-  border-bottom-right-radius: 0;
+  left: 0 !important;
+  right: 0 !important;
+  border-bottom-left-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
 }
 
 /* Плейлисты */
@@ -77,7 +189,7 @@ body.tg-app .audio-dock {
   align-items: center;
   gap: 12px;
   width: 100%;
-  padding: 14px 16px;
+  padding: 12px 14px;
   border-radius: 12px;
   border: 1px solid rgba(255, 255, 255, 0.12);
   background: rgba(255, 255, 255, 0.05);
@@ -97,7 +209,7 @@ body.tg-app .audio-dock {
 }
 
 .tg-playlist-head {
-  margin: 12px 0 16px;
+  margin: 10px 0 14px;
 }
 
 .tg-playlist-head h2 {
@@ -110,11 +222,35 @@ body.tg-app .audio-dock {
   opacity: 0.72;
 }
 
+/* Ровная сетка кнопок внутри плейлиста (3-й скриншот) */
 .tg-pl-actions {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
   gap: 8px;
   margin-top: 10px;
+}
+
+.tg-pl-actions #tg-pl-play {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.tg-pl-actions #tg-pl-shuffle {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 44px;
+}
+
+.tg-pl-actions #tg-pl-delete {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.tg-pl-actions #tg-pl-send {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  width: 100%;
+  justify-content: center;
 }
 
 /* Диалог выбора плейлиста */
@@ -132,4 +268,13 @@ body.tg-app .audio-dock {
   padding: 10px 12px;
   border-radius: 8px;
   border: 1px solid rgba(255, 255, 255, 0.14);
-  background:
+  background: rgba(255, 255, 255, 0.06);
+  color: #f6ecec;
+  font: inherit;
+  cursor: pointer;
+}
+
+.tg-empty {
+  opacity: 0.7;
+  padding: 16px 0;
+}
