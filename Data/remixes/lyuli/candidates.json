@@ -1,10 +1,32 @@
 {
-  "updatedAt": "2026-12-06T05:44:06.3015780Z",
+  "updatedAt": "2026-12-06T08:44:14.1164296Z",
   "projectId": "lyuli",
   "matchTerms": [
     "Люли"
   ],
   "candidates": [
+    {
+      "id": "EQgbaA267Sw",
+      "url": "https://www.youtube.com/shorts/EQgbaA267Sw",
+      "title": "#никамоисеева #twitch #крылатыекачели @nikamoiseeva  «Крылатые качели»",
+      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
+      "channelTitle": "MSK239",
+      "publishedAt": "2026-12-06T07:43:14Z",
+      "durationSeconds": 61.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "eVwRvCw_aR4",
+      "url": "https://www.youtube.com/shorts/eVwRvCw_aR4",
+      "title": "#никамоисеева #twitch «Малиновка» @nikamoiseeva",
+      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
+      "channelTitle": "MSK239",
+      "publishedAt": "2026-12-06T07:15:43Z",
+      "durationSeconds": 56.0,
+      "evidence": null,
+      "status": "review"
+    },
     {
       "id": "dubAc7kQW7I",
       "url": "https://www.youtube.com/shorts/dubAc7kQW7I",
