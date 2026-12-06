@@ -9,8 +9,9 @@
     tg.ready();
     tg.expand();
     tg.disableVerticalSwipes?.();
+    tg.setHeaderColor?.('#15080a');
+    tg.setBackgroundColor?.('#15080a');
   }
-
   const haptic = (type = 'light') => tg?.HapticFeedback?.impactOccurred(type);
 
   // Хранилище: Telegram CloudStorage (с откатом на localStorage для браузера)
@@ -114,8 +115,8 @@
   }
 
   tabPlaylists.onclick = () => showPlaylistsTab(true);
-  tabSongs.addEventListener('click', () => { if (!playlistsView.hidden) showPlaylistsTab(false); }, true);
-  tabStreams.addEventListener('click', () => { if (!playlistsView.hidden) showPlaylistsTab(false); }, true);
+  tabSongs.addEventListener('click', () => showPlaylistsTab(false), true);
+tabStreams.addEventListener('click', () => showPlaylistsTab(false), true);
 
   function renderPlaylists() {
     if (activePlId) { renderPlaylistDetail(); return; }
