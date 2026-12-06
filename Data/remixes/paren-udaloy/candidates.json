@@ -4,50 +4,5 @@
   "matchTerms": [
     "Парень удалой"
   ],
-  "candidates": [
-    {
-      "id": "EQgbaA267Sw",
-      "url": "https://www.youtube.com/shorts/EQgbaA267Sw",
-      "title": "#никамоисеева #twitch #крылатыекачели @nikamoiseeva  «Крылатые качели»",
-      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
-      "channelTitle": "MSK239",
-      "publishedAt": "2026-12-06T07:43:14Z",
-      "durationSeconds": 61.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "eVwRvCw_aR4",
-      "url": "https://www.youtube.com/shorts/eVwRvCw_aR4",
-      "title": "#никамоисеева #twitch «Малиновка» @nikamoiseeva",
-      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
-      "channelTitle": "MSK239",
-      "publishedAt": "2026-12-06T07:15:43Z",
-      "durationSeconds": 56.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "dubAc7kQW7I",
-      "url": "https://www.youtube.com/shorts/dubAc7kQW7I",
-      "title": "@gellertlera#сменяхватит#сниппет#авторскаяпесня#лерагеллерт#singer#музыка#панда#врек#втоп#хит#ok",
-      "channelId": "UCTwqpmDkCM5H90coD9_bMOQ",
-      "channelTitle": "Галчонок из Балашихи",
-      "publishedAt": "2026-12-05T23:37:54Z",
-      "durationSeconds": 26.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "Qc3UCdH7a2s",
-      "url": "https://www.youtube.com/shorts/Qc3UCdH7a2s",
-      "title": "@Risha_Kuznetsova#хочешь#сниппет#авторскаяпесня#аринакузнецова#ариша#singer#музыка#dance#врек#ok",
-      "channelId": "UCTwqpmDkCM5H90coD9_bMOQ",
-      "channelTitle": "Галчонок из Балашихи",
-      "publishedAt": "2026-12-05T22:18:47Z",
-      "durationSeconds": 24.0,
-      "evidence": null,
-      "status": "review"
-    }
-  ]
+  "candidates": []
 }
