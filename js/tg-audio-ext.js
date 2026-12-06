@@ -3,6 +3,7 @@
   const tg = window.Telegram?.WebApp;
   const cloud = tg?.CloudStorage;
   const api = () => window.ClubnikaAudio;
+  const event = (name, params) => window.BrodyagaAnalytics?.event(name, params);
 
   if (tg) {
     document.body.classList.add('is-tg');
@@ -61,6 +62,7 @@
       this.tracks.set(id, []);
       await kv.set('pl_index', JSON.stringify(this.index));
       await kv.set('pl_' + id, '[]');
+      event('tg_playlist_create');
       return id;
     },
     async remove(id) {
@@ -68,6 +70,7 @@
       this.tracks.delete(id);
       await kv.set('pl_index', JSON.stringify(this.index));
       await kv.remove('pl_' + id);
+      event('tg_playlist_delete');
     },
     async toggle(plId, trackId) {
       const cur = this.tracks.get(plId) || [];
@@ -77,6 +80,7 @@
       if (json.length > 4000) throw new Error('Лимит треков в плейлисте (~450)');
       this.tracks.set(plId, next);
       await kv.set('pl_' + plId, json);
+      event(has ? 'tg_playlist_track_remove' : 'tg_playlist_track_add', {track_id: trackId});
       return !has;
     }
   };
@@ -114,7 +118,7 @@
     syncBackButton();
   }
 
-  tabPlaylists.onclick = () => showPlaylistsTab(true);
+  tabPlaylists.onclick = () => { event('audio_mode', {mode: 'playlists'}); showPlaylistsTab(true); };
   tabSongs.addEventListener('click', () => showPlaylistsTab(false), true);
   tabStreams.addEventListener('click', () => showPlaylistsTab(false), true);
 
@@ -172,6 +176,7 @@
       row.addEventListener('click', e => {
         if (e.target.closest('button:not(.audio-row-play):not(.audio-track-play),a')) return;
         e.stopImmediatePropagation();
+        event('tg_playlist_play', {track_count: list.length, shuffle: 0});
         api().playList(list, false, idx);
       }, true);
       box.append(row);
@@ -181,11 +186,13 @@
   $id('tg-pl-back').onclick = () => { activePlId = null; renderPlaylists(); syncBackButton(); };
   $id('tg-pl-play').onclick = () => {
     const list = resolveTracks(store.tracks.get(activePlId) || []);
+    event('tg_playlist_play', {track_count: list.length, shuffle: 0});
     haptic('medium');
     api().playList(list, false, 0);
   };
   $id('tg-pl-shuffle').onclick = () => {
     const list = resolveTracks(store.tracks.get(activePlId) || []);
+    event('tg_playlist_play', {track_count: list.length, shuffle: 1});
     haptic('medium');
     api().playList(list, true, 0);
   };
@@ -269,6 +276,7 @@
       return;
     }
     api().notify(ids.length > 1 ? `Отправляем ${ids.length} трек(ов) в чат…` : 'Отправляем трек в чат…');
+    event('tg_send_attempt', {track_count: ids.length});
     try {
       const res = await fetch(api().base + '/send-to-chat', {
         method: 'POST',
@@ -279,6 +287,7 @@
       try { data = await res.json(); } catch {}
 
       if (!res.ok || !data.ok) {
+        event('tg_send_error', {track_count: ids.length});
         if (data.code === 'BOT_BLOCKED') {
           const botUser = tg?.initDataUnsafe?.receiver?.username || 'ClubnikaAudioBot';
           api().notify('Сначала нажмите /start в чате с ботом');
@@ -294,8 +303,10 @@
       }
 
       haptic('medium');
+      event('tg_send_success', {track_count: ids.length, sent_count: Number(data.sent) || 0});
       api().notify(`Отправлено в чат с ботом: ${data.sent}`);
     } catch {
+      event('tg_send_error', {track_count: ids.length});
       api().notify('Ошибка сети при отправке в чат');
     }
   }

@@ -1,7 +1,9 @@
 (() => {
   'use strict';
   const id = 'G-BCEL40JP3T';
-  const key = 'brodyaga-site-analytics-consent-v1';
+  const telegram = document.body.classList.contains('tg-app');
+  const key = telegram ? 'brodyaga-tg-analytics-consent-v1' : 'brodyaga-site-analytics-consent-v1';
+  const context = telegram ? {app_surface: 'telegram', page_location: location.origin + location.pathname, page_referrer: ''} : {app_surface: 'web'};
   const local = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
   const debug = local && new URLSearchParams(location.search).get('analyticsDebug') === '1';
   const supported = !local || debug;
@@ -10,7 +12,7 @@
   const audio = document.getElementById('audio-element');
   let enabled = false, initialized = false, track = null, started = false, listened = 0, previousTime = null;
   function send(name, params = {}) {
-    if (enabled) window.gtag('event', name, { ...params, ...(debug ? {debug_mode: true} : {}) });
+    if (enabled) window.gtag('event', name, { ...params, ...context, ...(debug ? {debug_mode: true} : {}) });
   }
   function metadata() {
     return track ? {track_id: track.id, song_title: track.title, song_artist: track.artist, stream_date: track.date} : {};
@@ -34,11 +36,12 @@
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag('js', new Date());
-    window.gtag('config', id, {allow_google_signals: false, allow_ad_personalization_signals: false, ...(debug ? {debug_mode: true} : {})});
+    window.gtag('config', id, {allow_google_signals: false, allow_ad_personalization_signals: false, ...context, ...(debug ? {debug_mode: true} : {})});
     const script = document.createElement('script');
     script.async = true;
     script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
     document.head.append(script);
+    if (telegram) send('tg_app_open');
     if (matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) send('pwa_open');
   }
   function choice(value) {
@@ -56,7 +59,7 @@
     let saved;
     try {
       saved = localStorage.getItem(key);
-      if(saved!=='yes'&&saved!=='no'){
+      if(!telegram&&saved!=='yes'&&saved!=='no'){
         const audioChoice=localStorage.getItem('brodyaga-analytics-consent'),remixChoice=localStorage.getItem('brodyaga-remix-analytics-consent');
         // Never extend a consent given to just one page to the other page.
         saved=audioChoice==='no'||remixChoice==='no'?'no':audioChoice==='yes'&&remixChoice==='yes'?'yes':null;
@@ -90,6 +93,7 @@
   audio?.addEventListener('pause', flush);
   audio?.addEventListener('ended', () => { flush(); if (track) send('audio_complete', metadata()); });
   window.addEventListener('pagehide', flush);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) flush(); });
   window.addEventListener('appinstalled', () => send('pwa_install'));
   document.getElementById('app-install')?.addEventListener('click', () => send('pwa_install_click'));
   document.getElementById('theme-picker')?.addEventListener('change', event => send('theme_change', {theme: event.target.value}));
