@@ -24,6 +24,7 @@
     {
       "id": "lyuli",
       "title": "Люли",
+      "hiddenInInterface": true,
       "sources": "Data/remixes/lyuli/sources.json",
       "ranking": "Data/remixes/lyuli/ranking.json",
       "history": "Data/remixes/lyuli/history.json",

@@ -8,7 +8,7 @@
   };
   async function refresh() {
     const {projects} = await get('./Data/remixes/projects.json');
-    const reports = await Promise.all(projects.filter(p => !p.hidden).map(async p => {
+    const reports = await Promise.all(projects.filter(p => !p.hidden && !p.hiddenInInterface).map(async p => {
       try { return {project: p, report: await get(`./Data/remixes/${p.id}/candidates.json`)}; }
       catch { return null; }
     }));
