@@ -11,6 +11,12 @@ body.tg-app [hidden] {
   display: none !important;
 }
 
+/* Sharing is unavailable in the Telegram player. */
+body.tg-app #audio-share,
+body.tg-app #audio-menu-share {
+  display: none !important;
+}
+
 /* Убираем внешние отступы и задаём ровный фон панели на всю высоту списка */
 body.tg-app .wrap,
 body.tg-app .brodyaga-page {

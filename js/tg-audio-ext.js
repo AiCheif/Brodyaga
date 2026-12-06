@@ -288,6 +288,14 @@
 
       if (!res.ok || !data.ok) {
         event('tg_send_error', {track_count: ids.length});
+        if (res.status === 401) {
+          api().notify('Не удалось подтвердить сессию Telegram. Закройте и заново откройте плеер из чата бота.');
+          return;
+        }
+        if (data.sent > 0) {
+          api().notify(`Отправлено ${data.sent} из ${ids.length}. Остальные треки отправьте отдельно.`);
+          return;
+        }
         if (data.code === 'BOT_BLOCKED') {
           const botUser = tg?.initDataUnsafe?.receiver?.username || 'ClubnikaAudioBot';
           api().notify('Сначала нажмите /start в чате с ботом');
@@ -303,6 +311,11 @@
       }
 
       haptic('medium');
+      if (Number(data.sent) < ids.length) {
+        event('tg_send_error', {track_count: ids.length, sent_count: Number(data.sent) || 0});
+        api().notify(`Отправлено ${data.sent} из ${ids.length}. Остальные треки отправьте отдельно.`);
+        return;
+      }
       event('tg_send_success', {track_count: ids.length, sent_count: Number(data.sent) || 0});
       api().notify(`Отправлено в чат с ботом: ${data.sent}`);
     } catch {

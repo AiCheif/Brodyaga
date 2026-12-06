@@ -6,6 +6,15 @@
     {
       "id": "new-song",
       "title": "Окаянная",
+      "social": {
+        "track": "Data/social/tracks/new-song.json",
+        "history": "Data/social/history/new-song.json",
+        "mediaBase": "img/social/",
+        "sounds": [
+          { "id": "7713177296463203080", "title": "Сниппет от 28 ноября", "url": "https://www.tiktok.com/@nika.moiseeva/video/7713177255169641748" },
+          { "id": "7714746621170436872", "title": "Сниппет от 2 декабря", "url": "https://www.tiktok.com/@nika.moiseeva/video/7714746589788654868" }
+        ]
+      },
       "sources": "Data/remixes/new-song/sources.json",
       "ranking": "Data/remixes/new-song/ranking.json",
       "history": "Data/remixes/new-song/history.json",

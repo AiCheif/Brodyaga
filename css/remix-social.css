@@ -1,0 +1,22 @@
+.rank-platforms{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 1rem}
+.rank-platforms[hidden],#rank-social[hidden]{display:none}
+.rank-platforms a[aria-current=page]{background:var(--accent,#b73550);color:#fff;border-color:transparent}
+.rank-social-active :is(.rank-data-status,.rank-stats,.rank-metric-help,#rank-mode-start,#rank-mode-start + .rank-mode,#remix-candidate-panel,#rank-create){display:none!important}
+.social-platform-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:.75rem}
+.social-platform-card,.social-video,.social-author{border:1px solid var(--border,rgba(160,130,130,.4));border-radius:12px;padding:1rem}
+.social-platform-card{display:flex;flex-direction:column;gap:.35rem}
+.social-platform-card h3,.social-platform-card p,.social-video p{margin:0}
+.social-big{font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.15}
+.social-note,.social-platform-card small,.social-video small{opacity:.8}
+.social-warning{color:#e6a14e}
+.social-body{margin-block:1rem;min-width:0;overflow-wrap:anywhere;overflow-x:auto}
+.social-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.social-actions input,.social-actions select{max-width:100%;min-width:0;padding:.5rem;border-radius:8px;font:inherit;background:var(--card,#241417);color:inherit;border:1px solid var(--border,#76515a)}
+.social-video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:.7rem;margin-block:.6rem}
+.social-video{display:flex;gap:.8rem;min-width:0}
+.social-video img{width:84px;height:120px;object-fit:cover;border-radius:7px;flex-shrink:0}
+.social-video-info{display:flex;flex-direction:column;gap:.4rem;min-width:0;flex:1}
+.social-video-info strong{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.social-author{margin-block:.5rem}.social-author summary{cursor:pointer}.social-author[open] summary{margin-bottom:.75rem}
+.social-table{width:100%;border-collapse:collapse;font-size:.9rem}.social-table td,.social-table th{text-align:left;padding:.6rem .4rem;border-bottom:1px solid var(--border,rgba(160,130,130,.4))}
+.social-table-wrap{overflow-x:auto;margin-bottom:1rem}.social-table-wrap .social-table{min-width:380px}.social-table th:not(:first-child),.social-table td:not(:first-child){text-align:right}.social-table th a{white-space:normal}

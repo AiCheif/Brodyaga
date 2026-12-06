@@ -1,0 +1,66 @@
+{
+  "updatedAt": "2026-12-06T16:11:28.915Z",
+  "tracks": [
+    {
+      "id": "new-song",
+      "title": "Окаянная",
+      "updatedAt": "2026-12-06T16:11:28.901Z",
+      "sources": {
+        "tiktok": {
+          "soundId": "7714746621170436872,7713177296463203080",
+          "lastSuccessDate": "2026-12-06",
+          "lastSuccessAt": "2026-12-06T16:11:28.901Z",
+          "lastAttemptAt": "2026-12-06T16:11:28.901Z",
+          "lastRunStatus": "ok",
+          "soundTotalCount": null,
+          "lastBatchCount": 134
+        },
+        "instagram": {
+          "soundId": "29175077342186908",
+          "lastSuccessDate": "2026-12-06",
+          "lastSuccessAt": "2026-12-06T15:55:09.347Z",
+          "lastAttemptAt": "2026-12-06T15:55:09.347Z",
+          "lastRunStatus": "ok",
+          "soundTotalCount": null,
+          "lastBatchCount": 50
+        }
+      },
+      "latest": {
+        "date": "2026-12-06",
+        "tiktok": {
+          "videos": 134,
+          "activeVideos": 134,
+          "newVideos": 134,
+          "views": 40984,
+          "likes": 2680,
+          "comments": 332,
+          "ugcVideos": 132,
+          "ugcViews": 34307,
+          "ugcLikes": 1936
+        },
+        "instagram": {
+          "videos": 50,
+          "activeVideos": 50,
+          "newVideos": 36,
+          "views": 10040,
+          "likes": 384,
+          "comments": 112,
+          "ugcVideos": 49,
+          "ugcViews": 1722,
+          "ugcLikes": 136
+        },
+        "combined": {
+          "videos": 184,
+          "activeVideos": 184,
+          "newVideos": 170,
+          "views": 51024,
+          "likes": 3064,
+          "comments": 444,
+          "ugcVideos": 181,
+          "ugcViews": 36029,
+          "ugcLikes": 2072
+        }
+      }
+    }
+  ]
+}

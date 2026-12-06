@@ -1,0 +1,16 @@
+{
+  "limits": { "maxVideosPerPlatformPerRun": 500, "defaultMaxPerSound": 150 },
+  "media": { "downloadCovers": true, "downloadAvatars": true },
+  "actors": { "tiktok": "clockworks/tiktok-scraper", "instagram": "yugenox/instagram-reel-scraper" },
+  "tracks": [
+    {
+      "id": "new-song",
+      "title": "Окаянная",
+      "enabled": true,
+      "intervalDays": 1,
+      "originalAuthors": { "tiktok": "nika.moiseeva", "instagram": "nikamoiseeva" },
+      "tiktok": { "sound": ["7714746621170436872", "7713177296463203080"], "maxVideos": 150, "extraVideoUrls": [] },
+      "instagram": { "enabled": false, "sound": "29175077342186908", "maxVideos": 150 }
+    }
+  ]
+}

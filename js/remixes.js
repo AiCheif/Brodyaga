@@ -239,6 +239,13 @@
         if(item.coverVideoId){const img=el('img');img.src=`https://i.ytimg.com/vi/${encodeURIComponent(item.coverVideoId)}/hqdefault.jpg`;img.alt='';img.addEventListener('error',()=>img.remove());cover.replaceChildren(img);}
         const copy=el('span');copy.append(el('strong','',item.title),el('small','',item.categories?'Переводы, каверы и другие Shorts':item.shortsVideoId?'Ролики зрителей':'Готовится к запуску'));card.append(cover,copy);$('rank-projects').append(card);
       }
+      if(project.social){
+        const platform=window.RemixSocial.setup(project);
+        if(platform!=='youtube'){
+          await window.RemixSocial.render(project,platform);
+          return;
+        }
+      }
       if(project.shortsVideoId){$('rank-create').href=videoURL(project.shortsVideoId);$('rank-create').hidden=false;}
       const response=await fetch(`./${project.ranking}`,{cache:'no-cache'});if(!response.ok)throw new Error('ranking');
       const data=await response.json();const videos=data.videos||[],byId=new Map(videos.map(v=>[v.id,v]));
