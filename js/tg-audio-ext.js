@@ -336,11 +336,31 @@
   };
 
   // Нативная кнопка «Назад» в шапке Telegram
-  function syncBackButton() {
-    if (!tg?.BackButton) return;
-    const needBack = !!topDialog() || (!$id('audio-queue-list').hidden) ||
+  const backMarker = 'brodyagaAudioOverlay';
+  let removingBackMarker = false;
+  function needsBack() {
+    return !!topDialog() || (!$id('audio-queue-list').hidden) ||
       $id('audio-dock').classList.contains('is-expanded') || (!playlistsView.hidden && !!activePlId);
-    needBack ? tg.BackButton.show() : tg.BackButton.hide();
+  }
+
+  function syncBackButton() {
+    const needBack = needsBack();
+    if (tg?.BackButton) needBack ? tg.BackButton.show() : tg.BackButton.hide();
+
+    // Some Android WebViews route an OS back gesture through browser history.
+    // Keep exactly one same-page entry while an overlay is open.
+    if (!removingBackMarker) {
+      if (needBack && !window.history.state?.[backMarker]) {
+        window.history.pushState({ ...window.history.state, [backMarker]: true }, '');
+      } else if (!needBack && window.history.state?.[backMarker]) {
+        removingBackMarker = true;
+        window.history.back();
+      }
+    }
+
+    // If the host intercepts the gesture altogether, prevent accidental app exit.
+    if (needBack) tg?.enableClosingConfirmation?.();
+    else tg?.disableClosingConfirmation?.();
   }
 
   const dialogs = [picker, $id('audio-track-menu'), $id('audio-versions-panel')];
@@ -358,6 +378,16 @@
     }
     syncBackButton();
   }
+
+  window.addEventListener('popstate', () => {
+    if (removingBackMarker) {
+      removingBackMarker = false;
+      syncBackButton();
+      return;
+    }
+    if (!window.history.state?.[backMarker] && needsBack()) goBack();
+    else syncBackButton();
+  });
 
   // Keep the native Telegram Back button in sync with all modal entry points.
   const backObserver = new MutationObserver(syncBackButton);
