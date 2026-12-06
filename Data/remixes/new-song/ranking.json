@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "song": "Окаянная",
-  "updatedAt": "2026-12-06T10:42:45.2859684Z",
+  "updatedAt": "2026-12-06T11:42:44.6938337Z",
   "collectionMode": "discovery",
-  "lastDiscoveryAt": "2026-12-06T10:42:45.2859684Z",
+  "lastDiscoveryAt": "2026-12-06T11:42:44.6938337Z",
   "sourceVideoIds": [
     "4_LbOZCFSVM"
   ],
@@ -265,15 +265,15 @@
   "stats": {
     "inputEntries": 13,
     "sourceUniqueVideos": 13,
-    "previouslyKnownVideos": 226,
-    "channelMatches": 1,
+    "previouslyKnownVideos": 227,
+    "channelMatches": 0,
     "uniqueInputVideos": 211,
     "unavailableVideos": 0,
     "excludedArtistVideos": 0,
     "excludedChannelVideos": 10,
     "videoCount": 211,
     "authorCount": 18,
-    "views": 105595,
+    "views": 105686,
     "viewsKnownCount": 211
   },
   "unavailableVideoIds": [],
@@ -284,7 +284,7 @@
       "url": "https://www.youtube.com/channel/UCuaQlv1Zv9iXaKcp1VBH7Bg",
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_nrD6xtozGaOg0PImEQ864qPbgdF-mm20fqOoQ1rpAKCCAr=s88-c-k-c0x00ffffff-no-rj",
       "videoCount": 23,
-      "views": 15111,
+      "views": 15117,
       "viewsKnownCount": 23,
       "likes": 212,
       "likesKnownCount": 23,
@@ -396,9 +396,9 @@
       "url": "https://www.youtube.com/channel/UC-LO8VPdb2ZCENweVguDDHA",
       "avatar": "https://yt3.ggpht.com/nrHszFBeGf-FaF_B-vNtva60AHyheYxcX2KsjxHZk09YwkHeQDWBcGYmBmsu5BdXqkQy3ReV5w=s88-c-k-c0x00ffffff-no-rj",
       "videoCount": 20,
-      "views": 9158,
+      "views": 9177,
       "viewsKnownCount": 20,
-      "likes": 296,
+      "likes": 300,
       "likesKnownCount": 20,
       "bestVideoId": "K5YG1kjUVu0",
       "videoIds": [
@@ -431,9 +431,9 @@
       "url": "https://www.youtube.com/channel/UC0MstVtiKbM1bt4BnOG5Hnw",
       "avatar": "https://yt3.ggpht.com/43m7VDRA4VC1qrDuC99KDMiO49ioBWeQHUYm8FFuj4-3QnQem_oICbsNHUvsfyniDPzu1LMt4Q=s88-c-k-c0x00ffffff-no-rj",
       "videoCount": 19,
-      "views": 8958,
+      "views": 9011,
       "viewsKnownCount": 19,
-      "likes": 174,
+      "likes": 175,
       "likesKnownCount": 19,
       "bestVideoId": "MQcAvZsHpkw",
       "videoIds": [
@@ -501,7 +501,7 @@
       "videoCount": 20,
       "views": 7988,
       "viewsKnownCount": 20,
-      "likes": 97,
+      "likes": 98,
       "likesKnownCount": 20,
       "bestVideoId": "vsc2DeiW1l8",
       "videoIds": [
@@ -534,7 +534,7 @@
       "url": "https://www.youtube.com/channel/UCxqfJ_LUXUhQaKcdCCth4xw",
       "avatar": "https://yt3.ggpht.com/ypASSz8fbPm9aJuau6wXJgSKu7k0PFlP9pvDFGStUdkS_a92Elqoyr2BGBzQLzo8fXjPdgJSoT8=s88-c-k-c0x00ffffff-no-rj",
       "videoCount": 20,
-      "views": 7559,
+      "views": 7562,
       "viewsKnownCount": 20,
       "likes": 120,
       "likesKnownCount": 20,
@@ -569,7 +569,7 @@
       "url": "https://www.youtube.com/channel/UCHSGOVGVfRvOczx11qzZ5Tw",
       "avatar": "https://yt3.ggpht.com/IuPJtEX2n9g8mWqV7mEQM9E2bICD-M4EYECnlIyFYGTDMKlS4Smw8SMD9loGbC_IqijrQhYh=s88-c-k-c0x00ffffff-no-rj",
       "videoCount": 18,
-      "views": 6683,
+      "views": 6685,
       "viewsKnownCount": 18,
       "likes": 257,
       "likesKnownCount": 18,
@@ -602,9 +602,9 @@
       "url": "https://www.youtube.com/channel/UCh4JEUDwGaAPeilfqgAA-NQ",
       "avatar": "https://yt3.ggpht.com/oh71bgYuZvXxWRYznNOkzxSr_6sdNVPau1nmmW6BPF9tiShPzjiL9IotRV43XsgHMkd8G2LveQ=s88-c-k-c0x00ffffff-no-rj",
       "videoCount": 3,
-      "views": 4155,
+      "views": 4163,
       "viewsKnownCount": 3,
-      "likes": 44,
+      "likes": 45,
       "likesKnownCount": 3,
       "bestVideoId": "NMc0l-G55Uo",
       "videoIds": [
@@ -769,7 +769,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-02T06:09:33Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 130,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/_3_vgLt-mTU/hqdefault.jpg"
@@ -782,8 +782,8 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-12-05T15:52:44Z",
       "durationSeconds": 16,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
-      "views": 30,
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
+      "views": 32,
       "likes": 5,
       "thumbnail": "https://i.ytimg.com/vi/_b-oN6Z1_38/hqdefault.jpg"
     },
@@ -795,7 +795,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-02T06:05:46Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 597,
       "likes": 11,
       "thumbnail": "https://i.ytimg.com/vi/_cFZyVOmpuQ/hqdefault.jpg"
@@ -808,7 +808,7 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-12-03T13:57:31Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 48,
       "likes": 10,
       "thumbnail": "https://i.ytimg.com/vi/_h4JA9Ez0T4/hqdefault.jpg"
@@ -821,7 +821,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-06T01:00:23Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 11,
       "likes": 5,
       "thumbnail": "https://i.ytimg.com/vi/_h8XG4-Wc3M/hqdefault.jpg"
@@ -834,7 +834,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-29T04:54:28Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 960,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/_Hu2XopeGHQ/hqdefault.jpg"
@@ -847,7 +847,7 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-12-02T17:19:16Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 85,
       "likes": 17,
       "thumbnail": "https://i.ytimg.com/vi/_yYEz7Z9TTY/hqdefault.jpg"
@@ -860,9 +860,9 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-05T05:13:52Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 67,
-      "likes": 4,
+      "likes": 5,
       "thumbnail": "https://i.ytimg.com/vi/-mEY-oSHYQY/hqdefault.jpg"
     },
     {
@@ -873,7 +873,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-11-27T17:37:00Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 470,
       "likes": 7,
       "thumbnail": "https://i.ytimg.com/vi/0EbgrCMUbrQ/hqdefault.jpg"
@@ -886,7 +886,7 @@
       "channelTitle": "Денис Хаязов+в",
       "publishedAt": "2026-11-28T16:49:10Z",
       "durationSeconds": 7,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 480,
       "likes": 8,
       "thumbnail": "https://i.ytimg.com/vi/0RgqBGoP7IU/hqdefault.jpg"
@@ -899,7 +899,7 @@
       "channelTitle": "Michael",
       "publishedAt": "2026-12-02T18:59:04Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 9,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/0Vo8UIjltrw/hqdefault.jpg"
@@ -912,7 +912,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-04T06:04:36Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 93,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/22ZzoYOkw_k/hqdefault.jpg"
@@ -925,7 +925,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-05T13:44:21Z",
       "durationSeconds": 27,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 6,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/2iKBptzgwNM/hqdefault.jpg"
@@ -938,7 +938,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-11-28T17:24:50Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 1048,
       "likes": 8,
       "thumbnail": "https://i.ytimg.com/vi/2OWMEF0ai4A/hqdefault.jpg"
@@ -951,7 +951,7 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-12-02T14:30:57Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 146,
       "likes": 16,
       "thumbnail": "https://i.ytimg.com/vi/3FgNTV8VrtA/hqdefault.jpg"
@@ -964,7 +964,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-05T05:19:03Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 404,
       "likes": 19,
       "thumbnail": "https://i.ytimg.com/vi/3HsXgGLTuyw/hqdefault.jpg"
@@ -977,7 +977,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-11-27T17:57:25Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 1186,
       "likes": 11,
       "thumbnail": "https://i.ytimg.com/vi/47ML9c1__Ao/hqdefault.jpg"
@@ -990,7 +990,7 @@
       "channelTitle": "Галчонок из Балашихи",
       "publishedAt": "2026-11-28T23:35:15Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 1104,
       "likes": 8,
       "thumbnail": "https://i.ytimg.com/vi/4BUM0Cq5TGk/hqdefault.jpg"
@@ -1003,7 +1003,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-12-04T19:08:25Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 1199,
       "likes": 11,
       "thumbnail": "https://i.ytimg.com/vi/4LChNtTuFb0/hqdefault.jpg"
@@ -1016,7 +1016,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-28T06:04:15Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 344,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/4LvOXG_Vsno/hqdefault.jpg"
@@ -1029,7 +1029,7 @@
       "channelTitle": "Галчонок из Балашихи",
       "publishedAt": "2026-12-02T22:50:56Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 73,
       "likes": 5,
       "thumbnail": "https://i.ytimg.com/vi/4RDR64S5er0/hqdefault.jpg"
@@ -1042,7 +1042,7 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-03T07:36:36Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 72,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/4Wg48OebmsY/hqdefault.jpg"
@@ -1055,7 +1055,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-01T04:25:44Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 545,
       "likes": 8,
       "thumbnail": "https://i.ytimg.com/vi/5eX0MWHlwcY/hqdefault.jpg"
@@ -1068,7 +1068,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-05T05:12:05Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 18,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/5oI_V_9JJg0/hqdefault.jpg"
@@ -1081,7 +1081,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-01T13:57:12Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 595,
       "likes": 5,
       "thumbnail": "https://i.ytimg.com/vi/6-0OLoo6eHQ/hqdefault.jpg"
@@ -1094,7 +1094,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-04T05:58:54Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 94,
       "likes": 12,
       "thumbnail": "https://i.ytimg.com/vi/6BlPNrJxJko/hqdefault.jpg"
@@ -1107,7 +1107,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-02T18:25:34Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 29,
       "likes": 7,
       "thumbnail": "https://i.ytimg.com/vi/6onDXDQeg-4/hqdefault.jpg"
@@ -1120,7 +1120,7 @@
       "channelTitle": "Ks Bogrim",
       "publishedAt": "2026-11-27T19:54:16Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 92,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/6zGM2qGYtik/hqdefault.jpg"
@@ -1133,7 +1133,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-02T06:10:34Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 35,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/76hdp1wBq20/hqdefault.jpg"
@@ -1146,7 +1146,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-30T04:05:43Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 1198,
       "likes": 28,
       "thumbnail": "https://i.ytimg.com/vi/7eZxkSkHDnc/hqdefault.jpg"
@@ -1159,8 +1159,8 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-04T06:53:05Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
-      "views": 60,
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
+      "views": 61,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/7rewaP04JH4/hqdefault.jpg"
     },
@@ -1172,7 +1172,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-11-29T16:06:55Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 1220,
       "likes": 7,
       "thumbnail": "https://i.ytimg.com/vi/83jFuQpzbkQ/hqdefault.jpg"
@@ -1185,7 +1185,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-12-02T18:30:04Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 8,
       "likes": 1,
       "thumbnail": "https://i.ytimg.com/vi/9Ck99h7cpDk/hqdefault.jpg"
@@ -1198,7 +1198,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-01T15:01:50Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 1220,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/9I8LOXajQD8/hqdefault.jpg"
@@ -1211,7 +1211,7 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-03T15:43:10Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 46,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/acK8x13zzn4/hqdefault.jpg"
@@ -1224,7 +1224,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-11-28T04:42:32Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 632,
       "likes": 16,
       "thumbnail": "https://i.ytimg.com/vi/aVLmDpPr4QQ/hqdefault.jpg"
@@ -1237,7 +1237,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-04T14:46:55Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 11,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/ayOYkcZZi9U/hqdefault.jpg"
@@ -1250,7 +1250,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-02T18:18:04Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 46,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/B_Rt0xwy6no/hqdefault.jpg"
@@ -1263,7 +1263,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-03T15:48:19Z",
       "durationSeconds": 27,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 5,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/BaAaDpeCzAc/hqdefault.jpg"
@@ -1276,7 +1276,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-12-05T20:35:58Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 32,
       "likes": 8,
       "thumbnail": "https://i.ytimg.com/vi/BHf0qMis9Ko/hqdefault.jpg"
@@ -1289,7 +1289,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-11-29T11:31:52Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 976,
       "likes": 22,
       "thumbnail": "https://i.ytimg.com/vi/BlHe-hQ9HJo/hqdefault.jpg"
@@ -1302,7 +1302,7 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-01T06:59:09Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 674,
       "likes": 16,
       "thumbnail": "https://i.ytimg.com/vi/bnn3AFOBDVw/hqdefault.jpg"
@@ -1315,7 +1315,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-01T04:17:50Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 523,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/bsL2wz7hDVM/hqdefault.jpg"
@@ -1328,7 +1328,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-11-27T17:07:39Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 830,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/btXUpHXcs-E/hqdefault.jpg"
@@ -1341,7 +1341,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-12-02T16:51:04Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 230,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/bvx1B8eEOwQ/hqdefault.jpg"
@@ -1354,7 +1354,7 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-11-29T14:47:01Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 986,
       "likes": 13,
       "thumbnail": "https://i.ytimg.com/vi/C7D91cAYw7Q/hqdefault.jpg"
@@ -1367,7 +1367,7 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-11-28T17:27:38Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 95,
       "likes": 12,
       "thumbnail": "https://i.ytimg.com/vi/cjVuTqlfCvo/hqdefault.jpg"
@@ -1380,7 +1380,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-03T14:05:05Z",
       "durationSeconds": 27,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 7,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/ckFqrZIcA9o/hqdefault.jpg"
@@ -1393,7 +1393,7 @@
       "channelTitle": "Галчонок из Балашихи",
       "publishedAt": "2026-12-05T22:57:10Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 146,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/CoUBQtmPviw/hqdefault.jpg"
@@ -1406,7 +1406,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-12-02T07:38:30Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:40.7267175Z",
+      "observedAt": "2026-12-06T11:42:39.7332844Z",
       "views": 19,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/CqutSFiSaI4/hqdefault.jpg"
@@ -1419,7 +1419,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-02T06:06:56Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 125,
       "likes": 10,
       "thumbnail": "https://i.ytimg.com/vi/CvTJeJ41bVY/hqdefault.jpg"
@@ -1432,7 +1432,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-01T04:11:09Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 261,
       "likes": 7,
       "thumbnail": "https://i.ytimg.com/vi/DEXVza_06Io/hqdefault.jpg"
@@ -1445,7 +1445,7 @@
       "channelTitle": "Michael",
       "publishedAt": "2026-11-30T15:40:12Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 125,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/DOW8WhC1cho/hqdefault.jpg"
@@ -1458,7 +1458,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-27T17:46:47Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 316,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/dsPcjtKDvVI/hqdefault.jpg"
@@ -1471,7 +1471,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-12-04T07:15:16Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 53,
       "likes": 10,
       "thumbnail": "https://i.ytimg.com/vi/Dt0EgrjVnlc/hqdefault.jpg"
@@ -1484,7 +1484,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-11-28T15:45:20Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 972,
       "likes": 17,
       "thumbnail": "https://i.ytimg.com/vi/dZwHNMI6axk/hqdefault.jpg"
@@ -1497,9 +1497,9 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-06T09:58:17Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
-      "views": 214,
-      "likes": 2,
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
+      "views": 258,
+      "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/E5co1D0f_CI/hqdefault.jpg"
     },
     {
@@ -1510,7 +1510,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-12-03T09:13:36Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 1226,
       "likes": 11,
       "thumbnail": "https://i.ytimg.com/vi/EG45U1wTxP0/hqdefault.jpg"
@@ -1523,7 +1523,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-30T04:03:30Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 357,
       "likes": 13,
       "thumbnail": "https://i.ytimg.com/vi/eN4jVFnzRew/hqdefault.jpg"
@@ -1536,7 +1536,7 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-01T16:26:44Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 68,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/EOIgRZgp3Go/hqdefault.jpg"
@@ -1549,7 +1549,7 @@
       "channelTitle": "Dima Dima",
       "publishedAt": "2026-12-02T07:44:04Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 667,
       "likes": 16,
       "thumbnail": "https://i.ytimg.com/vi/eU1oF2I3xP4/hqdefault.jpg"
@@ -1562,7 +1562,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-12-03T04:43:39Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 119,
       "likes": 13,
       "thumbnail": "https://i.ytimg.com/vi/FDeMyT4Rfk4/hqdefault.jpg"
@@ -1575,7 +1575,7 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-02T17:15:25Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 128,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/fhCnA1Bvx5s/hqdefault.jpg"
@@ -1588,7 +1588,7 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-03T11:25:30Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 44,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/fJsegCGPpSk/hqdefault.jpg"
@@ -1601,7 +1601,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-11-29T14:56:34Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 1028,
       "likes": 18,
       "thumbnail": "https://i.ytimg.com/vi/fpQVK2aFGCI/hqdefault.jpg"
@@ -1614,7 +1614,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-11-29T16:10:39Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 553,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/fXcmfjJYaog/hqdefault.jpg"
@@ -1627,7 +1627,7 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-05T13:16:27Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 75,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/Fzmc_M3PJGE/hqdefault.jpg"
@@ -1640,7 +1640,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-11-28T14:14:18Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 302,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/gam6G3PpzBs/hqdefault.jpg"
@@ -1653,7 +1653,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-05T16:03:14Z",
       "durationSeconds": 27,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 5,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/gAnOUyi_j6c/hqdefault.jpg"
@@ -1666,7 +1666,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-02T18:08:39Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 90,
       "likes": 9,
       "thumbnail": "https://i.ytimg.com/vi/GMIG6jMYKnM/hqdefault.jpg"
@@ -1679,7 +1679,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-01T14:59:01Z",
       "durationSeconds": 13,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 1072,
       "likes": 7,
       "thumbnail": "https://i.ytimg.com/vi/gmroJFq1Z10/hqdefault.jpg"
@@ -1692,9 +1692,9 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-28T05:57:36Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
-      "views": 737,
-      "likes": 23,
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
+      "views": 740,
+      "likes": 24,
       "thumbnail": "https://i.ytimg.com/vi/gmWXw1FaTgk/hqdefault.jpg"
     },
     {
@@ -1705,7 +1705,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-12-05T06:27:33Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 22,
       "likes": 5,
       "thumbnail": "https://i.ytimg.com/vi/gV6lSqaVmTk/hqdefault.jpg"
@@ -1718,7 +1718,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-12-02T19:17:03Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 9,
       "likes": 1,
       "thumbnail": "https://i.ytimg.com/vi/gYMZuwt1YI4/hqdefault.jpg"
@@ -1731,7 +1731,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-27T17:50:06Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 278,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/gzR5qvqSmx8/hqdefault.jpg"
@@ -1744,7 +1744,7 @@
       "channelTitle": "Michael",
       "publishedAt": "2026-11-29T15:23:55Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 323,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/h-FlIsbhgtc/hqdefault.jpg"
@@ -1757,7 +1757,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-06T01:00:33Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 7,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/H39BHXhEDy0/hqdefault.jpg"
@@ -1770,8 +1770,8 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-05T05:09:09Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
-      "views": 20,
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
+      "views": 21,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/HaqRe0WZU1M/hqdefault.jpg"
     },
@@ -1783,7 +1783,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-05T05:07:24Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 15,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/HW6nEIeRrbE/hqdefault.jpg"
@@ -1796,7 +1796,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-11-28T17:54:33Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 1228,
       "likes": 13,
       "thumbnail": "https://i.ytimg.com/vi/I_CGORxAlkI/hqdefault.jpg"
@@ -1809,7 +1809,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-02T17:11:08Z",
       "durationSeconds": 27,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 20,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/ib9O3zZ7kG0/hqdefault.jpg"
@@ -1822,7 +1822,7 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-04T13:14:50Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 1371,
       "likes": 9,
       "thumbnail": "https://i.ytimg.com/vi/iC_TEBNz_eI/hqdefault.jpg"
@@ -1835,7 +1835,7 @@
       "channelTitle": "Hennadii12",
       "publishedAt": "2026-11-27T19:29:02Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 25,
       "likes": 0,
       "thumbnail": "https://i.ytimg.com/vi/IFdzgA-NKbY/hqdefault.jpg"
@@ -1848,7 +1848,7 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-11-29T14:23:35Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 664,
       "likes": 23,
       "thumbnail": "https://i.ytimg.com/vi/iNi1V5RNoT4/hqdefault.jpg"
@@ -1861,7 +1861,7 @@
       "channelTitle": "Michael",
       "publishedAt": "2026-12-02T07:40:34Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 12,
       "likes": 5,
       "thumbnail": "https://i.ytimg.com/vi/iOuCAc2dTWk/hqdefault.jpg"
@@ -1874,7 +1874,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-12-04T11:20:17Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 20,
       "likes": 5,
       "thumbnail": "https://i.ytimg.com/vi/IrjRJ7qVB_g/hqdefault.jpg"
@@ -1887,7 +1887,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-11-30T14:50:43Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 244,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/ivwBjAdayhY/hqdefault.jpg"
@@ -1900,7 +1900,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-12-05T13:21:52Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 296,
       "likes": 0,
       "thumbnail": "https://i.ytimg.com/vi/iW3w6Y-R7uk/hqdefault.jpg"
@@ -1913,9 +1913,9 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-06T01:00:06Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
-      "views": 57,
-      "likes": 9,
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
+      "views": 58,
+      "likes": 11,
       "thumbnail": "https://i.ytimg.com/vi/IXkj7k0kTzU/hqdefault.jpg"
     },
     {
@@ -1926,7 +1926,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-12-05T08:38:30Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 46,
       "likes": 15,
       "thumbnail": "https://i.ytimg.com/vi/IygSgrIrY5U/hqdefault.jpg"
@@ -1939,9 +1939,9 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-06T01:00:29Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
-      "views": 35,
-      "likes": 7,
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
+      "views": 42,
+      "likes": 8,
       "thumbnail": "https://i.ytimg.com/vi/Iz1-KQFk9As/hqdefault.jpg"
     },
     {
@@ -1952,7 +1952,7 @@
       "channelTitle": "Ks Bogrim",
       "publishedAt": "2026-11-28T18:03:39Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 123,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/JaD7dq-4Et0/hqdefault.jpg"
@@ -1965,7 +1965,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-11-29T16:03:39Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 1225,
       "likes": 7,
       "thumbnail": "https://i.ytimg.com/vi/jdOSCoheWtQ/hqdefault.jpg"
@@ -1978,7 +1978,7 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-05T05:03:15Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 39,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/jF3e3o9LZSU/hqdefault.jpg"
@@ -1991,7 +1991,7 @@
       "channelTitle": "Michael",
       "publishedAt": "2026-11-28T14:15:58Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 358,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/Jj3la4eM1VU/hqdefault.jpg"
@@ -2004,7 +2004,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-01T04:12:18Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 289,
       "likes": 10,
       "thumbnail": "https://i.ytimg.com/vi/jJH8FaHj3lc/hqdefault.jpg"
@@ -2017,7 +2017,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-11-28T09:33:08Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 993,
       "likes": 20,
       "thumbnail": "https://i.ytimg.com/vi/JogSaBgJkrc/hqdefault.jpg"
@@ -2030,7 +2030,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-02T14:26:27Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 23,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/Jr1q3yMEo74/hqdefault.jpg"
@@ -2043,7 +2043,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-05T13:38:56Z",
       "durationSeconds": 7,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 11,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/JtKEAyWVmSU/hqdefault.jpg"
@@ -2056,7 +2056,7 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-12-04T15:18:14Z",
       "durationSeconds": 16,
-      "observedAt": "2026-12-06T10:42:41.2546348Z",
+      "observedAt": "2026-12-06T11:42:43.0190158Z",
       "views": 94,
       "likes": 19,
       "thumbnail": "https://i.ytimg.com/vi/K0rAyYb_Y4o/hqdefault.jpg"
@@ -2069,7 +2069,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-29T05:00:31Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 954,
       "likes": 9,
       "thumbnail": "https://i.ytimg.com/vi/K0rqfyfmO30/hqdefault.jpg"
@@ -2082,7 +2082,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-01T04:16:39Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 706,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/K1Kl_Dix4UY/hqdefault.jpg"
@@ -2095,7 +2095,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-29T04:44:18Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 1239,
       "likes": 22,
       "thumbnail": "https://i.ytimg.com/vi/K5YG1kjUVu0/hqdefault.jpg"
@@ -2108,7 +2108,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-02T18:11:31Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 148,
       "likes": 18,
       "thumbnail": "https://i.ytimg.com/vi/KdS8D665SG8/hqdefault.jpg"
@@ -2121,7 +2121,7 @@
       "channelTitle": "Dima Dima",
       "publishedAt": "2026-11-29T11:24:24Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 209,
       "likes": 10,
       "thumbnail": "https://i.ytimg.com/vi/kEmrLR7XGxs/hqdefault.jpg"
@@ -2134,8 +2134,8 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-04T05:56:20Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
-      "views": 51,
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
+      "views": 53,
       "likes": 7,
       "thumbnail": "https://i.ytimg.com/vi/km10CLx80AA/hqdefault.jpg"
     },
@@ -2147,7 +2147,7 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-02T05:25:18Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 1197,
       "likes": 26,
       "thumbnail": "https://i.ytimg.com/vi/kOeIlkDWOL0/hqdefault.jpg"
@@ -2160,7 +2160,7 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-12-01T15:18:01Z",
       "durationSeconds": 11,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 995,
       "likes": 22,
       "thumbnail": "https://i.ytimg.com/vi/KOUJn5-JLwQ/hqdefault.jpg"
@@ -2173,7 +2173,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-11-30T04:39:12Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 589,
       "likes": 23,
       "thumbnail": "https://i.ytimg.com/vi/kPMrycgYEIY/hqdefault.jpg"
@@ -2186,7 +2186,7 @@
       "channelTitle": "Денис Хаязов+в",
       "publishedAt": "2026-11-29T09:00:08Z",
       "durationSeconds": 9,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 519,
       "likes": 10,
       "thumbnail": "https://i.ytimg.com/vi/kUym30DYIjU/hqdefault.jpg"
@@ -2199,7 +2199,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-02T14:23:22Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 20,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/KW21_kckmq4/hqdefault.jpg"
@@ -2212,7 +2212,7 @@
       "channelTitle": "Michael",
       "publishedAt": "2026-11-28T17:58:37Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 69,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/l3D-svRy9t4/hqdefault.jpg"
@@ -2225,7 +2225,7 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-11-27T17:14:35Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 551,
       "likes": 17,
       "thumbnail": "https://i.ytimg.com/vi/l6ZaSZmeJP4/hqdefault.jpg"
@@ -2238,7 +2238,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-11-29T14:41:58Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 994,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/lMBtzxcE9Ag/hqdefault.jpg"
@@ -2251,7 +2251,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-12-02T18:56:24Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 210,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/LOP4LJ608rI/hqdefault.jpg"
@@ -2264,7 +2264,7 @@
       "channelTitle": "Michael",
       "publishedAt": "2026-11-29T19:14:07Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 258,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/LuxzshSO7s8/hqdefault.jpg"
@@ -2277,7 +2277,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-27T17:38:46Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 509,
       "likes": 17,
       "thumbnail": "https://i.ytimg.com/vi/lYUp75vLm6w/hqdefault.jpg"
@@ -2290,7 +2290,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-11-27T17:08:38Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 1045,
       "likes": 27,
       "thumbnail": "https://i.ytimg.com/vi/M7cGQqgqmr4/hqdefault.jpg"
@@ -2303,7 +2303,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-30T04:00:14Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 785,
       "likes": 10,
       "thumbnail": "https://i.ytimg.com/vi/mAEnr79MOlc/hqdefault.jpg"
@@ -2316,7 +2316,7 @@
       "channelTitle": "Amors",
       "publishedAt": "2026-11-30T19:51:30Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 1230,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/Mebzc-GvxQQ/hqdefault.jpg"
@@ -2329,7 +2329,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-11-29T10:26:47Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 457,
       "likes": 7,
       "thumbnail": "https://i.ytimg.com/vi/mhToIo8-sWY/hqdefault.jpg"
@@ -2342,7 +2342,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-04T06:02:10Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 25,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/mIw7AOLz9rQ/hqdefault.jpg"
@@ -2355,8 +2355,8 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-02T04:42:40Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
-      "views": 1454,
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
+      "views": 1452,
       "likes": 18,
       "thumbnail": "https://i.ytimg.com/vi/MQcAvZsHpkw/hqdefault.jpg"
     },
@@ -2368,8 +2368,8 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-04T13:49:03Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
-      "views": 1198,
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
+      "views": 1203,
       "likes": 28,
       "thumbnail": "https://i.ytimg.com/vi/mQMd2vXMht4/hqdefault.jpg"
     },
@@ -2381,7 +2381,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-06T01:00:37Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 14,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/MSsmSw-knIE/hqdefault.jpg"
@@ -2394,7 +2394,7 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-02T15:51:19Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 116,
       "likes": 5,
       "thumbnail": "https://i.ytimg.com/vi/mw1gkHuTdI0/hqdefault.jpg"
@@ -2407,7 +2407,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-29T04:51:54Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 939,
       "likes": 7,
       "thumbnail": "https://i.ytimg.com/vi/MWdmf9TZHlQ/hqdefault.jpg"
@@ -2420,7 +2420,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-30T03:56:57Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 804,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/mWF5XkaZzgg/hqdefault.jpg"
@@ -2433,8 +2433,8 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-04T06:09:15Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
-      "views": 20,
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
+      "views": 21,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/n1YsuA4uG_s/hqdefault.jpg"
     },
@@ -2446,7 +2446,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-11-29T14:51:10Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 1005,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/n9Wy7I1Q9wk/hqdefault.jpg"
@@ -2459,7 +2459,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-11-28T11:14:46Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 693,
       "likes": 29,
       "thumbnail": "https://i.ytimg.com/vi/NcWlw9XyizU/hqdefault.jpg"
@@ -2472,7 +2472,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-12-02T11:04:58Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 524,
       "likes": 14,
       "thumbnail": "https://i.ytimg.com/vi/Ni6mACF8q1o/hqdefault.jpg"
@@ -2485,7 +2485,7 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-12-04T14:30:40Z",
       "durationSeconds": 27,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 59,
       "likes": 10,
       "thumbnail": "https://i.ytimg.com/vi/njv_hDbRkys/hqdefault.jpg"
@@ -2498,9 +2498,9 @@
       "channelTitle": "julia@21",
       "publishedAt": "2026-12-04T18:33:01Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
-      "views": 1614,
-      "likes": 23,
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
+      "views": 1623,
+      "likes": 24,
       "thumbnail": "https://i.ytimg.com/vi/NMc0l-G55Uo/hqdefault.jpg"
     },
     {
@@ -2511,7 +2511,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-30T03:51:43Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 752,
       "likes": 8,
       "thumbnail": "https://i.ytimg.com/vi/NmQ1r8LM348/hqdefault.jpg"
@@ -2524,7 +2524,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-04T06:12:05Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 33,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/NvGm79tK4Io/hqdefault.jpg"
@@ -2537,7 +2537,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-12-01T06:31:15Z",
       "durationSeconds": 44,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 1323,
       "likes": 16,
       "thumbnail": "https://i.ytimg.com/vi/o4de3kFXaAU/hqdefault.jpg"
@@ -2550,8 +2550,8 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-05T05:17:21Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
-      "views": 265,
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
+      "views": 271,
       "likes": 19,
       "thumbnail": "https://i.ytimg.com/vi/oEumsgC0NXk/hqdefault.jpg"
     },
@@ -2563,7 +2563,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-11-27T17:18:54Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 368,
       "likes": 11,
       "thumbnail": "https://i.ytimg.com/vi/Og1AcWlHA-c/hqdefault.jpg"
@@ -2576,7 +2576,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-12-01T04:48:10Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 1216,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/OlS9hsGCq14/hqdefault.jpg"
@@ -2589,8 +2589,8 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-12-05T21:29:47Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
-      "views": 155,
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
+      "views": 154,
       "likes": 7,
       "thumbnail": "https://i.ytimg.com/vi/ooa6Iq5iEzg/hqdefault.jpg"
     },
@@ -2602,7 +2602,7 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-01T07:51:25Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 682,
       "likes": 10,
       "thumbnail": "https://i.ytimg.com/vi/oy02uSvje3o/hqdefault.jpg"
@@ -2615,7 +2615,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-11-28T17:13:13Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 935,
       "likes": 13,
       "thumbnail": "https://i.ytimg.com/vi/P6-vthKVrHY/hqdefault.jpg"
@@ -2628,8 +2628,8 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-12-05T20:02:42Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
-      "views": 486,
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
+      "views": 487,
       "likes": 7,
       "thumbnail": "https://i.ytimg.com/vi/P8HEtImq6vk/hqdefault.jpg"
     },
@@ -2641,7 +2641,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-12-04T11:12:04Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 251,
       "likes": 5,
       "thumbnail": "https://i.ytimg.com/vi/pFKQfjcOupk/hqdefault.jpg"
@@ -2654,7 +2654,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-12-02T19:28:42Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 15,
       "likes": 1,
       "thumbnail": "https://i.ytimg.com/vi/Pilj9WTiekU/hqdefault.jpg"
@@ -2667,7 +2667,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-02T06:14:26Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 24,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/PimfY-gDJsk/hqdefault.jpg"
@@ -2680,7 +2680,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-12-06T06:43:49Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 23,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/PMnAxPADJ7U/hqdefault.jpg"
@@ -2693,7 +2693,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-12-02T16:58:01Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 415,
       "likes": 9,
       "thumbnail": "https://i.ytimg.com/vi/Pw6tUmzxdcs/hqdefault.jpg"
@@ -2706,7 +2706,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-27T17:51:35Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:43.9506551Z",
+      "observedAt": "2026-12-06T11:42:43.5191722Z",
       "views": 1153,
       "likes": 10,
       "thumbnail": "https://i.ytimg.com/vi/QFj_Ns-jk40/hqdefault.jpg"
@@ -2719,7 +2719,7 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-11-30T15:18:28Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 208,
       "likes": 11,
       "thumbnail": "https://i.ytimg.com/vi/qFt0OCGgNG0/hqdefault.jpg"
@@ -2732,7 +2732,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-11-29T16:22:57Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 1198,
       "likes": 5,
       "thumbnail": "https://i.ytimg.com/vi/qJTOB7Hysxc/hqdefault.jpg"
@@ -2745,7 +2745,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-27T17:45:40Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 416,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/qKJvRpqXcd4/hqdefault.jpg"
@@ -2758,7 +2758,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-11-30T10:30:24Z",
       "durationSeconds": 12,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 495,
       "likes": 23,
       "thumbnail": "https://i.ytimg.com/vi/qw1ANgSpOT0/hqdefault.jpg"
@@ -2771,7 +2771,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-11-28T14:00:21Z",
       "durationSeconds": 13,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 1032,
       "likes": 24,
       "thumbnail": "https://i.ytimg.com/vi/R2qcLWPtRq0/hqdefault.jpg"
@@ -2784,7 +2784,7 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-11-27T17:19:11Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 1015,
       "likes": 17,
       "thumbnail": "https://i.ytimg.com/vi/rbdr0GTEcd8/hqdefault.jpg"
@@ -2797,7 +2797,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-11-28T18:15:30Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 1209,
       "likes": 12,
       "thumbnail": "https://i.ytimg.com/vi/rElntnTtlVs/hqdefault.jpg"
@@ -2810,7 +2810,7 @@
       "channelTitle": "Ks Bogrim",
       "publishedAt": "2026-12-01T15:35:04Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 570,
       "likes": 5,
       "thumbnail": "https://i.ytimg.com/vi/rKEt0eLRT9k/hqdefault.jpg"
@@ -2823,8 +2823,8 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-29T04:57:24Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
-      "views": 1173,
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
+      "views": 1174,
       "likes": 9,
       "thumbnail": "https://i.ytimg.com/vi/RKnGHisjGwQ/hqdefault.jpg"
     },
@@ -2836,7 +2836,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-11-29T14:35:14Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 1002,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/rTGjGkBHfBM/hqdefault.jpg"
@@ -2849,7 +2849,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-02T06:13:24Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 162,
       "likes": 5,
       "thumbnail": "https://i.ytimg.com/vi/rZpuSG-aJuk/hqdefault.jpg"
@@ -2862,7 +2862,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-02T18:15:03Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 28,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/sA4bmLI5fzg/hqdefault.jpg"
@@ -2875,7 +2875,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-11-27T17:03:02Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 379,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/Sj2S12oRdjw/hqdefault.jpg"
@@ -2888,7 +2888,7 @@
       "channelTitle": "Matilda",
       "publishedAt": "2026-11-30T13:58:54Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 434,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/sO2J5s52u-I/hqdefault.jpg"
@@ -2901,7 +2901,7 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-12-02T14:10:54Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 64,
       "likes": 11,
       "thumbnail": "https://i.ytimg.com/vi/SY3bsMAstps/hqdefault.jpg"
@@ -2914,7 +2914,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-12-01T06:34:02Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 586,
       "likes": 24,
       "thumbnail": "https://i.ytimg.com/vi/T-mbsx33uMY/hqdefault.jpg"
@@ -2927,7 +2927,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-12-03T06:50:45Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 53,
       "likes": 12,
       "thumbnail": "https://i.ytimg.com/vi/t5KfWl0Dzq8/hqdefault.jpg"
@@ -2940,7 +2940,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-11-27T16:54:51Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 1211,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/t6MWeTC3aAY/hqdefault.jpg"
@@ -2953,7 +2953,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-27T17:40:08Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 984,
       "likes": 24,
       "thumbnail": "https://i.ytimg.com/vi/T7kZxxIQ8jc/hqdefault.jpg"
@@ -2966,8 +2966,8 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-12-02T20:43:54Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
-      "views": 1294,
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
+      "views": 1300,
       "likes": 14,
       "thumbnail": "https://i.ytimg.com/vi/tDD8jgyJPWk/hqdefault.jpg"
     },
@@ -2979,7 +2979,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-11-30T15:35:33Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 1173,
       "likes": 17,
       "thumbnail": "https://i.ytimg.com/vi/tHizIg8vaO8/hqdefault.jpg"
@@ -2992,7 +2992,7 @@
       "channelTitle": "julia@21",
       "publishedAt": "2026-12-05T11:08:44Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 1367,
       "likes": 11,
       "thumbnail": "https://i.ytimg.com/vi/tIbr5-fnlVg/hqdefault.jpg"
@@ -3005,7 +3005,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-11-30T14:55:24Z",
       "durationSeconds": 16,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 1070,
       "likes": 7,
       "thumbnail": "https://i.ytimg.com/vi/tlzOGoIsqkQ/hqdefault.jpg"
@@ -3018,7 +3018,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-03T15:58:12Z",
       "durationSeconds": 23,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 7,
       "likes": 1,
       "thumbnail": "https://i.ytimg.com/vi/TnL3yLPyVHA/hqdefault.jpg"
@@ -3031,7 +3031,7 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-11-30T15:03:08Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 386,
       "likes": 17,
       "thumbnail": "https://i.ytimg.com/vi/TY5UQmS0ALA/hqdefault.jpg"
@@ -3044,7 +3044,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-11-29T08:50:20Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 281,
       "likes": 5,
       "thumbnail": "https://i.ytimg.com/vi/u1zkCGKJ9bI/hqdefault.jpg"
@@ -3057,7 +3057,7 @@
       "channelTitle": "Галчонок из Балашихи",
       "publishedAt": "2026-11-30T21:52:32Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 653,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/uh4V1u-I6Oc/hqdefault.jpg"
@@ -3070,7 +3070,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-28T06:05:24Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 1090,
       "likes": 9,
       "thumbnail": "https://i.ytimg.com/vi/uR3Z3HJF4XE/hqdefault.jpg"
@@ -3083,7 +3083,7 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-12-01T15:10:01Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 1123,
       "likes": 12,
       "thumbnail": "https://i.ytimg.com/vi/UuNdTbtzj78/hqdefault.jpg"
@@ -3096,8 +3096,8 @@
       "channelTitle": "julia@21",
       "publishedAt": "2026-12-04T18:20:11Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
-      "views": 1174,
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
+      "views": 1173,
       "likes": 10,
       "thumbnail": "https://i.ytimg.com/vi/uXc_fawNRxI/hqdefault.jpg"
     },
@@ -3109,7 +3109,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-11-28T18:23:25Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 1278,
       "likes": 13,
       "thumbnail": "https://i.ytimg.com/vi/v3aESC9GBaM/hqdefault.jpg"
@@ -3122,7 +3122,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-11-28T07:17:59Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 1202,
       "likes": 8,
       "thumbnail": "https://i.ytimg.com/vi/v6Ko-Czuhvo/hqdefault.jpg"
@@ -3135,7 +3135,7 @@
       "channelTitle": "Michael",
       "publishedAt": "2026-11-27T18:16:35Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 765,
       "likes": 12,
       "thumbnail": "https://i.ytimg.com/vi/vgjEZLhGJ2g/hqdefault.jpg"
@@ -3148,8 +3148,8 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-03T08:18:08Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
-      "views": 78,
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
+      "views": 79,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/vIi4Ltwe18M/hqdefault.jpg"
     },
@@ -3161,7 +3161,7 @@
       "channelTitle": "Галчонок из Балашихи",
       "publishedAt": "2026-11-27T20:30:40Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 1267,
       "likes": 15,
       "thumbnail": "https://i.ytimg.com/vi/vofGF16KuZI/hqdefault.jpg"
@@ -3174,7 +3174,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-01T04:23:30Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 454,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/VQ9_xLAvmz8/hqdefault.jpg"
@@ -3187,8 +3187,8 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-01T13:55:25Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
-      "views": 1233,
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
+      "views": 1234,
       "likes": 26,
       "thumbnail": "https://i.ytimg.com/vi/vRw3bvEdPIM/hqdefault.jpg"
     },
@@ -3200,7 +3200,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-28T06:01:52Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 1155,
       "likes": 15,
       "thumbnail": "https://i.ytimg.com/vi/vsc2DeiW1l8/hqdefault.jpg"
@@ -3213,7 +3213,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-06T01:00:37Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 10,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/VU0rCt6xoNY/hqdefault.jpg"
@@ -3226,7 +3226,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-12-02T17:42:43Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 11,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/VyrD1nZ4DsA/hqdefault.jpg"
@@ -3239,8 +3239,8 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-02T09:03:04Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
-      "views": 209,
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
+      "views": 212,
       "likes": 7,
       "thumbnail": "https://i.ytimg.com/vi/w5H2VA8ClFU/hqdefault.jpg"
     },
@@ -3252,7 +3252,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-30T03:53:42Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 469,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/wdgYu73kTAE/hqdefault.jpg"
@@ -3265,7 +3265,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-02T18:22:23Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 19,
       "likes": 7,
       "thumbnail": "https://i.ytimg.com/vi/WntLGT-rtDk/hqdefault.jpg"
@@ -3278,7 +3278,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-12-02T17:34:17Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 15,
       "likes": 1,
       "thumbnail": "https://i.ytimg.com/vi/WvF4dLFchd4/hqdefault.jpg"
@@ -3291,7 +3291,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-02T14:19:02Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 21,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/wxo4m0wC_OM/hqdefault.jpg"
@@ -3304,7 +3304,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-12-05T07:15:37Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 275,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/xMeEXkECH0k/hqdefault.jpg"
@@ -3317,7 +3317,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-12-05T13:33:14Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 167,
       "likes": 0,
       "thumbnail": "https://i.ytimg.com/vi/xSEdg-e6g0Y/hqdefault.jpg"
@@ -3330,7 +3330,7 @@
       "channelTitle": "Anubis",
       "publishedAt": "2026-11-29T16:16:55Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 1228,
       "likes": 7,
       "thumbnail": "https://i.ytimg.com/vi/xT8suVHviSI/hqdefault.jpg"
@@ -3343,7 +3343,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-28T06:00:23Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 925,
       "likes": 5,
       "thumbnail": "https://i.ytimg.com/vi/xvY8oC6eVVI/hqdefault.jpg"
@@ -3356,7 +3356,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-28T05:55:44Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:44.4686353Z",
+      "observedAt": "2026-12-06T11:42:44.0887553Z",
       "views": 587,
       "likes": 17,
       "thumbnail": "https://i.ytimg.com/vi/Xzpq9h3V2MQ/hqdefault.jpg"
@@ -3369,7 +3369,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-11-29T15:18:47Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:45.1255858Z",
+      "observedAt": "2026-12-06T11:42:44.4630484Z",
       "views": 1193,
       "likes": 11,
       "thumbnail": "https://i.ytimg.com/vi/y0AC0u0jWz8/hqdefault.jpg"
@@ -3382,7 +3382,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-04T14:42:25Z",
       "durationSeconds": 24,
-      "observedAt": "2026-12-06T10:42:45.1255858Z",
+      "observedAt": "2026-12-06T11:42:44.4630484Z",
       "views": 6,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/y8W6CJot7Dc/hqdefault.jpg"
@@ -3395,7 +3395,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-11-30T13:59:39Z",
       "durationSeconds": 9,
-      "observedAt": "2026-12-06T10:42:45.1255858Z",
+      "observedAt": "2026-12-06T11:42:44.4630484Z",
       "views": 944,
       "likes": 5,
       "thumbnail": "https://i.ytimg.com/vi/Yv66ll328B0/hqdefault.jpg"
@@ -3408,7 +3408,7 @@
       "channelTitle": "Matilda",
       "publishedAt": "2026-11-28T15:03:25Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:45.1255858Z",
+      "observedAt": "2026-12-06T11:42:44.4630484Z",
       "views": 2098,
       "likes": 12,
       "thumbnail": "https://i.ytimg.com/vi/yzBiCucQ8ZE/hqdefault.jpg"
@@ -3421,7 +3421,7 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-12-03T16:03:30Z",
       "durationSeconds": 32,
-      "observedAt": "2026-12-06T10:42:45.1255858Z",
+      "observedAt": "2026-12-06T11:42:44.4630484Z",
       "views": 81,
       "likes": 18,
       "thumbnail": "https://i.ytimg.com/vi/z1aiZMpk8NM/hqdefault.jpg"
@@ -3434,7 +3434,7 @@
       "channelTitle": "MSK239",
       "publishedAt": "2026-12-03T15:57:27Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:45.1255858Z",
+      "observedAt": "2026-12-06T11:42:44.4630484Z",
       "views": 59,
       "likes": 10,
       "thumbnail": "https://i.ytimg.com/vi/Z1XoPp8RBVY/hqdefault.jpg"
@@ -3447,7 +3447,7 @@
       "channelTitle": "michael shtibelman",
       "publishedAt": "2026-11-30T09:35:14Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:45.1255858Z",
+      "observedAt": "2026-12-06T11:42:44.4630484Z",
       "views": 961,
       "likes": 12,
       "thumbnail": "https://i.ytimg.com/vi/zb9hFgZ0rXo/hqdefault.jpg"
@@ -3460,7 +3460,7 @@
       "channelTitle": "Ks Bogrim",
       "publishedAt": "2026-12-02T07:42:26Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:45.1255858Z",
+      "observedAt": "2026-12-06T11:42:44.4630484Z",
       "views": 1240,
       "likes": 11,
       "thumbnail": "https://i.ytimg.com/vi/ZCUcduw4baA/hqdefault.jpg"
@@ -3473,7 +3473,7 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-04T15:22:02Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:45.1255858Z",
+      "observedAt": "2026-12-06T11:42:44.4630484Z",
       "views": 10,
       "likes": 3,
       "thumbnail": "https://i.ytimg.com/vi/zGqm7HeQ2_Q/hqdefault.jpg"
@@ -3486,7 +3486,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-11-29T04:46:58Z",
       "durationSeconds": 10,
-      "observedAt": "2026-12-06T10:42:45.1255858Z",
+      "observedAt": "2026-12-06T11:42:44.4630484Z",
       "views": 1131,
       "likes": 14,
       "thumbnail": "https://i.ytimg.com/vi/zPifUdVTP24/hqdefault.jpg"
@@ -3499,7 +3499,7 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-12-03T16:06:35Z",
       "durationSeconds": 26,
-      "observedAt": "2026-12-06T10:42:45.1255858Z",
+      "observedAt": "2026-12-06T11:42:44.4630484Z",
       "views": 53,
       "likes": 7,
       "thumbnail": "https://i.ytimg.com/vi/ZvmZqBLgD1Q/hqdefault.jpg"
