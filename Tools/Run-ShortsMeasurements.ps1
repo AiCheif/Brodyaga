@@ -8,3 +8,5 @@ $options = @()
 if ($ApplyClubnika) { $options += '--apply-clubnika' }
 & node (Join-Path $PSScriptRoot 'Update-Shorts.mjs') @options *>> $log
 if ($LASTEXITCODE -ne 0) { throw 'Shorts measurement failed; inspect log.' }
+& node (Join-Path $PSScriptRoot 'Export-DailyNews.mjs') *>> $log
+if ($LASTEXITCODE -ne 0) { throw 'Daily news export failed; inspect log.' }
