@@ -1,10 +1,21 @@
 {
-  "updatedAt": "2026-12-07T10:44:08.2481041Z",
+  "updatedAt": "2026-12-07T11:43:57.2452966Z",
   "projectId": "paren-udaloy",
   "matchTerms": [
     "Парень удалой"
   ],
   "candidates": [
+    {
+      "id": "1dyyJ4Z0zRg",
+      "url": "https://www.youtube.com/shorts/1dyyJ4Z0zRg",
+      "title": "@nikamoiseeva «Самара городок» напела А капелла #никамоисеева #акапела",
+      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
+      "channelTitle": "MSK239",
+      "publishedAt": "2026-12-07T11:01:07Z",
+      "durationSeconds": 29.0,
+      "evidence": null,
+      "status": "review"
+    },
     {
       "id": "K1ungGtPYRk",
       "url": "https://www.youtube.com/shorts/K1ungGtPYRk",

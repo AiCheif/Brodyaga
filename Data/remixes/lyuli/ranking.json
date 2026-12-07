@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "song": "Люли",
-  "updatedAt": "2026-12-07T10:44:56.4238921Z",
+  "updatedAt": "2026-12-07T11:44:14.7752616Z",
   "collectionMode": "discovery",
-  "lastDiscoveryAt": "2026-12-07T10:44:56.4238921Z",
+  "lastDiscoveryAt": "2026-12-07T11:44:14.7752616Z",
   "sourceVideoIds": [],
   "discoveredVideoIds": [
     "F4xoCt1ze04"
@@ -20,7 +20,7 @@
     "excludedChannelVideos": 0,
     "videoCount": 1,
     "authorCount": 1,
-    "views": 53,
+    "views": 54,
     "viewsKnownCount": 1
   },
   "unavailableVideoIds": [],
@@ -31,7 +31,7 @@
       "url": "https://www.youtube.com/channel/UC0MstVtiKbM1bt4BnOG5Hnw",
       "avatar": "https://yt3.ggpht.com/43m7VDRA4VC1qrDuC99KDMiO49ioBWeQHUYm8FFuj4-3QnQem_oICbsNHUvsfyniDPzu1LMt4Q=s88-c-k-c0x00ffffff-no-rj",
       "videoCount": 1,
-      "views": 53,
+      "views": 54,
       "viewsKnownCount": 1,
       "likes": 2,
       "likesKnownCount": 1,
@@ -51,8 +51,8 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-05T15:11:10Z",
       "durationSeconds": 25,
-      "observedAt": "2026-12-07T10:44:56.4213041Z",
-      "views": 53,
+      "observedAt": "2026-12-07T11:44:14.7718504Z",
+      "views": 54,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/F4xoCt1ze04/hqdefault.jpg"
     }

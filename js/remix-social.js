@@ -40,7 +40,7 @@
     }
     root.append(overview,el('p','social-note','Просмотры разных платформ не равны уникальным зрителям. Ролики Ники не входят в показатели пользовательских роликов; данные площадок могут быть обновлены в разное время.'));
     const controls=el('div','rank-mode brodyaga-tabs'), body=el('div','social-body'); root.append(controls,body);
-    const modes={videos:'Ролики',authors:'Авторы',analysis:'Аналитика'};
+    const modes={videos:'Ролики',authors:'Авторы',analysis:'Аналитика',updates:'История обновлений'};
     const requested=new URL(location.href).searchParams.get('mode'); let mode=Object.hasOwn(modes,requested)?requested:platform==='all'?'analysis':'videos';
     function showHistory(v){
       const content=$('rank-history-content'); $('rank-history-video').textContent=v.caption||v.id; const a=$('rank-history-link'); a.href=link(v.url,'').href; a.hidden=!a.href;
@@ -76,7 +76,24 @@
       table(['Дата',...sources.flatMap(p=>[labels[p]+' · просмотры','Роликов','Δ к пред. замеру'])],records);
       if(platform==='all'){const a=el('a','outline','Подробная аналитика YouTube →');const url=new URL(location.href);url.searchParams.set('platform','youtube');url.searchParams.set('mode','analysis');a.href=url.href;body.append(a);}
     }
-    const buttons={};function draw(){body.replaceChildren();for(const [id,b] of Object.entries(buttons))b.setAttribute('aria-pressed',String(id===mode));({videos,authors,analysis})[mode]();}for(const [id,label] of Object.entries(modes)){const b=el('button','outline',label);b.type='button';b.onclick=()=>{mode=id;const u=new URL(location.href);u.searchParams.set('mode',id);window.history.replaceState(null,'',u);draw();};buttons[id]=b;controls.append(b);}draw();
+    function updates(){
+      body.append(el('h3','','История обновлений TikTok'),el('p','social-note','Каждый успешный замер отдельно, время МСК. Прирост рассчитан только по роликам с известными показателями в обоих последовательных замерах; новые ролики и авторы — впервые обнаруженные, не обязательно опубликованные в этот период. Ролики Ники исключены.'));
+      const batches=window.RemixSocialMetrics.updates(history,rows),signed=v=>Number.isFinite(v)?(v>0?'+':'')+fmt(v):'—';
+      if(!batches.length){body.append(el('p','','История пока отсутствует.'));return;}
+      for(const [i,b] of batches.entries()){
+        const card=el('article','social-platform-card');card.append(el('h3','',date(b.time)+' МСК'),el('p','',`${fmt(b.count)} роликов · ${fmt(b.accounts)} аккаунтов · ${fmt(b.totals.views)} просмотров`));
+        if(b.comparable===null)card.append(el('small','','Первый сохранённый замер — точка отсчёта.'));
+        else{
+          card.append(el('p','',`Новые ролики: ${fmt(b.newVideos)} · новые авторы: ${fmt(b.newAuthors)} · сопоставимых роликов: ${fmt(b.comparable)} · не найдены в этой выдаче: ${fmt(b.missing)}`));
+          const wrap=el('div','social-table-wrap'),table=el('table','social-table'),head=el('tr');for(const h of ['Показатель','Всего в замере','Прирост','Сопоставимо']){const th=el('th','',h);th.scope='col';head.append(th);}table.append(head);
+          for(const [key,label] of [['views','Просмотры'],['likes','Лайки'],['comments','Комментарии'],['shares','Репосты'],['saves','Сохранения']]){const tr=el('tr');for(const value of [label,fmt(b.totals[key]),signed(b.deltas[key]),fmt(b.coverage[key])])tr.append(el('td','',value));table.append(tr);}wrap.append(table);card.append(wrap);
+          if(batches[i+1])card.append(el('small','',`От предыдущего замера: ${date(batches[i+1].time)} МСК`));
+        }
+        body.append(card);
+      }
+      if(platform==='all'){const a=el('a','outline','История обновлений YouTube →');const u=new URL(location.href);u.searchParams.set('platform','youtube');u.searchParams.set('mode','events');a.href=u.href;body.append(a);}
+    }
+    const buttons={};function draw(){body.replaceChildren();for(const [id,b] of Object.entries(buttons))b.setAttribute('aria-pressed',String(id===mode));({videos,authors,analysis,updates})[mode]();}for(const [id,label] of Object.entries(modes)){const b=el('button','outline',label);b.type='button';b.onclick=()=>{mode=id;const u=new URL(location.href);u.searchParams.set('mode',id);window.history.replaceState(null,'',u);draw();};buttons[id]=b;controls.append(b);}draw();
   }
   window.RemixSocial={setup,render};
 })();
