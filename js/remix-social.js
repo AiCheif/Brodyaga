@@ -76,9 +76,11 @@
       table(['Дата',...sources.flatMap(p=>[labels[p]+' · просмотры','Роликов','Δ к пред. замеру'])],records);
       if(platform==='all'){const a=el('a','outline','Подробная аналитика YouTube →');const url=new URL(location.href);url.searchParams.set('platform','youtube');url.searchParams.set('mode','analysis');a.href=url.href;body.append(a);}
     }
+    let updateScope='ugc';
     function updates(){
-      body.append(el('h3','','История обновлений TikTok'),el('p','social-note','Каждый успешный замер отдельно, время МСК. Прирост рассчитан только по роликам с известными показателями в обоих последовательных замерах; новые ролики и авторы — впервые обнаруженные, не обязательно опубликованные в этот период. Ролики Ники исключены.'));
-      const batches=window.RemixSocialMetrics.updates(history,rows),signed=v=>Number.isFinite(v)?(v>0?'+':'')+fmt(v):'—';
+      body.append(el('h3','','История обновлений TikTok'),el('p','social-note','Каждый успешный замер отдельно, время МСК. Прирост рассчитан только по роликам с известными показателями в обоих последовательных замерах; новые ролики и авторы — впервые обнаруженные, не обязательно опубликованные в этот период.'));
+      const filters=el('div','social-actions');for(const [id,label] of [['ugc','Ролики зрителей'],['own','Ролики Ники'],['all','Все ролики']]){const button=el('button','outline',label);button.type='button';button.setAttribute('aria-pressed',String(updateScope===id));button.onclick=()=>{updateScope=id;draw();};filters.append(button);}body.append(filters);
+      const batches=window.RemixSocialMetrics.updates(history,rows,updateScope),signed=v=>Number.isFinite(v)?(v>0?'+':'')+fmt(v):'—';
       if(!batches.length){body.append(el('p','','История пока отсутствует.'));return;}
       for(const [i,b] of batches.entries()){
         const card=el('article','social-platform-card');card.append(el('h3','',date(b.time)+' МСК'),el('p','',`${fmt(b.count)} роликов · ${fmt(b.accounts)} аккаунтов · ${fmt(b.totals.views)} просмотров`));

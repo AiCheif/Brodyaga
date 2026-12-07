@@ -6,6 +6,8 @@ assert.equal(stats.count,2); assert.equal(stats.views,150); assert.equal(stats.m
 assert.deepEqual(metrics.daily({snapshots:[{updatedAt:'2026-12-05T22:00:00Z',views:{a:42}}]},{videos:{'tiktok:a':[{measuredAt:'2026-12-06T14:00:00Z',views:100}],'tiktok:c':[{date:'2026-12-06',views:900}]}},rows),[{date:'2026-12-06',youtube:42,youtubeCount:1,tiktok:100,tiktokCount:1}]);
 const updates=metrics.updates({videos:{'tiktok:a':[{measuredAt:'2026-12-06T10:00:00Z',views:90,likes:9},{measuredAt:'2026-12-06T14:00:00Z',views:100,likes:10}],'tiktok:b':[{measuredAt:'2026-12-06T14:00:00Z',views:50,likes:null}],'tiktok:c':[{measuredAt:'2026-12-06T14:00:00Z',views:900}]}},rows);
 assert.equal(updates.length,2);assert.equal(updates[0].newVideos,1);assert.equal(updates[0].newAuthors,1);assert.equal(updates[0].deltas.views,10);assert.equal(updates[0].totals.views,150);assert.equal(updates[0].coverage.likes,1);assert.equal(updates[1].newVideos,null);
+const ownFixture={videos:{'tiktok:a':[{date:'2026-12-06',views:100}],'tiktok:c':[{date:'2026-12-07',views:900}]}};
+assert.equal(metrics.updates(ownFixture,rows,'own')[0].totals.views,900);assert.equal(metrics.updates(ownFixture,rows,'own')[1].totals.views,null);assert.equal(metrics.updates(ownFixture,rows,'all')[0].count,1);
 const tiktok = require('./social/adapters/tiktok');
 assert.deepEqual(tiktok.buildInput(['7714746621170436872','7713177296463203080'],10).input.musics,['https://www.tiktok.com/music/original-sound-7714746621170436872','https://www.tiktok.com/music/original-sound-7713177296463203080']);
 assert.throws(()=>tiktok.extractSoundId('https://www.tiktok.com/@nika.moiseeva/video/7713177255169641748'));

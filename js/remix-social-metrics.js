@@ -17,12 +17,12 @@
     for(const [d,group] of perDay){const a=[...group.values()], row=days.get(d)||{date:d};row.tiktok=a.reduce((n,s)=>n+s.views,0);row.tiktokCount=a.length;days.set(d,row);}
     return [...days.values()].sort((a,b)=>b.date.localeCompare(a.date));
   }
-  function updates(history,rows){
-    const catalog=new Map(rows.filter(v=>v.platform==='tiktok'&&!v.isOriginalAuthor).map(v=>['tiktok:'+v.id,v]));
+  function updates(history,rows,scope='ugc'){
+    const catalog=new Map(rows.filter(v=>v.platform==='tiktok'&&(scope==='all'||Boolean(v.isOriginalAuthor)===(scope==='own'))).map(v=>['tiktok:'+v.id,v]));
     const batches=new Map(), seen=new Set(), seenAuthors=new Set();
     for(const [key,snaps] of Object.entries(history?.videos||{})){
-      if(!catalog.has(key))continue;
-      for(const s of snaps){const time=s.measuredAt||s.date;if(!time||!Number.isFinite(Date.parse(time)))continue;if(!batches.has(time))batches.set(time,new Map());batches.get(time).set(key,s);}
+      if(!key.startsWith('tiktok:'))continue;
+      for(const s of snaps){const time=s.measuredAt||s.date;if(!time||!Number.isFinite(Date.parse(time)))continue;if(!batches.has(time))batches.set(time,new Map());if(catalog.has(key))batches.get(time).set(key,s);}
     }
     const metricKeys=['views','likes','comments','shares','saves'], result=[];let previous=null;
     for(const [time,batch] of [...batches].sort((a,b)=>Date.parse(a[0])-Date.parse(b[0]))){
