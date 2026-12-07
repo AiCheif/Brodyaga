@@ -11,10 +11,46 @@
     const url=new URL(location.href), requested=url.searchParams.get('platform'), platform=Object.hasOwn(labels,requested)?requested:'youtube';
     const nav=$('rank-platforms'); nav.hidden=false;
     for (const [id,label] of Object.entries(labels)) {
-      const target=new URL(location.href); target.searchParams.set('song',project.id); target.searchParams.set('platform',id); target.searchParams.delete('note'); target.searchParams.delete('date');
-      const a=el('a','outline',label); a.href=target.href; if(id===platform)a.setAttribute('aria-current','page'); nav.append(a);
+      const target=new URL(location.href); target.searchParams.set('song',project.id); target.searchParams.set('platform',id); target.searchParams.delete('scope');
+      const a=el('a','outline',label); a.dataset.platform=id;a.href=target.href; if(id===platform)a.setAttribute('aria-current','page'); nav.append(a);
     }
+    updateLinks();
     return platform;
+  }
+  function updateLinks(){
+    const url=new URL(location.href),mode=url.searchParams.get('mode')||'events';
+    for(const a of $('rank-platforms').querySelectorAll('a[data-platform]')){
+      const target=new URL(a.href),platform=a.dataset.platform;target.search=url.search;target.searchParams.set('song',new URL(a.href).searchParams.get('song'));target.searchParams.set('platform',platform);target.searchParams.delete('scope');
+      if(platform==='all'){target.searchParams.set('mode',['videos','authors','analysis'].includes(mode)?mode:mode==='updates'?'updates':'analysis');target.searchParams.delete('note');target.searchParams.delete('date');}
+      else if(mode==='updates')target.searchParams.set('mode','events');
+      a.href=target.href;
+    }
+    for(const a of $('rank-platform-scope').querySelectorAll('a[data-scope]')){const target=new URL(location.href);target.searchParams.set('scope',a.dataset.scope);a.href=target.href;}
+  }
+  function renderScope(project,scope,data){
+    const nav=$('rank-platform-scope');nav.hidden=false;
+    for(const [id,label,count] of [['ugc','Ремиксы зрителей',data.ugcCount],['own','Ролики Ники',data.ownCount]]){const a=el('a','outline',`${label} · ${fmt(count)}`);a.dataset.scope=id;if(scope===id)a.setAttribute('aria-current','page');nav.append(a);}
+    updateLinks();
+    const status=$('rank-platform-status');status.hidden=false;
+    status.textContent='TikTok: ролики Ники и ремиксы зрителей учитываются раздельно. Прирост за период доступен только при наличии сопоставимых замеров.';
+    if(['error','empty_warning'].includes(data.source.lastRunStatus))status.textContent+=' Последний сбор не дал подтверждённых данных.';
+  }
+  function rankTable(headers,records){
+    const wrap=el('div','rank-history-table-wrap'),table=el('table','rank-history-table'),head=el('thead'),hr=el('tr'),body=el('tbody');
+    for(const h of headers){const th=el('th','',h);th.scope='col';hr.append(th);}head.append(hr);table.append(head);
+    for(const record of records){const row=el('tr');for(const value of record){const td=el('td');if(value instanceof Node)td.append(value);else td.textContent=value;row.append(td);}body.append(row);}table.append(body);wrap.append(table);return wrap;
+  }
+  function appendBatchHistory(root,track,history,scope){
+    const rows=Object.values(track.videos||{}).filter(v=>v.platform==='tiktok'),batches=window.RemixSocialMetrics.updates(history,rows,scope);
+    const section=el('details','rank-analysis-panel');section.append(el('summary','','Все показатели по обновлениям TikTok'),el('p','rank-analysis-note','Прирост рассчитан только по роликам с обоими последовательными замерами; впервые найденные ролики не включены в прирост.'));
+    for(const b of batches){const card=el('section','social-platform-card');card.append(el('h3','',date(b.time)+' МСК'),el('p','',`${fmt(b.count)} роликов · ${fmt(b.accounts)} авторов · новых обнаружено: ${fmt(b.newVideos)} · не найдено: ${fmt(b.missing)}`));card.append(rankTable(['Показатель','Всего','Прирост','Сопоставлено'],[['views','Просмотры'],['likes','Лайки'],['comments','Комментарии'],['shares','Репосты'],['saves','Сохранения']].map(([key,label])=>[label,fmt(b.totals[key]),Number.isFinite(b.deltas[key])?(b.deltas[key]>0?'+':'')+fmt(b.deltas[key]):'—',fmt(b.coverage[key])])));section.append(card);}
+    if(!batches.length)section.append(el('p','rank-empty','История пока недоступна.'));root.append(section);
+  }
+  function appendSoundComparison(root,project,videos,scope){
+    const section=el('section','rank-analysis-panel');section.append(el('h3','', 'Сниппеты TikTok'),el('p','rank-analysis-note','Звуки опубликованы в разное время. Суммарные просмотры не показывают преимущество одного сниппета над другим.'));
+    const metrics=window.RemixSocialMetrics,rows=videos.map(v=>({author:{id:v.channelId},current:v,soundId:v.soundId}));
+    section.append(rankTable(['Сниппет','Роликов','Просмотров','Медиана','Лайков','Репостов','Сохранений'],(project.social.sounds||[]).map(s=>{const a=metrics.summarize(rows.filter(v=>v.soundId===s.id));return [link(s.url,s.title+' ↗'),...['count','views','median','likes','shares','saves'].map(k=>fmt(a[k]))];})));
+    const unknown=rows.filter(v=>!(project.social.sounds||[]).some(s=>s.id===v.soundId)).length;if(unknown)section.append(el('p','rank-analysis-note',`Роликов без подтверждённого звука: ${unknown}.`));root.append(section);
   }
   async function render(project, platform) {
     document.querySelector('.rank-section').classList.add('rank-social-active');
@@ -95,7 +131,7 @@
       }
       if(platform==='all'){const a=el('a','outline','История обновлений YouTube →');const u=new URL(location.href);u.searchParams.set('platform','youtube');u.searchParams.set('mode','events');a.href=u.href;body.append(a);}
     }
-    const buttons={};function draw(){body.replaceChildren();for(const [id,b] of Object.entries(buttons))b.setAttribute('aria-pressed',String(id===mode));({videos,authors,analysis,updates})[mode]();}for(const [id,label] of Object.entries(modes)){const b=el('button','outline',label);b.type='button';b.onclick=()=>{mode=id;const u=new URL(location.href);u.searchParams.set('mode',id);window.history.replaceState(null,'',u);draw();};buttons[id]=b;controls.append(b);}draw();
+    const buttons={};function draw(){body.replaceChildren();for(const [id,b] of Object.entries(buttons))b.setAttribute('aria-pressed',String(id===mode));({videos,authors,analysis,updates})[mode]();}for(const [id,label] of Object.entries(modes)){const b=el('button','outline',label);b.type='button';b.onclick=()=>{mode=id;const u=new URL(location.href);u.searchParams.set('mode',id);window.history.replaceState(null,'',u);updateLinks();draw();};buttons[id]=b;controls.append(b);}draw();
   }
-  window.RemixSocial={setup,render};
+  window.RemixSocial={setup,render,renderScope,updateLinks,appendBatchHistory,appendSoundComparison};
 })();

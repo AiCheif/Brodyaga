@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="css/site-themes.css">
   <link rel="stylesheet" href="css/site-common.css?v=12">
   <link rel="stylesheet" href="css/remixes.css?v=10">
-  <link rel="stylesheet" href="css/remix-social.css?v=3">
+  <link rel="stylesheet" href="css/remix-social.css?v=4">
   <link rel="stylesheet" href="css/remix-events.css?v=2">
   <link rel="stylesheet" href="css/remix-studies.css?v=5">
   <link rel="stylesheet" href="css/remix-journal.css?v=1">
@@ -37,11 +37,13 @@
 <div class="rank-projects-label">Выбрать проект</div><div class="rank-projects" id="rank-projects" aria-label="Проекты"></div>
 <h2 id="rank-song">Песня</h2><p id="rank-load-error" class="rank-load-error" role="status" hidden></p>
 <nav id="rank-platforms" class="rank-platforms" aria-label="Площадки" hidden></nav>
+<nav id="rank-platform-scope" class="rank-platforms" aria-label="Тип роликов" hidden></nav>
+<p id="rank-platform-status" class="rank-analysis-note" hidden></p>
 <section id="rank-social" hidden></section>
   <details id="remix-candidate-panel" hidden><summary id="remix-candidate-summary">Кандидаты</summary><p id="remix-candidate-time"></p><div id="remix-candidate-list"></div></details>
 <div class="rank-data-status"><strong id="rank-updated">Загрузка статистики…</strong><span id="rank-freshness" hidden>Ожидает обновления (данные старше суток)</span></div>
 <div class="rank-stats" aria-label="Общая статистика">
-<div><strong id="rank-videos">-</strong><span>Shorts</span></div><div><strong id="rank-authors">-</strong><span>Авторов</span></div><div><strong id="rank-views">-</strong><span>Просмотров</span></div><div><strong id="rank-best">-</strong><span id="rank-best-label">Макс. просмотров</span><a id="rank-best-link" target="_blank" rel="noopener noreferrer" hidden>Макс. просмотров</a></div>
+<div><strong id="rank-videos">-</strong><span id="rank-video-label">Роликов</span></div><div><strong id="rank-authors">-</strong><span>Авторов</span></div><div><strong id="rank-views">-</strong><span>Просмотров</span></div><div><strong id="rank-best">-</strong><span id="rank-best-label">Макс. просмотров</span><a id="rank-best-link" target="_blank" rel="noopener noreferrer" hidden>Макс. просмотров</a></div>
 </div>
 <details class="rank-metric-help"><summary>Как считаются просмотры?</summary><p>Всего — просмотры с публикации. За 24 часа и за 7 дней — прирост к указанной дате сбора статистики. Для более новых роликов — все просмотры с публикации. Знак ≈ означает, что использован снимок, близкий к началу периода (до 2 часов для суток и до 12 часов для недели). Если подходящего снимка нет, показывается «Нет данных». В среднем за сутки — все просмотры, делённые на возраст ролика в днях (минимум одни сутки).</p></details>
 <div id="rank-mode-start"></div><div class="rank-mode brodyaga-tabs" role="group" aria-label="Разделы ремиксов"><button class="outline" id="rank-mode-events" aria-pressed="true">События</button><button class="outline" id="rank-mode-research" aria-pressed="false">Исследования</button><button class="outline" id="rank-mode-videos" aria-pressed="false">Ролики</button><button class="outline" id="rank-mode-authors" aria-pressed="false">Авторы</button><button class="outline" id="rank-mode-analysis" aria-pressed="false">Аналитика</button><button class="outline" id="rank-mode-classify" aria-pressed="false" title="Классификация роликов">Разметка</button><button class="outline" id="rank-mode-journal" aria-pressed="false">Журнал</button></div>
@@ -75,11 +77,12 @@
 <script src="js/remix-journal.js?v=1"></script>
 <script src="js/remix-analysis-layout.js?v=1"></script>
 <script src="js/remix-catalog.js?v=1"></script>
-<script src="js/remix-classify.js?v=8"></script>
-<script src="js/remix-events.js?v=4"></script>
+<script src="js/remix-classify.js?v=9"></script>
+<script src="js/remix-events.js?v=5"></script>
 <script src="js/remix-social-metrics.js?v=3"></script>
-<script src="js/remix-social.js?v=4"></script>
-<script src="js/remixes.js?v=35"></script>
-<script src="js/remix-candidates.js?v=3"></script>
+<script src="js/remix-platform.js?v=1"></script>
+<script src="js/remix-social.js?v=5"></script>
+<script src="js/remixes.js?v=36"></script>
+<script src="js/remix-candidates.js?v=4"></script>
 <script src="js/app-install.js?v=1"></script>
 </body></html>

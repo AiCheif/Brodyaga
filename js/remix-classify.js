@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const key='brodyaga-remix-classifications-v1',day=86400000;
+  const isTikTok=new URLSearchParams(location.search).get('platform')==='tiktok',key=isTikTok?'brodyaga-tiktok-classifications-v1':'brodyaga-remix-classifications-v1',day=86400000;
   const fields={
     format:{label:'Основной формат',options:{performance:'Исполнение',story:'Мини-история',humor:'Юмор',clip:'Музыкальный клип',promo:'Проморолик',other:'Другое',unknown:'Не определено'}},
     nika:{label:'Ника в кадре',options:{real:'Да, реальная съёмка',image:'Образ / фото / ИИ',no:'Нет',unknown:'Не определено'}},
@@ -27,10 +27,10 @@
   const newFields=['media','subjects','nikaMedia','nikaSource','composition','motion','effects','opening','confidence'];
   const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n;};
   const fmt=n=>Number.isFinite(n)?n.toLocaleString('ru-RU'):'—';
-  const validId=id=>/^[\w-]{11}$/.test(id);
+  const validId=id=>isTikTok?/^\d{19}$/.test(id):/^[\w-]{11}$/.test(id);
   let published={},local={},loaded=null,storageError=false;
   let samplesPromise;
-  async function loadSample(projectId){samplesPromise??=fetch('./Data/remixes/classification-samples.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('sample registry');return r.json();}).then(r=>r?.schemaVersion===1&&r.projects?r.projects:{}).catch(()=>{samplesPromise=null;return {};});const sample=(await samplesPromise)[projectId];return sample?.schemaVersion===1&&Array.isArray(sample.items)&&Array.isArray(sample.strata)?sample:null;}
+  async function loadSample(projectId){if(isTikTok)return null;samplesPromise??=fetch('./Data/remixes/classification-samples.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('sample registry');return r.json();}).then(r=>r?.schemaVersion===1&&r.projects?r.projects:{}).catch(()=>{samplesPromise=null;return {};});const sample=(await samplesPromise)[projectId];return sample?.schemaVersion===1&&Array.isArray(sample.items)&&Array.isArray(sample.strata)?sample:null;}
   function normalize(data){
     if(![1,2,3].includes(data?.schemaVersion)||!data.records||typeof data.records!=='object'||Array.isArray(data.records))throw Error('Неверный формат файла.');
     const records=Object.create(null);
@@ -58,10 +58,10 @@
   function persist(){try{localStorage.setItem(key,JSON.stringify({schemaVersion:3,records:local}));storageError=false;}catch{storageError=true;}return !storageError;}
   async function load(){
     if(!loaded)loaded=(async()=>{try{const raw=localStorage.getItem(key);if(raw)local=normalize(JSON.parse(raw));}catch{storageError=true;}
-      try{const response=await fetch('./Data/remixes/classifications.json',{cache:'no-cache'});if(!response.ok)throw Error('registry');published=normalize(await response.json());}catch{published={};}return merged();})();
+      try{const response=await fetch(isTikTok?'./Data/social/classifications/tiktok.json':'./Data/remixes/classifications.json',{cache:'no-cache'});if(!response.ok)throw Error('registry');published=normalize(await response.json());}catch{published={};}return merged();})();
     await loaded;return merged();
   }
-  function exportFile(){const blob=new Blob([JSON.stringify({schemaVersion:3,records:merged()},null,2)+'\n'],{type:'application/json'}),url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download='classifications.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+  function exportFile(){const blob=new Blob([JSON.stringify({schemaVersion:3,records:merged()},null,2)+'\n'],{type:'application/json'}),url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download=isTikTok?'tiktok-classifications.json':'classifications.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
   function queue(videos,records,end,age,order,show){
     const range={all:[0,Infinity],recent:[0,1],early:[1,3],mid:[3,7],older:[7,14],archive:[14,Infinity]}[age]||[0,Infinity];
     const clips=videos.filter(v=>validId(v.id)&&v.publishedAt).filter(v=>{if(age==='all')return true;const n=(end-Date.parse(v.publishedAt))/day;return n>=range[0]&&n<range[1];});
@@ -91,14 +91,15 @@
       updateProgress();content.replaceChildren();const records=merged(),clips=available();
       if(!clips.length){active=null;const msg=el('div','rank-empty',skipped.size?'В этой очереди больше нет роликов.':'В выбранной группе нет подходящих роликов.');if(skipped.size){const btn=el('button','outline','Вернуть пропущенные');btn.onclick=()=>{skipped.clear();offset=0;draw();};msg.append(btn);}content.append(msg);return;}
       const found=id?clips.findIndex(v=>v.id===id):-1;offset=found>=0?found:Math.min(offset,clips.length-1);const video=clips[offset];active=video.id;const prior=records[video.id];
-      const shell=el('div','rank-classify-grid'),preview=el('div','rank-classify-preview'),a=el('a','outline rank-classify-external','Открыть на YouTube ↗');
-      a.href=`https://www.youtube.com/shorts/${video.id}`;a.target='_blank';a.rel='noopener noreferrer';
+      const shell=el('div','rank-classify-grid'),preview=el('div','rank-classify-preview'),a=el('a','outline rank-classify-external',`Открыть на ${isTikTok?'TikTok':'YouTube'} ↗`);
+      a.href=isTikTok?video.url:`https://www.youtube.com/shorts/${video.id}`;a.target='_blank';a.rel='noopener noreferrer';
       const player=el('iframe','rank-classify-player');
       player.title=`YouTube: ${video.title||'Shorts'}`;
       player.src=`https://www.youtube.com/embed/${video.id}?playsinline=1&rel=0`;
       player.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
       player.allowFullscreen=true;player.referrerPolicy='strict-origin-when-cross-origin';
-      preview.append(player,a,el('strong','',video.title||'Shorts'),el('p','rank-analysis-note',isFixed()?'Статистика скрыта, чтобы не влиять на оценку содержания.':`${video.authorName||video.channelTitle||''} · ${fmt(video.views)} просмотров · ${fmt(video.likes)} лайков`),el('p','rank-analysis-note',`${offset+1} из ${clips.length} в очереди${prior?' · уже размечен':''}`));
+      if(isTikTok){if(video.thumbnail){const cover=el('img','rank-classify-cover');cover.src=video.thumbnail;cover.alt='Обложка ролика';preview.append(cover);}preview.append(el('p','rank-analysis-note','Откройте ролик на TikTok для просмотра, затем заполните разметку.'));}else preview.append(player);
+      preview.append(a,el('strong','',video.title||'Ролик'),el('p','rank-analysis-note',isFixed()?'Статистика скрыта, чтобы не влиять на оценку содержания.':`${video.authorName||video.channelTitle||''} · ${fmt(video.views)} просмотров · ${fmt(video.likes)} лайков`),el('p','rank-analysis-note',`${offset+1} из ${clips.length} в очереди${prior?' · уже размечен':''}`));
       const previous=el('button','outline','← Предыдущий'),next=el('button','outline','Пропустить →');previous.type=next.type='button';previous.disabled=offset===0;previous.onclick=()=>{offset--;draw(null,true);};next.onclick=()=>{if(show.value==='all'){offset=(offset+1)%clips.length;draw(null,true);}else{skipped.add(video.id);draw(null,true);}};const nav=el('div','rank-classify-actions');nav.append(previous,next);preview.append(nav);
       const form=el('form','rank-classify-form'),controls={};
       if(prior?.review?.length)form.append(el('p','rank-analysis-note','Уточните отмеченные поля. Старые значения сохранены в исходной разметке.'));
@@ -107,7 +108,7 @@
 if(!field.multi){const label=el('label','rank-classify-control'),input=el('select');input.required=name==='format';const placeholder=el('option','','Выберите…');placeholder.value='';input.append(placeholder);for(const [k,text] of Object.entries(field.options)){const o=el('option','',text);o.value=k;input.append(o);}input.value=prior?.[name]||'';label.append(el('span','',caption),input);controls[name]=()=>input.value||'unknown';form.append(label);}
         else{const group=el('fieldset','rank-classify-fieldset');group.append(el('legend','',caption));const options=el('div','rank-classify-chips'),checks=[];for(const [k,text] of Object.entries(field.options)){const label=el('label','rank-classify-chip'),input=el('input');input.type='checkbox';input.value=k;input.checked=prior?.[name]?.includes(k)||false;checks.push(input);input.onchange=()=>{if(!input.checked)return;if(k==='none'||k==='unknown')checks.forEach(c=>{if(c!==input)c.checked=false;});else checks.forEach(c=>{if(c.value==='none'||c.value==='unknown')c.checked=false;});};label.append(input,el('span','',text));options.append(label);}group.append(options);form.append(group);controls[name]=()=>{const values=checks.filter(c=>c.checked).map(c=>c.value);return values.length?values:['unknown'];};}
       }
-      const duration=el('input');duration.type='number';duration.min='1';duration.max='1800';duration.step='1';duration.placeholder='Неизвестно';const automatic=Number.isFinite(video.durationSeconds)&&video.durationSeconds>0;duration.value=automatic?Math.round(video.durationSeconds):prior?.durationSeconds||'';duration.readOnly=automatic;const label=el('label','rank-classify-control');label.append(el('span','',automatic?'Длительность, сек (из YouTube)':'Длительность, сек (если известна)'),duration);form.append(label);
+      const duration=el('input');duration.type='number';duration.min='1';duration.max='1800';duration.step='1';duration.placeholder='Неизвестно';const automatic=Number.isFinite(video.durationSeconds)&&video.durationSeconds>0;duration.value=automatic?Math.round(video.durationSeconds):prior?.durationSeconds||'';duration.readOnly=automatic;const label=el('label','rank-classify-control');label.append(el('span','',automatic?`Длительность, сек (из ${isTikTok?'TikTok':'YouTube'})`:'Длительность, сек (если известна)'),duration);form.append(label);
       const details={};for(const [name,caption] of [['description','Описание видеоряда'],['screenText','Текст с экрана']]){const input=el('textarea');input.rows=3;input.value=prior?.[name]||'';const l=el('label','rank-classify-control');l.append(el('span','',caption),input);form.append(l);details[name]=input;}
       const changes=el('input');changes.type='number';changes.min='0';changes.step='1';changes.value=prior?.sceneChanges??'';const changesLabel=el('label','rank-classify-control');changesLabel.append(el('span','','Число смен сцен (если известно)'),changes);form.append(changesLabel);
       const save=el('button','primary','Сохранить и далее →');save.type='submit';form.append(save);form.onsubmit=e=>{e.preventDefault();const record={...prior,updatedAt:new Date().toISOString(),review:[],method:'manual'};for(const [name,get] of Object.entries(controls)){record[name]=get();if(record[name]==='unknown'||record[name]?.includes('unknown'))record.review.push(name);}for(const [name,input] of Object.entries(details))record[name]=input.value.trim();if(changes.value!=='')record.sceneChanges=Number(changes.value);else delete record.sceneChanges;if(duration.value)record.durationSeconds=Number(duration.value);local={...local,[video.id]:record};const ok=persist();status.textContent=ok?'Разметка сохранена.':'Не удалось сохранить в браузере — экспортируйте JSON до выхода.';if(show.value==='all')offset=(offset+1)%clips.length;draw(null,true);};shell.append(preview,form);content.append(shell);if(scroll)shell.scrollIntoView({block:'start',behavior:'smooth'});
@@ -118,7 +119,7 @@ if(!field.multi){const label=el('label','rank-classify-control'),input=el('selec
   }
   async function appendAnalysis(root,videos,snapshots,updatedAt,projectId){
     const box=el('section','rank-analysis-panel');box.append(el('h3','','Эффективность форматов'));root.append(box);const [records,fixed]=await Promise.all([load(),loadSample(projectId)]);if(!root.contains(box))return;
-    const classified=videos.filter(v=>records[v.id]),startLink=el('a','outline rank-formats-link',classified.length?'Продолжить разметку →':'Начать разметку →');startLink.href=`remixes.html?song=${encodeURIComponent(projectId)}&mode=classify`;if(!classified.length){box.append(el('p','rank-analysis-note','Разметьте ролики во вкладке «Разметка». Здесь появится сравнение форматов и творческих признаков.'),startLink);return;}
+    const classified=videos.filter(v=>records[v.id]),startLink=el('a','outline rank-formats-link',classified.length?'Продолжить разметку →':'Начать разметку →');const target=new URL(location.href);target.searchParams.set('mode','classify');target.searchParams.set('song',projectId);startLink.href=target.href;if(!classified.length){box.append(el('p','rank-analysis-note','Разметьте ролики во вкладке «Разметка». Здесь появится сравнение форматов и творческих признаков.'),startLink);return;}
     const controls=el('div','rank-classify-toolbar'),fieldSelect=el('select'),ageSelect=el('select'),poolSelect=el('select');
     const add=(node,label,choices,selected)=>{const wrapper=el('label','rank-classify-control');wrapper.append(el('span','',label),node);for(const [value,text] of Object.entries(choices)){const option=el('option','',text);option.value=value;node.append(option);}node.value=selected;controls.append(wrapper);};
     add(fieldSelect,'Признак',Object.fromEntries(Object.entries(fields).map(([k,f])=>[k,f.label.replace(' (можно несколько)','')])),'visuals');

@@ -22,7 +22,7 @@
   function collect(videos,authors,snapshots,updatedAt,period='latest'){
     const end=Date.parse(updatedAt),result={events:[],start:null,end,coverage:0,growth:0,newCount:0,total:0};
     if(!Number.isFinite(end))return result;
-    const current=Object.fromEntries(videos.filter(v=>known(v.views)).map(v=>[v.id,v.views]));
+    const current=Object.fromEntries(videos.filter(v=>known(v.views)&&(v.platform!=='tiktok'||Date.parse(v.observedAt)===end)).map(v=>[v.id,v.views]));
     const points=new Map();
     for(const s of snapshots){const t=Date.parse(s.updatedAt);if(Number.isFinite(t)&&t<end)points.set(t,{time:t,views:s.views||{}});}
     const series=[...points.values()].sort((a,b)=>a.time-b.time);series.push({time:end,views:current});
@@ -34,7 +34,7 @@
     const firstByAuthor=new Map();
     for(const a of authors){const first=(a.videoIds||[]).map(id=>byId.get(id)).filter(v=>v&&Number.isFinite(Date.parse(v.publishedAt))).sort((a,b)=>Date.parse(a.publishedAt)-Date.parse(b.publishedAt))[0];if(first)firstByAuthor.set(first.id,a.name);}
     for(const v of videos){
-      if(!known(v.views))continue;
+      if(!known(current[v.id]))continue;
       const pub=Date.parse(v.publishedAt),fresh=pub>start.time&&pub<=end;
       const past=series.filter(s=>known(s.views[v.id]));
       const base=known(start.views[v.id])?start.views[v.id]:null;
@@ -87,7 +87,7 @@
     select.setAttribute('aria-label','Выберите обновление');
     for(const [i,p] of entries.entries()){const o=el('option','',`${date(p.time)} МСК${i===0?' · последнее':''}${p.snapshot.collectionMode==='add-only'?' · добавление роликов':''}`);o.value=String(i);select.append(o);}
     older.type=newer.type='button';journal.append(el('strong','','История обновлений'),select,older,newer);journal.hidden=true;
-    if(!preview)container.append(el('p','rank-analysis-note','Автоматическая сводка заметных изменений по сохранённым замерам. Не рейтинг авторов и не объяснение алгоритмов YouTube.'),toolbar);
+    if(!preview)container.append(el('p','rank-analysis-note','Автоматическая сводка заметных изменений по сохранённым замерам. Не рейтинг авторов и не объяснение алгоритмов площадки.'),toolbar);
     if(!preview)container.append(journal);
     container.append(body);
     function draw(period){
@@ -101,9 +101,9 @@
       if(!r.events.length){body.append(el('p','rank-empty','Заметных событий не обнаружено.'));return;}
       const list=el('div','rank-events-list');body.append(list);
       function add(e){const card=el('article',`rank-event-card rank-event-${e.type}`),copy=el('div','rank-event-copy');
-        if(e.video){const a=el('a','rank-event-thumb');a.href=`https://www.youtube.com/shorts/${encodeURIComponent(e.video.id)}`;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label','Открыть ролик');const img=el('img');img.src=`https://i.ytimg.com/vi/${encodeURIComponent(e.video.id)}/hqdefault.jpg`;img.alt='';img.loading='lazy';a.append(img);card.append(a);}
+        if(e.video){const a=el('a','rank-event-thumb');a.href=e.video.url||`https://www.youtube.com/shorts/${encodeURIComponent(e.video.id)}`;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label','Открыть ролик');const thumb=e.video.thumbnail||(e.video.platform!=='tiktok'?`https://i.ytimg.com/vi/${encodeURIComponent(e.video.id)}/hqdefault.jpg`:null);if(thumb){const img=el('img');img.src=thumb;img.alt='';img.loading='lazy';img.addEventListener('error',()=>img.remove());a.append(img);card.append(a);}}
         copy.append(el('strong','rank-event-label',e.label),el('p','rank-event-detail',e.detail));
-        if(e.video){const name=el('a','rank-analysis-link rank-event-title',e.video.title||'Shorts');name.href=`https://www.youtube.com/shorts/${encodeURIComponent(e.video.id)}`;name.target='_blank';name.rel='noopener noreferrer';copy.append(name,el('small','',e.video.authorName||e.video.channelTitle||''));const history=el('button','outline rank-event-history','История ↗');history.type='button';history.addEventListener('click',()=>showHistory(e.video));copy.append(history);}
+        if(e.video){const name=el('a','rank-analysis-link rank-event-title',e.video.title||'Ролик');name.href=e.video.url||`https://www.youtube.com/shorts/${encodeURIComponent(e.video.id)}`;name.target='_blank';name.rel='noopener noreferrer';copy.append(name,el('small','',e.video.authorName||e.video.channelTitle||''));const history=el('button','outline rank-event-history','История ↗');history.type='button';history.addEventListener('click',()=>showHistory(e.video));copy.append(history);}
         copy.append(el('small','rank-event-date',date(e.time)+' МСК'));card.append(copy);list.append(card);}
       const limit=preview?3:12;const visible=preview?r.events.filter((e,i,all)=>!e.video||all.findIndex(other=>other.video?.id===e.video.id)===i):r.events;visible.slice(0,limit).forEach(add);
       if(!preview&&r.events.length>limit){const more=el('button','outline',`Показать ещё (${r.events.length-limit})`);more.addEventListener('click',()=>{r.events.slice(limit).forEach(add);more.remove();});body.append(more);}

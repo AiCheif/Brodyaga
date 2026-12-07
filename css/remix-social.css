@@ -1,5 +1,5 @@
 .rank-platforms{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 1rem}
-.rank-platforms[hidden],#rank-social[hidden]{display:none}
+.rank-platforms[hidden],#rank-social[hidden],#rank-platform-status[hidden]{display:none}
 .rank-platforms a[aria-current=page]{background:var(--accent,#b73550);color:#fff;border-color:transparent}
 .rank-social-active :is(.rank-data-status,.rank-stats,.rank-metric-help,#rank-mode-start,#rank-mode-start + .rank-mode,#remix-candidate-panel,#rank-create){display:none!important}
 .social-platform-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:.75rem}
@@ -21,3 +21,4 @@
 .social-author{margin-block:.5rem}.social-author summary{cursor:pointer}.social-author[open] summary{margin-bottom:.75rem}
 .social-table{width:100%;border-collapse:collapse;font-size:.9rem}.social-table td,.social-table th{text-align:left;padding:.6rem .4rem;border-bottom:1px solid var(--border,rgba(160,130,130,.4))}
 .social-table-wrap{overflow-x:auto;margin-bottom:1rem}.social-table-wrap .social-table{min-width:380px}.social-table th:not(:first-child),.social-table td:not(:first-child){text-align:right}.social-table th a{white-space:normal}
+.rank-classify-cover{display:block;width:100%;max-height:420px;object-fit:contain;border-radius:10px}

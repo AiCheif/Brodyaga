@@ -1,6 +1,6 @@
 (() => {
   const panel = document.getElementById('remix-candidate-panel');
-  if (!panel) return;
+  if (!panel || ['tiktok','all'].includes(new URLSearchParams(location.search).get('platform'))) return;
   const storageKey = 'brodyaga-candidate-decisions-v1';
   let decisions = {};
   try { decisions = JSON.parse(localStorage.getItem(storageKey) || '{}'); } catch {}
