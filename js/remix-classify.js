@@ -12,6 +12,19 @@
     cta:{label:'Призыв внутри видео (можно несколько)',multi:true,options:{presave:'Пресейв / слушать песню',remix:'Снять ремикс',subscribe:'Подписаться',comment:'Комментарий / лайк',none:'Нет призыва',unknown:'Не определено'}},
     publicationCta:{label:'Призыв в заголовке / описании (можно несколько)',multi:true,options:{presave:'Пресейв / слушать песню',remix:'Снять ремикс',subscribe:'Подписаться',comment:'Комментарий / лайк',none:'Нет призыва',unknown:'Не определено'}}
   };
+  Object.assign(fields,{
+    media:{label:'Основа видеоряда',multi:true,options:{footage:'Видеосъёмка',photo:'Фото',graphic:'Графика',ai:'ИИ (подтверждено)',unknown:'Не определено'}},
+    subjects:{label:'Объекты в кадре',multi:true,options:{nika:'Ника',people:'Другие люди',animals:'Животные',nature:'Природа',city:'Город / здания',objects:'Предметы',cover:'Обложка',unknown:'Не определено'}},
+    nikaMedia:{label:'Как показана Ника',multi:true,options:{video:'Видео',photo:'Фотография',stylized:'Стилизованный образ',none:'Нет',unknown:'Не определено'}},
+    nikaSource:{label:'Материалы Ники',multi:true,options:{snippet:'Сниппет',stream:'Эфир',studio:'Студия',photoshoot:'Фотосессия',sign:'Сигна',cover:'Обложка',other:'Другие съёмки',none:'Нет',unknown:'Не определено'}},
+    composition:{label:'Композиция',multi:true,options:{full:'Полный экран',overlay:'Наложение',collage:'Коллаж',split:'Разделённый экран',inset:'Картинка в картинке',unknown:'Не определено'}},
+    motion:{label:'Динамика',multi:true,options:{still:'Неподвижное изображение',continuous:'Непрерывная съёмка',animation:'Анимация / движение изображения',cuts:'Смена сцен',unknown:'Не определено'}},
+    effects:{label:'Визуальные эффекты',multi:true,options:{snow:'Снег',glow:'Свечение',particles:'Частицы',frame:'Рамки',transitions:'Переходы',other:'Другие',none:'Нет',unknown:'Не определено'}},
+    opening:{label:'Начальный кадр',multi:true,options:{face:'Лицо',person:'Человек',nature:'Пейзаж',city:'Город',objects:'Предметы',text:'Текст',cover:'Обложка',other:'Другое',unknown:'Не определено'}},
+    confidence:{label:'Уверенность разметки',options:{high:'Высокая',medium:'Средняя',low:'Низкая',unknown:'Не определено'}}
+  });
+  fields.themes.options.holiday='Праздники';fields.overlay.options.date='Дата премьеры';fields.overlay.options.other='Другой текст';fields.cta.options.poll='Опрос / реакция';fields.publicationCta.options.poll='Опрос / реакция';
+  const newFields=['media','subjects','nikaMedia','nikaSource','composition','motion','effects','opening','confidence'];
   const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n;};
   const fmt=n=>Number.isFinite(n)?n.toLocaleString('ru-RU'):'—';
   const validId=id=>/^[\w-]{11}$/.test(id);
@@ -19,32 +32,36 @@
   let samplesPromise;
   async function loadSample(projectId){samplesPromise??=fetch('./Data/remixes/classification-samples.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('sample registry');return r.json();}).then(r=>r?.schemaVersion===1&&r.projects?r.projects:{}).catch(()=>{samplesPromise=null;return {};});const sample=(await samplesPromise)[projectId];return sample?.schemaVersion===1&&Array.isArray(sample.items)&&Array.isArray(sample.strata)?sample:null;}
   function normalize(data){
-    if(![1,2].includes(data?.schemaVersion)||!data.records||typeof data.records!=='object'||Array.isArray(data.records))throw Error('Неверный формат файла.');
+    if(![1,2,3].includes(data?.schemaVersion)||!data.records||typeof data.records!=='object'||Array.isArray(data.records))throw Error('Неверный формат файла.');
     const records=Object.create(null);
     for(const [id,raw] of Object.entries(data.records)){
       let input=raw;
       if(!validId(id)||!input||typeof input!=='object')throw Error('Некорректная запись: '+id);
       if(data.schemaVersion===1){const original=Array.isArray(input.overlay)&&input.overlay.includes('original');const overlay=original?input.overlay.filter(v=>v!=='original'):input.overlay;input={...input,sourceClip:'unknown',overlay:overlay?.length?overlay:['unknown'],cta:['unknown'],publicationCta:['unknown'],legacy:{overlay:input.overlay,cta:input.cta},review:[...(original?['overlay']:[]),'cta','publicationCta']};}
       const rec={updatedAt:typeof input.updatedAt==='string'&&Number.isFinite(Date.parse(input.updatedAt))?input.updatedAt:'1970-01-01T00:00:00Z'};
+      input={...input};for(const name of newFields)if(input[name]==null)input[name]=fields[name].multi?['unknown']:'unknown';
       for(const [name,field] of Object.entries(fields)){
         const value=input[name];if(field.multi){if(!Array.isArray(value)||!value.length||value.some(v=>!Object.hasOwn(field.options,v)))throw Error('Некорректное поле: '+name);const unique=[...new Set(value)];if(unique.length>1&&(unique.includes('unknown')||unique.includes('none')))throw Error('Несовместимые признаки: '+name);rec[name]=unique;}
         else {if(!Object.hasOwn(field.options,value))throw Error('Некорректное поле: '+name);rec[name]=value;}
       }
       if(input.durationSeconds!=null){if(!Number.isFinite(input.durationSeconds)||input.durationSeconds<=0||input.durationSeconds>1800)throw Error('Некорректная длительность');rec.durationSeconds=input.durationSeconds;}
-      if(input.legacy){rec.legacy={overlay:input.legacy.overlay,cta:input.legacy.cta};}
-      if(Array.isArray(input.review))rec.review=[...new Set(input.review.filter(v=>Object.hasOwn(fields,v)))];
+      if(input.legacy)rec.legacy=input.legacy;
+      if(input.previous)rec.previous=input.previous;
+      for(const name of ['description','screenText','method'])if(typeof input[name]==='string')rec[name]=input[name];
+      if(Number.isInteger(input.sceneChanges)&&input.sceneChanges>=0)rec.sceneChanges=input.sceneChanges;
+      rec.review=[...new Set([...(Array.isArray(input.review)?input.review.filter(v=>Object.hasOwn(fields,v)):[]),...newFields.filter(n=>fields[n].multi?rec[n].includes('unknown'):rec[n]==='unknown')])];
       records[id]=rec;
     }
     return records;
   }
   function merged(){const result={...published};for(const [id,rec] of Object.entries(local))if(!result[id]||Date.parse(rec.updatedAt)>Date.parse(result[id].updatedAt))result[id]=rec;return result;}
-  function persist(){try{localStorage.setItem(key,JSON.stringify({schemaVersion:2,records:local}));storageError=false;}catch{storageError=true;}return !storageError;}
+  function persist(){try{localStorage.setItem(key,JSON.stringify({schemaVersion:3,records:local}));storageError=false;}catch{storageError=true;}return !storageError;}
   async function load(){
     if(!loaded)loaded=(async()=>{try{const raw=localStorage.getItem(key);if(raw)local=normalize(JSON.parse(raw));}catch{storageError=true;}
       try{const response=await fetch('./Data/remixes/classifications.json',{cache:'no-cache'});if(!response.ok)throw Error('registry');published=normalize(await response.json());}catch{published={};}return merged();})();
     await loaded;return merged();
   }
-  function exportFile(){const blob=new Blob([JSON.stringify({schemaVersion:2,records:merged()},null,2)+'\n'],{type:'application/json'}),url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download='classifications.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+  function exportFile(){const blob=new Blob([JSON.stringify({schemaVersion:3,records:merged()},null,2)+'\n'],{type:'application/json'}),url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download='classifications.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
   function queue(videos,records,end,age,order,show){
     const range={all:[0,Infinity],recent:[0,1],early:[1,3],mid:[3,7],older:[7,14],archive:[14,Infinity]}[age]||[0,Infinity];
     const clips=videos.filter(v=>validId(v.id)&&v.publishedAt).filter(v=>{if(age==='all')return true;const n=(end-Date.parse(v.publishedAt))/day;return n>=range[0]&&n<range[1];});
@@ -55,7 +72,7 @@
     return visible(sorted);
   }
   async function render(root,videos,updatedAt,projectId){
-    root.replaceChildren(el('h2','','Классификация роликов'),el('p','rank-analysis-note','Разметка 2.0: отдельно оценивайте содержимое видео и оформление публикации. Для старых записей используйте фильтр «Требуют уточнения». Разметка сохраняется в этом браузере. Экспортируйте JSON для публикации в общем каталоге.'));
+    root.replaceChildren(el('h2','','Классификация роликов'),el('p','rank-analysis-note','Разметка 3.0: расширенные визуальные признаки, начальный кадр и описание. Старые записи сохранены; новые поля требуют уточнения. Разметка сохраняется в браузере. Экспортируйте JSON для публикации.'));
     const loading=el('p','rank-analysis-note','Загрузка разметки…');root.append(loading);const [,sample]=await Promise.all([load(),loadSample(projectId)]);if(!root.contains(loading))return;loading.remove();
     const end=Date.parse(updatedAt),bar=el('div','rank-classify-toolbar'),age=el('select'),order=el('select'),show=el('select');
     function select(node,label,choices,value){node.setAttribute('aria-label',label);for(const [k,text] of Object.entries(choices)){const o=el('option','',text);o.value=k;node.append(o);}node.value=value;const box=el('label','rank-classify-control');box.append(el('span','',label),node);bar.append(box);}
@@ -91,7 +108,9 @@ if(!field.multi){const label=el('label','rank-classify-control'),input=el('selec
         else{const group=el('fieldset','rank-classify-fieldset');group.append(el('legend','',caption));const options=el('div','rank-classify-chips'),checks=[];for(const [k,text] of Object.entries(field.options)){const label=el('label','rank-classify-chip'),input=el('input');input.type='checkbox';input.value=k;input.checked=prior?.[name]?.includes(k)||false;checks.push(input);input.onchange=()=>{if(!input.checked)return;if(k==='none'||k==='unknown')checks.forEach(c=>{if(c!==input)c.checked=false;});else checks.forEach(c=>{if(c.value==='none'||c.value==='unknown')c.checked=false;});};label.append(input,el('span','',text));options.append(label);}group.append(options);form.append(group);controls[name]=()=>{const values=checks.filter(c=>c.checked).map(c=>c.value);return values.length?values:['unknown'];};}
       }
       const duration=el('input');duration.type='number';duration.min='1';duration.max='1800';duration.step='1';duration.placeholder='Неизвестно';const automatic=Number.isFinite(video.durationSeconds)&&video.durationSeconds>0;duration.value=automatic?Math.round(video.durationSeconds):prior?.durationSeconds||'';duration.readOnly=automatic;const label=el('label','rank-classify-control');label.append(el('span','',automatic?'Длительность, сек (из YouTube)':'Длительность, сек (если известна)'),duration);form.append(label);
-      const save=el('button','primary','Сохранить и далее →');save.type='submit';form.append(save);form.onsubmit=e=>{e.preventDefault();const record={updatedAt:new Date().toISOString(),...(prior?.legacy?{legacy:prior.legacy}:{}),review:[]};for(const [name,get] of Object.entries(controls))record[name]=get();if(duration.value)record.durationSeconds=Number(duration.value);local={...local,[video.id]:record};const ok=persist();status.textContent=ok?'Разметка сохранена.':'Не удалось сохранить в браузере — экспортируйте JSON до выхода.';if(show.value==='all')offset=(offset+1)%clips.length;draw(null,true);};shell.append(preview,form);content.append(shell);if(scroll)shell.scrollIntoView({block:'start',behavior:'smooth'});
+      const details={};for(const [name,caption] of [['description','Описание видеоряда'],['screenText','Текст с экрана']]){const input=el('textarea');input.rows=3;input.value=prior?.[name]||'';const l=el('label','rank-classify-control');l.append(el('span','',caption),input);form.append(l);details[name]=input;}
+      const changes=el('input');changes.type='number';changes.min='0';changes.step='1';changes.value=prior?.sceneChanges??'';const changesLabel=el('label','rank-classify-control');changesLabel.append(el('span','','Число смен сцен (если известно)'),changes);form.append(changesLabel);
+      const save=el('button','primary','Сохранить и далее →');save.type='submit';form.append(save);form.onsubmit=e=>{e.preventDefault();const record={...prior,updatedAt:new Date().toISOString(),review:[],method:'manual'};for(const [name,get] of Object.entries(controls)){record[name]=get();if(record[name]==='unknown'||record[name]?.includes('unknown'))record.review.push(name);}for(const [name,input] of Object.entries(details))record[name]=input.value.trim();if(changes.value!=='')record.sceneChanges=Number(changes.value);else delete record.sceneChanges;if(duration.value)record.durationSeconds=Number(duration.value);local={...local,[video.id]:record};const ok=persist();status.textContent=ok?'Разметка сохранена.':'Не удалось сохранить в браузере — экспортируйте JSON до выхода.';if(show.value==='all')offset=(offset+1)%clips.length;draw(null,true);};shell.append(preview,form);content.append(shell);if(scroll)shell.scrollIntoView({block:'start',behavior:'smooth'});
     }
     file.onchange=async()=>{try{const selected=file.files[0];if(!selected)return;const incoming=normalize(JSON.parse(await selected.text())),current=merged();let n=0;for(const [id,rec] of Object.entries(incoming)){if(!current[id]||Date.parse(rec.updatedAt)>Date.parse(current[id].updatedAt)){local[id]=rec;n++;}}const ok=persist();status.textContent=`Импортировано: ${n}. ${ok?'':'Сохранение недоступно — экспортируйте JSON.'}`;draw(active);}catch(error){status.textContent='Ошибка импорта: '+error.message;}finally{file.value='';}};
     const updateAge=()=>{age.disabled=isFixed();if(age.disabled)age.value='all';};for(const input of [age,order,show])input.onchange=()=>{updateAge();skipped.clear();offset=0;draw();};updateAge();

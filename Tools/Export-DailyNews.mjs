@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { parseCatalog } from './Update-Shorts.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dayMs = 86400000;
@@ -14,7 +15,25 @@ const latest = (list, time) => list.filter(s=>s.time<=time).at(-1);
 const complete = s => s.requested === s.received && s.missing?.length === 0 && s.videos.length === s.requested && s.videos.every(v=>Number.isSafeInteger(v.views) && v.views>=0);
 const asViews = s => Object.fromEntries(s.videos.map(v=>[v.id,v.views]));
 
-export function dailyNews(day, remixHistory, shortsHistory, catalog) {
+export function displayTitles(source) {
+  const {rows}=parseCatalog(source);
+  const manual=JSON.parse(source.match(/shortsCatalog\.manualTitles\s*=\s*(\{[\s\S]*?\})\s*;/)?.[1] ?? '{}');
+  return new Map(rows.map(v=>[v.id,(manual[v.id] || v.customTitle || '').trim() || (v.platform==='vk'?v.title:v.song || v.title)]));
+}
+const videoMilestoneTitle = (title,threshold) => `«${title}» — ${format(threshold)} просмотров!`;
+const videoParagraph = m => `🎉 ${m.videoTitle ? `Ролик «${m.videoTitle}»` : 'Ролик Ники'} преодолел отметку в ${format(m.threshold)} просмотров!`;
+
+export function refreshNewsTitles(post,titles) {
+  if(post.category!=='shorts-milestone' || !Array.isArray(post.milestones)) return post;
+  const milestones=post.milestones.map(m=>{
+    const title=titles.get(m.videoId);
+    return m.kind==='video' && title ? {...m,videoTitle:title,title:videoMilestoneTitle(title,m.threshold)} : m;
+  });
+  if(milestones.every((m,i)=>m===post.milestones[i])) return post;
+  return {...post,milestones,paragraphs:milestones.map(m=>m.kind==='video'?videoParagraph(m):`🎉 Все Shorts Ники вместе набрали уже ${format(m.threshold)} просмотров!`)};
+}
+
+export function dailyNews(day, remixHistory, shortsHistory, catalog, display = new Map()) {
   const end = cutoff(day), start = end-dayMs;
   const remixes = remixHistory.map(s=>({time:Date.parse(s.updatedAt),views:s.views})).sort((a,b)=>a.time-b.time);
   const shorts = shortsHistory.filter(complete).map(s=>({time:Date.parse(s.measuredAt),views:asViews(s)})).sort((a,b)=>a.time-b.time);
@@ -36,9 +55,9 @@ export function dailyNews(day, remixHistory, shortsHistory, catalog) {
       const old=maxima.get(id);
       if(old!==undefined && Math.floor(v/1000000)>Math.floor(old/1000000)) {
         const n=Math.floor(v/1000000);
-        const videoTitle=(titles.get(id)??id).replace(/(?:\s+#\S+)+\s*$/u,'').trim();
+        const videoTitle=display.get(id) || (titles.get(id)??id).replace(/(?:\s+#\S+)+\s*$/u,'').trim();
         const millionaireCount=Object.values(snap.views).filter(views=>views>=1000000).length;
-        milestones.push({id:`short-${id}-${n}m`,kind:'video',videoId:id,videoTitle,millionaireCount,threshold:n*1000000,title:`«${videoTitle}» — ${format(n*1000000)} просмотров!`,url:`https://www.youtube.com/shorts/${id}`});
+        milestones.push({id:`short-${id}-${n}m`,kind:'video',videoId:id,videoTitle,millionaireCount,threshold:n*1000000,title:videoMilestoneTitle(videoTitle,n*1000000),url:`https://www.youtube.com/shorts/${id}`});
       }
     }
     const total=sum(snap.views), n=Math.floor(total/10000000);
@@ -62,7 +81,7 @@ export function newsPosts(report) {
     id:m.id,type:'statistics',category:'shorts-milestone',date:report.date,
     title:m.kind==='video' ? (m.threshold===1000000 ? (m.millionaireCount ? `У Ники уже ${format(m.millionaireCount)} шортсов-миллионников!` : 'Ещё один Shorts Ники — миллионник!') : `Shorts Ники — ${format(m.threshold/1000000)} млн просмотров!`) : `У Shorts Ники уже ${format(m.threshold/1000000)} млн просмотров!`,
     views:m.threshold,milestones:[m],
-    paragraphs:[m.kind==='video' ? `🎉 ${m.videoTitle ? `Ролик «${m.videoTitle}»` : 'Ролик Ники'} преодолел отметку в ${format(m.threshold)} просмотров!` : `🎉 Все Shorts Ники вместе набрали уже ${format(m.threshold)} просмотров!`],
+    paragraphs:[m.kind==='video' ? videoParagraph(m) : `🎉 Все Shorts Ники вместе набрали уже ${format(m.threshold)} просмотров!`],
     url:m.url
   }));
   return [remixPost,...achievements];
@@ -76,7 +95,9 @@ async function main(){
   const read=async f=>JSON.parse(await fs.readFile(f,'utf8'));
   const dir=path.join(root,'Data','shorts');
   const history=await Promise.all((await fs.readdir(path.join(dir,'history'))).filter(f=>f.endsWith('.json')).map(f=>read(path.join(dir,'history',f))));
-  const report=dailyNews(day,(await read(path.join(root,'Data','remixes','new-song','history.json'))).snapshots,history,(await read(path.join(dir,'catalog.json'))).videos);
+  const club=process.env.CLUBNIKA_REPO || path.join(root,'..','Clubnika');
+  const titles=displayTitles(await fs.readFile(path.join(club,'data','shorts-data.js'),'utf8'));
+  const report=dailyNews(day,(await read(path.join(root,'Data','remixes','new-song','history.json'))).snapshots,history,(await read(path.join(dir,'catalog.json'))).videos,titles);
   if(!report){console.log('Daily news skipped: missing fresh measurements');return;}
   const file=path.join(root,'Data','daily-news.json');
   let state={schemaVersion:1,posts:[]};try{state=await read(file);}catch(e){if(e.code!=='ENOENT')throw e;}
@@ -84,7 +105,7 @@ async function main(){
   state.posts=state.posts.flatMap(p=>p.remix && Array.isArray(p.milestones)?newsPosts(p):[p]);
   const posts=new Map(state.posts.map(p=>[p.id,p]));
   for(const p of newsPosts(report)) if(!posts.has(p.id)) posts.set(p.id,p);
-  state.posts=[...posts.values()].sort((a,b)=>b.date.localeCompare(a.date));
+  state.posts=[...posts.values()].map(p=>refreshNewsTitles(p,titles)).sort((a,b)=>b.date.localeCompare(a.date));
   const existing=await fs.readFile(file,'utf8').catch(e=>{if(e.code==='ENOENT')return '';throw e;});
   if(existing && JSON.stringify(JSON.parse(existing).posts)===JSON.stringify(state.posts)){console.log('Daily news already generated');return;}
   const tmp=`${file}.${process.pid}.tmp`;await fs.writeFile(tmp,JSON.stringify(state,null,2)+'\n');await fs.rename(tmp,file);

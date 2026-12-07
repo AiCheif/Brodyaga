@@ -35,4 +35,12 @@
 !/Tools/Test-DailyNews.mjs
 /Exports/
 /Private/
+!/Tools/analytics-worker/
+/Tools/analytics-worker/*
+!/Tools/analytics-worker/worker.mjs
+!/Tools/analytics-worker/schema.sql
+!/Tools/analytics-worker/wrangler.example.toml
+!/Tools/analytics-worker/README.md
+!/Tools/analytics-worker/test.mjs
 /.remix-update.lock
+.md
