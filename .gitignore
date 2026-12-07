@@ -26,6 +26,7 @@
 !/Tools/Export-RemixAI.mjs
 !/Tools/Update-Shorts.mjs
 !/Tools/Test-Shorts.mjs
+!/Tools/Import-VkShorts.mjs
 !/Tools/Update-ShortsAnalytics.mjs
 !/Tools/ShortsStudies.mjs
 !/Tools/Install-ShortsMeasurements.ps1

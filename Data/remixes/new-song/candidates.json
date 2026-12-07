@@ -1,10 +1,21 @@
 {
-  "updatedAt": "2026-12-07T08:42:33.6049032Z",
+  "updatedAt": "2026-12-07T11:42:50.1904646Z",
   "projectId": "new-song",
   "matchTerms": [
     "Окаянная"
   ],
   "candidates": [
+    {
+      "id": "1dyyJ4Z0zRg",
+      "url": "https://www.youtube.com/shorts/1dyyJ4Z0zRg",
+      "title": "@nikamoiseeva «Самара городок» напела А капелла #никамоисеева #акапела",
+      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
+      "channelTitle": "MSK239",
+      "publishedAt": "2026-12-07T11:01:07Z",
+      "durationSeconds": 29.0,
+      "evidence": null,
+      "status": "review"
+    },
     {
       "id": "K1ungGtPYRk",
       "url": "https://www.youtube.com/shorts/K1ungGtPYRk",
