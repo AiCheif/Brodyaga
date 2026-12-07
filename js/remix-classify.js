@@ -68,7 +68,14 @@
       updateProgress();content.replaceChildren();const records=merged(),clips=available();
       if(!clips.length){active=null;const msg=el('div','rank-empty',skipped.size?'В этой очереди больше нет роликов.':'В выбранной группе нет подходящих роликов.');if(skipped.size){const btn=el('button','outline','Вернуть пропущенные');btn.onclick=()=>{skipped.clear();offset=0;draw();};msg.append(btn);}content.append(msg);return;}
       const found=id?clips.findIndex(v=>v.id===id):-1;offset=found>=0?found:Math.min(offset,clips.length-1);const video=clips[offset];active=video.id;const prior=records[video.id];
-      const shell=el('div','rank-classify-grid'),preview=el('div','rank-classify-preview'),a=el('a','rank-classify-video');a.href=`https://www.youtube.com/shorts/${video.id}`;a.target='_blank';a.rel='noopener noreferrer';const img=el('img');img.src=video.thumbnail||`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`;img.alt='Превью ролика';a.append(img,el('span','','▶ Смотреть на YouTube ↗'));preview.append(a,el('strong','',video.title||'Shorts'),el('p','rank-analysis-note',isFixed()?'Статистика скрыта, чтобы не влиять на оценку содержания.':`${video.authorName||video.channelTitle||''} · ${fmt(video.views)} просмотров · ${fmt(video.likes)} лайков`),el('p','rank-analysis-note',`${offset+1} из ${clips.length} в очереди${prior?' · уже размечен':''}`));
+      const shell=el('div','rank-classify-grid'),preview=el('div','rank-classify-preview'),a=el('a','outline rank-classify-external','Открыть на YouTube ↗');
+      a.href=`https://www.youtube.com/shorts/${video.id}`;a.target='_blank';a.rel='noopener noreferrer';
+      const player=el('iframe','rank-classify-player');
+      player.title=`YouTube: ${video.title||'Shorts'}`;
+      player.src=`https://www.youtube-nocookie.com/embed/${video.id}?playsinline=1&rel=0`;
+      player.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      player.allowFullscreen=true;player.referrerPolicy='strict-origin-when-cross-origin';
+      preview.append(player,a,el('strong','',video.title||'Shorts'),el('p','rank-analysis-note',isFixed()?'Статистика скрыта, чтобы не влиять на оценку содержания.':`${video.authorName||video.channelTitle||''} · ${fmt(video.views)} просмотров · ${fmt(video.likes)} лайков`),el('p','rank-analysis-note',`${offset+1} из ${clips.length} в очереди${prior?' · уже размечен':''}`));
       const previous=el('button','outline','← Предыдущий'),next=el('button','outline','Пропустить →');previous.type=next.type='button';previous.disabled=offset===0;previous.onclick=()=>{offset--;draw(null,true);};next.onclick=()=>{if(show.value==='all'){offset=(offset+1)%clips.length;draw(null,true);}else{skipped.add(video.id);draw(null,true);}};const nav=el('div','rank-classify-actions');nav.append(previous,next);preview.append(nav);
       const form=el('form','rank-classify-form'),controls={};
       for(const [name,field] of Object.entries(fields)){

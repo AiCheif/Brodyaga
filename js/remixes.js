@@ -314,6 +314,7 @@
         $('rank-journal-section').hidden=mode!=='journal';
         $('rank-research-section').hidden=mode!=='research';
         $('rank-classify-section').hidden=mode!=='classify';
+        if(mode!=='classify')$('rank-classify-section').replaceChildren();
         const scrollToMode=()=>requestAnimationFrame(()=>window.scrollTo({top:window.scrollY+$('rank-mode-start').getBoundingClientRect().top,behavior:'instant'}));
         if(scrolled)scrollToMode();
         if(mode==='classify'){window.RemixClassify.render($('rank-classify-section'),videos,data.updatedAt,project.id).then(()=>{if(scrolled&&mode==='classify')scrollToMode();});return;}
