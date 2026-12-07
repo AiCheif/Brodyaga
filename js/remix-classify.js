@@ -72,7 +72,7 @@
       a.href=`https://www.youtube.com/shorts/${video.id}`;a.target='_blank';a.rel='noopener noreferrer';
       const player=el('iframe','rank-classify-player');
       player.title=`YouTube: ${video.title||'Shorts'}`;
-      player.src=`https://www.youtube-nocookie.com/embed/${video.id}?playsinline=1&rel=0`;
+      player.src=`https://www.youtube.com/embed/${video.id}?playsinline=1&rel=0`;
       player.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
       player.allowFullscreen=true;player.referrerPolicy='strict-origin-when-cross-origin';
       preview.append(player,a,el('strong','',video.title||'Shorts'),el('p','rank-analysis-note',isFixed()?'Статистика скрыта, чтобы не влиять на оценку содержания.':`${video.authorName||video.channelTitle||''} · ${fmt(video.views)} просмотров · ${fmt(video.likes)} лайков`),el('p','rank-analysis-note',`${offset+1} из ${clips.length} в очереди${prior?' · уже размечен':''}`));
