@@ -24,7 +24,12 @@ const videos=raw.items.map((row,order)=>{
   const m=String(row.displayViews??'').replace(/\s/g,'').match(/^(\d+(?:[.,]\d+)?)([KM])?$/i);
   const views=m?Math.round(Number(m[1].replace(',','.'))*({K:1000,M:1000000}[m[2]?.toUpperCase()]||1)):null;
   const meta=byId.get(row.id);
-  return {id:row.id,title:meta?.title??`Клип ${row.id}`,type:meta?.type??null,song:meta?.song??null,publishedAt:meta?.publishedAt??null,youtubeId:matching.get(row.id)??null,views,displayViews:row.displayViews??null,approximate:Boolean(m?.[2]),order,measuredAt:updatedAt};
+  const reactions={};
+  for(const key of ['likes','comments','shares']){
+    const time=meta?.[`${key}CollectedAt`];
+    if(meta?.viewsCollectedAt===updatedAt&&Number.isFinite(meta[key])&&Date.parse(time)>=Date.parse(updatedAt)){reactions[key]=meta[key];reactions[`${key}CollectedAt`]=time;}
+  }
+  return {id:row.id,title:meta?.title??`Клип ${row.id}`,type:meta?.type??null,song:meta?.song??null,publishedAt:meta?.publishedAt??null,youtubeId:matching.get(row.id)??null,views,displayViews:row.displayViews??null,approximate:Boolean(m?.[2]),...reactions,order,measuredAt:updatedAt};
 });
 const previousFile=path.join(output,'catalog.json');
 if(fs.existsSync(previousFile)){
@@ -34,7 +39,7 @@ if(fs.existsSync(previousFile)){
 }
 const historyDir=path.join(output,'history');
 fs.mkdirSync(historyDir,{recursive:true});
-const snapshot={measuredAt:updatedAt,videos:videos.map(({id,views,displayViews,approximate})=>({id,views,displayViews,approximate}))};
+const snapshot={measuredAt:updatedAt,videos:videos.map(({id,views,displayViews,approximate,likes,comments,shares,likesCollectedAt,commentsCollectedAt,sharesCollectedAt})=>({id,views,displayViews,approximate,likes,comments,shares,likesCollectedAt,commentsCollectedAt,sharesCollectedAt}))};
 const snapshotFile=path.join(historyDir,updatedAt.replace(/[:.]/g,'-')+'.json');
 const write=(p,v)=>fs.writeFileSync(p,JSON.stringify(v,null,2)+'\n');
 if(!fs.existsSync(snapshotFile))write(snapshotFile,snapshot);
