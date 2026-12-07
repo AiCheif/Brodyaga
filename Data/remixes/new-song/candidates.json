@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:42:26.9949748Z",
+  "updatedAt": "2026-12-07T22:42:23.6848868Z",
   "projectId": "new-song",
   "matchTerms": [
     "Окаянная"
@@ -46,17 +46,6 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-12-07T14:40:29Z",
       "durationSeconds": 46.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "1dyyJ4Z0zRg",
-      "url": "https://www.youtube.com/shorts/1dyyJ4Z0zRg",
-      "title": "@nikamoiseeva «Самара городок» напела А капелла #никамоисеева #акапела",
-      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
-      "channelTitle": "MSK239",
-      "publishedAt": "2026-12-07T11:01:07Z",
-      "durationSeconds": 29.0,
       "evidence": null,
       "status": "review"
     }
