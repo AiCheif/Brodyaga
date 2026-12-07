@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-06T16:11:28.915Z",
+  "updatedAt": "2026-12-07T08:43:08.374Z",
   "tracks": [
     {
       "id": "new-song",
       "title": "Окаянная",
-      "updatedAt": "2026-12-06T16:11:28.901Z",
+      "updatedAt": "2026-12-07T08:43:08.366Z",
       "sources": {
         "tiktok": {
           "soundId": "7714746621170436872,7713177296463203080",
-          "lastSuccessDate": "2026-12-06",
-          "lastSuccessAt": "2026-12-06T16:11:28.901Z",
-          "lastAttemptAt": "2026-12-06T16:11:28.901Z",
+          "lastSuccessDate": "2026-12-07",
+          "lastSuccessAt": "2026-12-07T08:43:08.366Z",
+          "lastAttemptAt": "2026-12-07T08:43:08.366Z",
           "lastRunStatus": "ok",
           "soundTotalCount": null,
-          "lastBatchCount": 134
+          "lastBatchCount": 144
         },
         "instagram": {
           "soundId": "29175077342186908",
@@ -26,22 +26,22 @@
         }
       },
       "latest": {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "tiktok": {
-          "videos": 134,
-          "activeVideos": 134,
-          "newVideos": 134,
-          "views": 40984,
-          "likes": 2680,
-          "comments": 332,
-          "ugcVideos": 132,
-          "ugcViews": 34307,
-          "ugcLikes": 1936
+          "videos": 144,
+          "activeVideos": 144,
+          "newVideos": 10,
+          "views": 43510,
+          "likes": 2842,
+          "comments": 346,
+          "ugcVideos": 142,
+          "ugcViews": 36562,
+          "ugcLikes": 2080
         },
         "instagram": {
           "videos": 50,
           "activeVideos": 50,
-          "newVideos": 36,
+          "newVideos": 0,
           "views": 10040,
           "likes": 384,
           "comments": 112,
@@ -50,15 +50,15 @@
           "ugcLikes": 136
         },
         "combined": {
-          "videos": 184,
-          "activeVideos": 184,
-          "newVideos": 170,
-          "views": 51024,
-          "likes": 3064,
-          "comments": 444,
-          "ugcVideos": 181,
-          "ugcViews": 36029,
-          "ugcLikes": 2072
+          "videos": 194,
+          "activeVideos": 194,
+          "newVideos": 10,
+          "views": 53550,
+          "likes": 3226,
+          "comments": 458,
+          "ugcVideos": 191,
+          "ugcViews": 38284,
+          "ugcLikes": 2216
         }
       }
     }

@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-06T18:45:54.6693477Z",
+  "updatedAt": "2026-12-07T08:44:06.8322716Z",
   "projectId": "lyuli",
   "matchTerms": [
     "Люли"
   ],
-  "candidates": []
+  "candidates": [
+    {
+      "id": "K1ungGtPYRk",
+      "url": "https://www.youtube.com/shorts/K1ungGtPYRk",
+      "title": "@Risha_Kuznetsova#карелияпеснямоя#авторскаяпесня#аринакузнецова#ариша#singer#музыка#врек#втоп",
+      "channelId": "UCTwqpmDkCM5H90coD9_bMOQ",
+      "channelTitle": "Галчонок из Балашихи",
+      "publishedAt": "2026-12-06T20:04:29Z",
+      "durationSeconds": 26.0,
+      "evidence": null,
+      "status": "review"
+    }
+  ]
 }
