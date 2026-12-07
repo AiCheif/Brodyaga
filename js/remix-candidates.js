@@ -44,13 +44,15 @@
     const latest = times.sort().pop();
     document.getElementById('remix-candidate-time').textContent = latest ? `Последний поиск: ${new Date(latest).toLocaleString('ru-RU', {timeZone: 'Europe/Moscow'})} МСК` : 'Ожидается первый автоматический поиск.';
     const list = document.getElementById('remix-candidate-list');
+    const selected = new Map([...list.querySelectorAll('select[data-candidate-id]')].map(s => [s.dataset.candidateId, s.value]));
     list.replaceChildren();
     for (const [id, v] of candidates) if (ignored.has(id) || foreign(v.title)) candidates.delete(id);
     for (const id of Object.keys(decisions)) if (known.has(id) || ignored.has(id)) delete decisions[id];
     save();
     const pending = [...candidates.values()].filter(v => !decisions[v.id]);
     document.getElementById('remix-candidate-summary').textContent = `Кандидаты: ${pending.length} · решений: ${Object.keys(decisions).length}`;
-    const controls = document.createElement('p');
+    const controls = document.createElement('div');
+    controls.className = 'candidate-toolbar';
     controls.append(button('Скачать решения', () => {
       const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([JSON.stringify({decisions: Object.values(decisions)}, null, 2)], {type:'application/json'}));
@@ -60,19 +62,30 @@
     }));
     list.append(controls);
     const hint = document.createElement('small');
+    hint.className = 'candidate-hint';
     hint.textContent = 'Решения сохраняются в браузере. После разбора скачайте JSON и примените его в проекте.';
     list.append(hint);
     for (const v of pending.sort((a,b) => String(b.publishedAt).localeCompare(String(a.publishedAt)))) {
-      const card = document.createElement('p');
+      const card = document.createElement('article');
+      card.className = 'candidate-card';
       const link = document.createElement('a');
+      link.className = 'candidate-thumb';
       link.href = `https://www.youtube.com/shorts/${v.id}`;
       link.target = '_blank'; link.rel = 'noopener noreferrer';
+      link.setAttribute('aria-label', `Смотреть: ${v.title || v.id}`);
       const img = document.createElement('img');
       img.src = `https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`;
       img.width = 100; img.loading = 'lazy'; img.alt = '';
-      link.append(img, document.createTextNode(` ${v.title || v.id}`));
-      card.append(link, document.createTextNode(` — ${v.channelTitle || ''} · ${v.projects.join(', ')}`));
+      link.append(img);
+      const content = document.createElement('div'); content.className = 'candidate-content';
+      const title = document.createElement('a'); title.className = 'candidate-title';
+      title.href = link.href; title.target = '_blank'; title.rel = 'noopener noreferrer'; title.textContent = v.title || v.id;
+      const meta = document.createElement('div'); meta.className = 'candidate-meta';
+      meta.textContent = [v.channelTitle, v.publishedAt ? new Date(v.publishedAt).toLocaleDateString('ru-RU', {timeZone:'Europe/Moscow'}) : '', v.durationSeconds ? `${Math.round(v.durationSeconds)} сек.` : ''].filter(Boolean).join(' · ');
+      content.append(title, meta);
       const select = document.createElement('select');
+      select.dataset.candidateId = v.id;
+      select.setAttribute('aria-label', 'Проект и категория');
       select.add(new Option('Выбрать проект…', ''));
       for (const p of projects.filter(p => !p.hidden && !p.hiddenInInterface)) {
         if (p.categories) for (const [key, name] of Object.entries(p.categories)) select.add(new Option(`${p.title}: ${name}`, `${p.id}:${key}`));
@@ -83,9 +96,18 @@
         const [projectId, category] = select.value.split(':');
         decisions[v.id] = {id:v.id, action:'accept', projectId, ...(category ? {category} : {})}; save(); refresh();
       });
-      card.append(document.createElement('br'), select, ' ', accept, ' ', button('Пропустить навсегда', () => {
+      select.value = selected.get(v.id) || '';
+      accept.className = 'candidate-accept';
+      accept.disabled = !select.value;
+      select.addEventListener('change', () => { accept.disabled = !select.value; });
+      const skip = button('Пропустить навсегда', () => {
         decisions[v.id] = {id:v.id, action:'ignore'}; save(); refresh();
-      }));
+      });
+      skip.className = 'candidate-skip';
+      const actions = document.createElement('div'); actions.className = 'candidate-actions';
+      actions.append(select, accept, skip);
+      content.append(actions);
+      card.append(link, content);
       list.append(card);
     }
     panel.hidden = false;
