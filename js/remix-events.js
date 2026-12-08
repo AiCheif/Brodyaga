@@ -77,23 +77,26 @@
     result.events.sort((a,b)=>b.score-a.score||b.time-a.time);
     return result;
   }
-  function render(container,videos,authors,snapshots,updatedAt,showHistory,preview=false,onOpen){
+  function render(container,videos,authors,snapshots,updatedAt,showHistory,{preview=false,onOpen,authorHref}={}){
     const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n;};
-    const periods=[['latest','Последнее обновление'],['24h','24 часа'],['7d','7 дней']];
+    const periods=[['history','Обновления'],['24h','24 часа'],['7d','7 дней']];
     container.replaceChildren(el(preview?'h3':'h2','',preview?'Что изменилось':'События проекта'));
     const toolbar=el('div','rank-events-period'),body=el('div','rank-events-body');
     const journal=el('div','rank-events-journal'),select=el('select','rank-research-filter'),older=el('button','outline','← Старее'),newer=el('button','outline','Новее →');
     const entries=updates(videos,snapshots,updatedAt).slice(1).reverse();
     select.setAttribute('aria-label','Выберите обновление');
     for(const [i,p] of entries.entries()){const o=el('option','',`${date(p.time)} МСК${i===0?' · последнее':''}${p.snapshot.collectionMode==='add-only'?' · добавление роликов':''}`);o.value=String(i);select.append(o);}
-    older.type=newer.type='button';journal.append(el('strong','','История обновлений'),select,older,newer);journal.hidden=true;
+    older.type=newer.type='button';journal.append(el('strong','','Выберите обновление'),select,older,newer);journal.hidden=true;
     if(!preview)container.append(el('p','rank-analysis-note','Автоматическая сводка заметных изменений по сохранённым замерам. Не рейтинг авторов и не объяснение алгоритмов площадки.'),toolbar);
     if(!preview)container.append(journal);
     container.append(body);
     function draw(period){
-      const historical=period==='history',index=Number(select.value)||0;
+      const historical=period==='history',index=select.selectedIndex;
       journal.hidden=!historical;older.disabled=index>=entries.length-1;newer.disabled=index<=0;select.disabled=!entries.length;
-      const r=historical&&entries[index]?collectUpdate(videos,authors,snapshots,updatedAt,entries[index].time):collect(videos,authors,snapshots,updatedAt,period);body.replaceChildren();
+      const r=historical&&entries[index]
+        ?collectUpdate(videos,authors,snapshots,updatedAt,entries[index].time)
+        :collect(videos,authors,snapshots,updatedAt,historical?'latest':period);
+      body.replaceChildren();
       for(const b of toolbar.children)b.setAttribute('aria-pressed',String(b.value===period));
       if(r.start===null){body.append(el('p','rank-empty','Для выбранного периода пока недостаточно замеров.'));return;}
       body.append(el('p','rank-analysis-note',`${date(r.start)} — ${date(r.end)} МСК · ${duration(r.end-r.start)}`));
@@ -103,13 +106,42 @@
       function add(e){const card=el('article',`rank-event-card rank-event-${e.type}`),copy=el('div','rank-event-copy');
         if(e.video){const a=el('a','rank-event-thumb');a.href=e.video.url||`https://www.youtube.com/shorts/${encodeURIComponent(e.video.id)}`;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label','Открыть ролик');const thumb=e.video.thumbnail||(e.video.platform!=='tiktok'?`https://i.ytimg.com/vi/${encodeURIComponent(e.video.id)}/hqdefault.jpg`:null);if(thumb){const img=el('img');img.src=thumb;img.alt='';img.loading='lazy';img.addEventListener('error',()=>img.remove());a.append(img);card.append(a);}}
         copy.append(el('strong','rank-event-label',e.label),el('p','rank-event-detail',e.detail));
-        if(e.video){const name=el('a','rank-analysis-link rank-event-title',e.video.title||'Ролик');name.href=e.video.url||`https://www.youtube.com/shorts/${encodeURIComponent(e.video.id)}`;name.target='_blank';name.rel='noopener noreferrer';copy.append(name,el('small','',e.video.authorName||e.video.channelTitle||''));const history=el('button','outline rank-event-history','История ↗');history.type='button';history.addEventListener('click',()=>showHistory(e.video));copy.append(history);}
+        if(e.video){
+          const name=el('a','rank-analysis-link rank-event-title',e.video.title||'Ролик');
+          name.href=e.video.url||`https://www.youtube.com/shorts/${encodeURIComponent(e.video.id)}`;
+          name.target='_blank';name.rel='noopener noreferrer';copy.append(name);
+          const authorName=e.video.authorName||e.video.channelTitle;
+          if(authorName){
+            const author=el('small');
+            const href=authorHref?.(e.video);
+            if(href){
+              const link=el('a','rank-event-author',authorName);
+              link.href=href;author.append(link);
+            }else author.textContent=authorName;
+            copy.append(author);
+          }
+          const history=el('button','outline rank-event-history','История ↗');history.type='button';history.addEventListener('click',()=>showHistory(e.video));copy.append(history);
+        }
         copy.append(el('small','rank-event-date',date(e.time)+' МСК'));card.append(copy);list.append(card);}
       const limit=preview?3:12;const visible=preview?r.events.filter((e,i,all)=>!e.video||all.findIndex(other=>other.video?.id===e.video.id)===i):r.events;visible.slice(0,limit).forEach(add);
       if(!preview&&r.events.length>limit){const more=el('button','outline',`Показать ещё (${r.events.length-limit})`);more.addEventListener('click',()=>{r.events.slice(limit).forEach(add);more.remove();});body.append(more);}
     }
-    if(!preview){periods.push(['history','История обновлений']);for(const [value,label] of periods){const b=el('button','outline',label);b.type='button';b.value=value;b.addEventListener('click',()=>{root.RemixUX?.event('remix_events_period',{period:value});draw(value);});toolbar.append(b);}select.addEventListener('change',()=>draw('history'));older.addEventListener('click',()=>{select.selectedIndex++;draw('history');});newer.addEventListener('click',()=>{select.selectedIndex--;draw('history');});}
-    draw('latest');
+    if(!preview){
+      for(const [value,label] of periods){
+        const button=el('button','outline',label);
+        button.type='button';
+        button.value=value;
+        button.addEventListener('click',()=>{
+          root.RemixUX?.event('remix_events_period',{period:value});
+          draw(value);
+        });
+        toolbar.append(button);
+      }
+      select.addEventListener('change',()=>draw('history'));
+      older.addEventListener('click',()=>{select.selectedIndex++;draw('history');});
+      newer.addEventListener('click',()=>{select.selectedIndex--;draw('history');});
+    }
+    draw(preview?'latest':'history');
     if(preview){const more=el('button','outline','Все события →');more.type='button';more.addEventListener('click',onOpen);container.append(more);}
   }
   const api={collect,updates,collectUpdate,render};if(typeof module==='object'&&module.exports)module.exports=api;else root.RemixEvents=api;
