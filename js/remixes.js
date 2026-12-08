@@ -56,7 +56,7 @@
       if(requested&&!root.hidden){const target=document.getElementById('research-'+requested);if(target)target.scrollIntoView({block:'start'});}
     }catch{window.RemixUX?.event('remix_load_error',{error_area:'research'});if(root.contains(status))status.textContent='Не удалось загрузить записки. Попробуйте открыть вкладку снова.';else if(!root.querySelector('.rank-research-list'))root.append(el('p','rank-empty','Не удалось загрузить записки.'));}
   }
-  function renderAnalysis(videos,authors,snapshots,updatedAt,projectId,initialSection,onSection,authorHref){
+  function renderAnalysis(videos,authors,snapshots,updatedAt,projectId,initialSection,onSection){
     const root=$('rank-analysis-section');root.replaceChildren();
     root.append(el('h2','','Аналитика проекта'));
     if(!Number.isFinite(Date.parse(updatedAt))||!videos.some(v=>Number.isFinite(v.views))){const empty=()=>el('p','rank-empty','Для анализа пока недостаточно статистики.');return window.RemixAnalysisLayout.create(root,{operational:[empty()],cohort:[empty()],experimental:[empty()]},initialSection,onSection);}
@@ -233,9 +233,6 @@
       el('p','',`Из ${fmt(flowStudy.checked)} пар периодов для сравнения подошло ${fmt(flowStudy.comparable)}. Фильтр «Резкие изменения» выбирает пары с разницей от 20 просмотров в час и от 50% большей из двух скоростей.`),
       el('p','','В трёх последовательных замерах должны присутствовать хотя бы 10 общих роликов и не менее 60% роликов первого замера. Каждый период длится от 30 минут до 48 часов. Самый длинный может быть максимум вдвое длиннее короткого. Пары с падением суммарного счётчика пропускаются.'));
     flow.append(flowRules);
-    const bursts=panel('Отложенные всплески просмотров','Подтверждённое ускорение после 24 часов: не более 2 просмотров/ч за 2–48 часов, затем не менее 50 за 0,5–24 часа со скоростью от 5 просмотров/ч и минимум в 3 раза выше прежней. Отдельно показываем заметный рост после суток без подтверждения ускорения (от 100 просмотров и 5/ч) и большие изменения между редкими замерами, пересекающими возраст 24 часа.');
-    const burstRows=studies.bursts;
-    if(burstRows.length){const confirmed=burstRows.filter(d=>d.kind==='burst'||d.kind==='second').length;bursts.append(el('p','rank-analysis-note',`Подтверждённых ускорений: ${fmt(confirmed)}. Всего интересных интервалов: ${fmt(burstRows.length)} у ${fmt(new Set(burstRows.map(d=>d.video.id)).size)} роликов. Вторая волна — только если ранее также наблюдался заметный всплеск. При редких замерах невозможно определить точное время роста.`));const labels={second:'Вторая волна',burst:'Поздний всплеск',late:'Рост после суток',uncertain:'Время роста неизвестно'};const rows=burstRows.map(d=>[link(videoURL(d.video.id),d.video.title||'Shorts','rank-analysis-link'),labels[d.kind],`${dec(d.ageFrom)}–${dec(d.ageTo)} ч`,d.beforeRate===null?dec(d.rate):`${dec(d.beforeRate)} → ${dec(d.rate)}`,change(d.delta),dateTime(d.to)]);table(bursts,['Ролик','Тип','Возраст','Просм./ч','Прирост','Конец замера'],rows.slice(0,12));if(rows.length>12){const more=el('details','rank-study-more'),summary=el('summary','',`Ещё ${fmt(rows.length-12)} событий`);more.append(summary);table(more,['Ролик','Тип','Возраст','Просм./ч','Прирост','Конец замера'],rows.slice(12));bursts.append(more);}}else bursts.append(el('p','rank-empty','Пока нет интересных интервалов по этим критериям.'));
     const titles=panel('Заголовки и хештеги','Автоматический разбор заголовков, без предположений о содержании видео. Сравнение просмотров в одном возрасте, а не текущих накопленных просмотров.');
     const titleControl=el('label','rank-study-control','Возраст для сравнения: '),titleSelect=el('select');for(const d of studies.ages){const option=el('option','',`${ageLabel(d.age)} · замеров ${fmt(d.measured)}`);option.value=d.age;titleSelect.append(option);}titleSelect.value=String(studies.ages.reduce((best,d)=>d.measured>best.measured?d:best,studies.ages.find(d=>d.age===24)).age);titleControl.append(titleSelect);titles.append(titleControl);const titleData=el('div','rank-study-title-data');titles.append(titleData);
     function drawTitles(){const sample=studies.ages.find(d=>d.age===Number(titleSelect.value)),study=window.RemixStudies.titleStudy(videos,sample);titleData.replaceChildren(el('p','rank-analysis-note',`Заголовков: ${fmt(study.titles)}. Замеров в выбранном возрасте: ${fmt(sample.measured)} из ${fmt(sample.eligible)}. Хештеги учитываются один раз на ролик без учёта регистра.`));const rows=items=>items.map(d=>[d.label,fmt(d.count),fmt(d.measured),fmt(d.median),pct(d.hits,d.measured)]);const headers=['Группа','Роликов всего','Измерено','Медиана просмотров','Доля 1 000+'];for(const [label,items] of [['Количество хештегов',study.counts],['Длина заголовка, символов',study.lengths],['Популярные хештеги (от 3 роликов)',study.tags]]){titleData.append(el('h4','',label));if(items.length){table(titleData,headers,rows(items.slice(0,10)));if(items.length>10){const more=el('details','rank-study-more');more.append(el('summary','',`Показать ещё ${fmt(items.length-10)}`));table(more,headers,rows(items.slice(10)));titleData.append(more);}}else titleData.append(el('p','rank-empty','Нет данных.'));}titleData.append(el('p','rank-analysis-note','Группы хештегов пересекаются. Различия не доказывают влияние тегов: возможны эффекты канала, формата, даты и выборки.'));}
@@ -251,21 +248,7 @@
     table(auth,['Автор','Роликов','Просмотры','Среднее','Медиана','1 000+','Новых / просмотры'],[...a.authorRows].sort((a,b)=>a.name.localeCompare(b.name,'ru')).map(d=>[d.name,fmt(d.count),fmt(d.views),fmt(d.average==null?null:Math.round(d.average)),fmt(d.median),fmt(d.hits),`${fmt(d.newCount)} / ${fmt(d.newViews)}`]));
     const milestone=panel('Первые 1 000 просмотров','Время до первого сохранённого замера с 1 000+ просмотров. Фактическое достижение могло быть раньше.');
     if(a.milestones.length)table(milestone,['Ролик','Автор','Не позднее','Просмотры'],a.milestones.slice(0,10).map(d=>[link(videoURL(d.id),d.title||'Shorts','rank-analysis-link'),d.author,`${d.hours.toLocaleString('ru-RU',{maximumFractionDigits:1})} ч`,fmt(d.views)]));else milestone.append(el('p','rank-empty','Пока нет подходящих замеров.'));
-    const revived=panel('Старые ролики продолжают расти','Лидеры прироста среди роликов старше суток с сопоставимым замером.');
-    if(a.revived.length){
-      const cards=el('div','rank-events-list');
-      for(const video of a.revived){
-        cards.append(window.RemixEvents.createCard({
-          type:'growth',
-          label:`${signed(video.views24h)} просмотров`,
-          detail:`Всего ${fmt(video.views)} просмотров`,
-          time:end,
-          video
-        },showHistory,authorHref));
-      }
-      revived.append(cards);
-    }else revived.append(el('p','rank-empty','Пока нет подходящих замеров.'));
-    return window.RemixAnalysisLayout.create(root,{operational:[timeline,overview,daily,revived,flow,bursts],cohort:[cohort,shifts,age,speed,life,distribution,milestone],experimental:[titles,timing,frequency,auth]},initialSection,onSection);
+    return window.RemixAnalysisLayout.create(root,{operational:[overview,timeline,daily,flow],cohort:[cohort,shifts,age,speed,life,distribution,milestone],experimental:[titles,timing,frequency,auth]},initialSection,onSection);
   }
   function showHistory(video){
     window.RemixUX?.event('remix_history_open',{video_id:video.id});
@@ -479,7 +462,7 @@
             history.replaceState(null,'',url);
             updateProjectLinks();
             window.RemixUX?.event('remix_analysis_section',{analysis_section:id});
-          },authorHref);
+          });
           if(isTikTok)window.RemixSocial.appendSoundComparison(layout.groups.operational,project,videos,scope);
           const experimental=layout.groups.experimental;
           window.RemixClassify.appendAnalysis(experimental,videos,snapshots,data.updatedAt,project.id);
