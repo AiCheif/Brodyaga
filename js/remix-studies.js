@@ -49,12 +49,19 @@
     return {windowDays,rules,checked,comparable,insufficient,candidates:candidates.length,signals:signals.sort((a,b)=>b.boundary.localeCompare(a.boundary)||a.age-b.age)};
   }
   function projectRateShifts(videos,snapshots,updatedAt){
-    const end=Date.parse(updatedAt),map=new Map(),out=[],result={checked:0,comparable:0,signals:out};if(!Number.isFinite(end))return result;
+    const end=Date.parse(updatedAt),map=new Map(),result={checked:0,comparable:0,signals:[],comparisons:[]};if(!Number.isFinite(end))return result;
     for(const s of snapshots){const time=Date.parse(s.updatedAt);if(Number.isFinite(time)&&time<end)map.set(time,{time,views:s.views||{}});}map.set(end,{time:end,views:Object.fromEntries(videos.filter(v=>known(v.views)).map(v=>[v.id,v.views]))});const series=[...map.values()].sort((a,b)=>a.time-b.time);
     for(let i=2;i<series.length;i++){result.checked++;const a=series[i-2],b=series[i-1],c=series[i],hours1=(b.time-a.time)/hour,hours2=(c.time-b.time)/hour;if(hours1<.5||hours2<.5||hours1>48||hours2>48||Math.max(hours1,hours2)>2*Math.min(hours1,hours2))continue;const eligible=videos.filter(v=>known(a.views[v.id])),common=eligible.filter(v=>known(b.views[v.id])&&known(c.views[v.id])),coverage=eligible.length?common.length/eligible.length:0;if(common.length<10||coverage<.6)continue;
-      const before=common.reduce((n,v)=>n+b.views[v.id]-a.views[v.id],0)/hours1,after=common.reduce((n,v)=>n+c.views[v.id]-b.views[v.id],0)/hours2,delta=after-before,relative=Math.max(before,after)>0?Math.abs(delta)/Math.max(before,after):0;if(before<0||after<0)continue;result.comparable++;if(Math.abs(delta)<20||relative<.5)continue;
-      out.push({from:a.time,middle:b.time,to:c.time,hours1,hours2,before,after,delta,relative,changePct:before>0?100*delta/before:null,direction:delta>0?'up':'down',common:common.length,eligible:eligible.length,coverage});
-    }out.sort((a,b)=>b.to-a.to);return result;
+      const before=common.reduce((n,v)=>n+b.views[v.id]-a.views[v.id],0)/hours1,after=common.reduce((n,v)=>n+c.views[v.id]-b.views[v.id],0)/hours2,delta=after-before,relative=Math.max(before,after)>0?Math.abs(delta)/Math.max(before,after):0;
+      if(before<0||after<0)continue;
+      const comparison={from:a.time,middle:b.time,to:c.time,hours1,hours2,before,after,delta,relative,changePct:before>0?100*delta/before:null,direction:delta===0?'flat':delta>0?'up':'down',common:common.length,eligible:eligible.length,coverage};
+      result.comparisons.push(comparison);
+      if(Math.abs(delta)>=20&&relative>=.5)result.signals.push(comparison);
+    }
+    result.comparable=result.comparisons.length;
+    result.comparisons.reverse();
+    result.signals.reverse();
+    return result;
   }
   function analyze(videos,snapshots,updatedAt){const history=histories(videos,snapshots,updatedAt),ages=ageSamples(videos,history,Date.parse(updatedAt));return {distribution:distribution(videos),ages,lifecycle:lifecycle(history),bursts:delayedBursts(videos,history)};}
   const api={analyze,distribution,histories,ageSamples,lifecycle,delayedBursts,tags,titleStudy,checkpoints,cohortStudy,publicationDay,cohortShifts,projectRateShifts};if(typeof module==='object'&&module.exports)module.exports=api;else root.RemixStudies=api;

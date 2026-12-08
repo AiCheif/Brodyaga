@@ -78,13 +78,18 @@
     const daily=panel('Откуда приходит прирост',period);
     const countNote=`Всего роликов: ${fmt(videos.length)}`;
     daily.append(el('p','rank-analysis-note',excluded?`${countNote} · Вне замера: ${fmt(excluded)}`:countNote));
-    const newLabel='новые < 24 ч',oldLabel='старые > 24 ч';
+    const newLabel='новые <24 ч',oldLabel='старые >24 ч';
     const comparable=newViews+b.older.views;
     if(newViews>=0&&b.older.views>=0&&comparable>0){
       const pct=100*newViews/comparable,newPct=Math.round(pct),oldPct=100-newPct;
       const bar=el('div','rank-analysis-split');bar.setAttribute('role','img');bar.setAttribute('aria-label',`${newLabel}: ${newPct}%, ${oldLabel}: ${oldPct}%`);
       const left=el('span','rank-analysis-new',pct>=12?`${newPct}%`:''),right=el('span','rank-analysis-old',100-pct>=12?`${oldPct}%`:'');left.style.width=pct+'%';right.style.width=(100-pct)+'%';bar.append(left,right);
-      const legend=el('div','rank-analysis-legend');for(const [kind,label,share,value] of [['new',newLabel,newPct,newViews],['old',oldLabel,oldPct,b.older.views]]){const item=el('span','rank-analysis-legend-item');item.append(el('i',`rank-analysis-swatch rank-analysis-${kind}`),el('span','',`${label}: ${share}%`),el('strong','',signed(value)));legend.append(item);}
+      const legend=el('div','rank-analysis-legend');
+      for(const [kind,label,value] of [['new','Новые',newViews],['old','Старые',b.older.views]]){
+        const item=el('span','rank-analysis-legend-item');
+        item.append(el('i',`rank-analysis-swatch rank-analysis-${kind}`),el('span','',label),el('strong','',signed(value)));
+        legend.append(item);
+      }
       daily.append(bar,legend);
     }
     table(daily,['Группа','Роликов','Прирост'],[
@@ -141,8 +146,89 @@
       const rows=r.signals.map(d=>{const badge=el('span',`rank-shift-badge ${d.status==='signal'?'rank-shift-signal':'rank-shift-preliminary'}`,d.status==='signal'?'Сопоставимый сигнал':'Предварительно');const status=el('div','rank-shift-status');status.append(badge);if(d.issues.length)status.append(el('small','',d.issues.map(i=>issueLabels[i]).join('; ')));const diff=el('span',d.direction==='down'?'rank-metric-negative':'rank-analysis-gain',`${d.direction==='up'?'↑':'↓'} ${rateChange(d)}`),near=window.RemixJournal.related(window.RemixJournal.entries(),projectId,d.boundary),journalLink=el('a','rank-analysis-link',`${near.length} · журнал ↗`);journalLink.href=`remixes.html?song=${encodeURIComponent(projectId)}&mode=journal&date=${encodeURIComponent(d.boundary)}`;return [`${dayText(d.boundary)}`,ageLabel(d.age),`${fmt(d.before.median)} → ${fmt(d.after.median)}`,diff,`${fmt(d.before.measured)} / ${fmt(d.before.eligible)} (${pct(d.before.measured,d.before.eligible)})`,`${fmt(d.after.measured)} / ${fmt(d.after.eligible)} (${pct(d.after.measured,d.after.eligible)})`,status,journalLink];});
       const shiftHeaders=['Граница (с даты включительно)','Возраст','Медиана до → после','Изменение','До: замеры','После: замеры','Качество данных','События ±2 дня'];table(shiftData,shiftHeaders,rows.slice(0,12));if(rows.length>12){const more=el('details','rank-study-more');more.append(el('summary','',`Ещё ${fmt(rows.length-12)} наблюдений`));table(more,shiftHeaders,rows.slice(12));shiftData.append(more);}shiftData.append(el('p','rank-analysis-note','Даже сопоставимый сигнал может зависеть от состава авторов, форматов, времени публикаций и внешних событий. Процент изменения рассчитывается относительно медианы до границы; при нулевой исходной медиане он не определён. Записи в журнале — контекст, не доказательство причин.'));}
     shiftSelect.addEventListener('change',drawShifts);drawShifts();
-    const flow=panel('Изменения общей скорости просмотров','Оперативное сравнение двух последовательных интервалов сбора по одним и тем же роликам. Новые ролики не добавляются к приросту; сравнивается скорость в час. Это не сравнение результатов публикаций в одинаковом возрасте.');root.insertBefore(flow,daily);
-    const flowStudy=window.RemixStudies.projectRateShifts(videos,snapshots,updatedAt);flow.append(el('p','rank-analysis-note',`Сопоставимых пар: ${fmt(flowStudy.comparable)} из ${fmt(flowStudy.checked)}. Сигнал — разница ≥20 просмотров/ч и ≥50% от большей скорости, минимум 10 общих роликов, покрытие ≥60%. Интервалы от 30 минут до 48 часов, длительности различаются максимум вдвое. Отрицательные суммарные приросты исключены.`));if(flowStudy.signals.length)table(flow,['Граница замеров (МСК)','Скорость до → после, просм./ч','Изменение','Роликов в обоих интервалах','Длительность до / после'],flowStudy.signals.slice(0,10).map(d=>[dateTime(d.middle),`${dec(d.before)} → ${dec(d.after)}`,el('span',d.direction==='down'?'rank-metric-negative':'rank-analysis-gain',rateChange(d)),`${fmt(d.common)} / ${fmt(d.eligible)} (${pct(d.common,d.eligible)})`,`${dec(d.hours1)} / ${dec(d.hours2)} ч`]));else flow.append(el('p','rank-empty',flowStudy.comparable?'Заметных изменений общей скорости пока не обнаружено.':'Пока недостаточно сопоставимых интервалов.'));
+    const flow=panel('Когда ролики набирали просмотры быстрее или медленнее','В каждой строке — одни и те же ролики за два соседних периода. Сравниваем, сколько просмотров в час они набирали вместе. Время московское.');
+    root.insertBefore(flow,daily);
+    const flowStudy=window.RemixStudies.projectRateShifts(videos,snapshots,updatedAt);
+    if(flowStudy.comparable){
+      const filterLabel=el('label','rank-study-control','Показывать ');
+      const filterSelect=el('select');
+      for(const [value,title] of [['sharp','Резкие изменения'],['all','Все сравнения'],['custom','Свой порог']]){
+        const option=el('option','',title);
+        option.value=value;
+        filterSelect.append(option);
+      }
+      filterSelect.value='sharp';
+      filterLabel.append(filterSelect);
+      const thresholds=el('div');
+      function thresholdInput(title,value,max){
+        const label=el('label','rank-study-control',title),input=el('input');
+        input.type='number';input.min='0';input.step='any';input.required=true;
+        if(max!==undefined)input.max=String(max);
+        input.value=String(value);
+        label.append(input);thresholds.append(label);
+        return input;
+      }
+      const minRate=thresholdInput('Разница от, просм./ч ',20);
+      const minPercent=thresholdInput('Разница от, % большей скорости ',50,100);
+      const flowOutput=el('div');
+      flow.append(filterLabel,thresholds,flowOutput);
+      const periodDay=new Intl.DateTimeFormat('ru-RU',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/Moscow'});
+      const periodTime=new Intl.DateTimeFormat('ru-RU',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Moscow'});
+      const rateCell=(rate,from,to)=>{
+        const cell=el('span');
+        const firstDay=periodDay.format(from),lastDay=periodDay.format(to);
+        if(firstDay===lastDay){
+          cell.append(el('strong','',`${periodTime.format(from)}–${periodTime.format(to)}`),el('br'),el('small','',firstDay));
+        }else{
+          cell.append(el('strong','',clock.format(from)),el('br'),el('strong','',`— ${clock.format(to)}`));
+        }
+        cell.append(el('br'),el('span','',`${dec(rate)} просм./ч`));
+        return cell;
+      };
+      let limit=10;
+      function drawFlow(){
+        const custom=filterSelect.value==='custom';
+        thresholds.hidden=!custom;
+        flowOutput.replaceChildren();
+        let comparisons=flowStudy.signals;
+        if(filterSelect.value==='all')comparisons=flowStudy.comparisons;
+        if(custom){
+          if(!minRate.validity.valid||!minPercent.validity.valid){
+            flowOutput.append(el('p','rank-empty','Укажите разницу от 0 просм./ч и процент от 0 до 100.'));
+            return;
+          }
+          comparisons=flowStudy.comparisons.filter(d=>Math.abs(d.delta)>=minRate.valueAsNumber&&d.relative>=minPercent.valueAsNumber/100);
+        }
+        if(!comparisons.length){
+          flowOutput.append(el('p','rank-empty','При таком фильтре совпадений нет.'));
+          return;
+        }
+        const rows=comparisons.slice(0,limit).map(d=>[
+          rateCell(d.before,d.from,d.middle),
+          rateCell(d.after,d.middle,d.to),
+          d.delta===0?'0%':el('span',d.direction==='down'?'rank-metric-negative':'rank-analysis-gain',d.before===0?'Рост с нуля':rateChange(d)),
+          fmt(d.common)
+        ]);
+        table(flowOutput,['Первый период','Второй период','Изменение','Роликов'],rows);
+        if(comparisons.length>limit){
+          const more=el('button','outline',`Показать ещё (${fmt(comparisons.length-limit)})`);
+          more.type='button';
+          more.addEventListener('click',()=>{limit+=10;drawFlow();});
+          flowOutput.append(more);
+        }
+      }
+      const resetFlow=()=>{limit=10;drawFlow();};
+      filterSelect.addEventListener('change',resetFlow);
+      thresholds.addEventListener('input',resetFlow);
+      drawFlow();
+    }else{
+      flow.append(el('p','rank-empty','Пока мало замеров для сравнения.'));
+    }
+    const flowRules=el('details','rank-study-more');
+    flowRules.append(el('summary','','Как отбираются изменения'),
+      el('p','',`Из ${fmt(flowStudy.checked)} пар периодов для сравнения подошло ${fmt(flowStudy.comparable)}. Фильтр «Резкие изменения» выбирает пары с разницей от 20 просмотров в час и от 50% большей из двух скоростей.`),
+      el('p','','В трёх последовательных замерах должны присутствовать хотя бы 10 общих роликов и не менее 60% роликов первого замера. Каждый период длится от 30 минут до 48 часов. Самый длинный может быть максимум вдвое длиннее короткого. Пары с падением суммарного счётчика пропускаются.'));
+    flow.append(flowRules);
     const bursts=panel('Отложенные всплески просмотров','Подтверждённое ускорение после 24 часов: не более 2 просмотров/ч за 2–48 часов, затем не менее 50 за 0,5–24 часа со скоростью от 5 просмотров/ч и минимум в 3 раза выше прежней. Отдельно показываем заметный рост после суток без подтверждения ускорения (от 100 просмотров и 5/ч) и большие изменения между редкими замерами, пересекающими возраст 24 часа.');
     const burstRows=studies.bursts;
     if(burstRows.length){const confirmed=burstRows.filter(d=>d.kind==='burst'||d.kind==='second').length;bursts.append(el('p','rank-analysis-note',`Подтверждённых ускорений: ${fmt(confirmed)}. Всего интересных интервалов: ${fmt(burstRows.length)} у ${fmt(new Set(burstRows.map(d=>d.video.id)).size)} роликов. Вторая волна — только если ранее также наблюдался заметный всплеск. При редких замерах невозможно определить точное время роста.`));const labels={second:'Вторая волна',burst:'Поздний всплеск',late:'Рост после суток',uncertain:'Время роста неизвестно'};const rows=burstRows.map(d=>[link(videoURL(d.video.id),d.video.title||'Shorts','rank-analysis-link'),labels[d.kind],`${dec(d.ageFrom)}–${dec(d.ageTo)} ч`,d.beforeRate===null?dec(d.rate):`${dec(d.beforeRate)} → ${dec(d.rate)}`,change(d.delta),dateTime(d.to)]);table(bursts,['Ролик','Тип','Возраст','Просм./ч','Прирост','Конец замера'],rows.slice(0,12));if(rows.length>12){const more=el('details','rank-study-more'),summary=el('summary','',`Ещё ${fmt(rows.length-12)} событий`);more.append(summary);table(more,['Ролик','Тип','Возраст','Просм./ч','Прирост','Конец замера'],rows.slice(12));bursts.append(more);}}else bursts.append(el('p','rank-empty','Пока нет интересных интервалов по этим критериям.'));
