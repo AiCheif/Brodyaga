@@ -48,6 +48,8 @@
     const latestDay=Number.isFinite(end)?dayKey(end):null;
     for(const key of days){
       const point=daily.get(key);
+      const measuredViews=Object.values(point?.views||{}).filter(known);
+      const totalViews=measuredViews.length?sum(measuredViews):null;
       let growth=null,newGrowth=null,coverage=0,intervalDays=null;
       if(point&&prior){
         intervalDays=(point.time-prior.time)/day;
@@ -68,7 +70,7 @@
       const previousDayMeasured=point&&prior&&dayKey(prior.time)===dayKey(point.time-day);
       const hasDailyComparison=growth!==null&&Boolean(previousDayMeasured)&&intervalDays<=26/24
         &&(intervalDays>=22/24||key===latestDay);
-      timeline.push({date:key,published:publisherDays.get(key)||0,growth,newGrowth,coverage,intervalDays,hasDailyComparison});
+      timeline.push({date:key,published:publisherDays.get(key)||0,growth,newGrowth,coverage,totalViews,intervalDays,hasDailyComparison});
       if(point)prior=point;
     }
     const authorRows=authors.map(a=>{const clips=(a.videoIds||[]).map(id=>byId.get(id)).filter(Boolean),withViews=clips.filter(v=>known(v.views));const recent=clips.filter(v=>v.views24hInfo?.newVideo);return {name:a.name,count:clips.length,views:sum(withViews.map(v=>v.views)),average:withViews.length?sum(withViews.map(v=>v.views))/withViews.length:null,median:median(withViews.map(v=>v.views)),hits:withViews.filter(v=>v.views>=1000).length,newCount:recent.length,newViews:sum(recent.map(v=>v.views24h))};}).sort((a,b)=>b.views-a.views);

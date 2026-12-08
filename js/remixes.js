@@ -96,11 +96,29 @@
       [newLabel,fmt(newClips.length),change(newClips.length?newViews:null)],
       [oldLabel,fmt(b.older.count),change(b.older.count?b.older.views:null)]
     ]);
-    const timeline=panel('Динамика по дням','Прирост просмотров — сколько набрали все учтённые ролики между последними замерами двух дней. У новых роликов считаем просмотры с публикации. Даты — по Москве.');
+    const timeline=panel('Динамика по дням','Прирост просмотров — сколько набрали все учтённые ролики между последними замерами двух дней. У новых роликов считаем просмотры с публикации. Всего просмотров — сумма в последнем замере дня. Даты — по Москве.');
     const recent=a.timeline.filter(d=>d.hasDailyComparison).slice(-30),max=Math.max(1,...recent.map(d=>d.published));
-    if(recent.length){const chart=el('div','rank-publication-chart'),chartDays=recent.slice(-7),chartMax=Math.max(1,...chartDays.map(d=>d.published));chart.setAttribute('aria-label','Публикации за последние семь дат');for(const d of chartDays){const col=el('div','rank-publication-col'),bar=el('span','rank-publication-bar'),value=el('span','rank-publication-value',fmt(d.published));bar.style.height=(100*d.published/chartMax)+'%';col.title=`${d.date}: ${d.published} публикаций`;const track=el('div','rank-publication-track');track.append(bar);col.append(value,track,el('small','',d.date.slice(5).split('-').reverse().join('.')));chart.append(col);}timeline.append(chart);}
     if(recent.length){
-      table(timeline,['Дата','Публикации','Прирост просмотров','Из них у новых','Роликов учтено'],[...recent].reverse().map(d=>{const cell=el('div','rank-analysis-barcell');const bar=el('span','rank-analysis-bar');bar.style.width=(100*d.published/max)+'%';cell.append(bar,el('b','',fmt(d.published)));return [d.date,cell,change(d.growth),change(d.newGrowth),fmt(d.coverage)];}));
+      const chart=el('div','rank-daily-growth-chart'),chartDays=recent.slice(-7);
+      const values=chartDays.map(d=>d.growth),high=Math.max(0,...values),low=Math.min(0,...values),range=high-low;
+      chart.style.setProperty('--rank-growth-zero',`${range?100*high/range:100}%`);
+      chart.setAttribute('role','img');
+      chart.setAttribute('aria-label',`Прирост просмотров по дням. ${chartDays.map(d=>`${d.date} — ${signed(d.growth)}`).join(', ')}`);
+      for(const d of chartDays){
+        const col=el('div',`rank-daily-growth-col${d.growth<0?' rank-daily-growth-negative':''}`);
+        const track=el('div','rank-daily-growth-track');
+        const bar=el('span','rank-daily-growth-bar');
+        if(range){
+          bar.style.top=`${100*(high-Math.max(0,d.growth))/range}%`;
+          bar.style.height=`${100*Math.abs(d.growth)/range}%`;
+        }
+        col.title=`${d.date} · ${signed(d.growth)} просмотров`;
+        track.append(bar);
+        col.append(el('span','rank-daily-growth-value',signed(d.growth)),track,el('small','',d.date.slice(5).split('-').reverse().join('.')));
+        chart.append(col);
+      }
+      timeline.append(chart);
+      table(timeline,['Дата','Публикации','Прирост просмотров','Из них у новых','Роликов учтено','Всего просмотров'],[...recent].reverse().map(d=>{const cell=el('div','rank-analysis-barcell');const bar=el('span','rank-analysis-bar');bar.style.width=(100*d.published/max)+'%';cell.append(bar,el('b','',fmt(d.published)));return [d.date,cell,change(d.growth),change(d.newGrowth),fmt(d.coverage),fmt(d.totalViews)];}));
     }else{
       timeline.append(el('p','rank-empty','Пока нет замеров за соседние дни для дневного сравнения.'));
     }
