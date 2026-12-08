@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:57:59.6422403Z",
+  "updatedAt": "2026-12-08T15:42:47.7480113Z",
   "projectId": "new-song",
   "matchTerms": [
     "Окаянная"
@@ -13,17 +13,6 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-08T14:46:07Z",
       "durationSeconds": 11.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "0w5TJrLpxeE",
-      "url": "https://www.youtube.com/shorts/0w5TJrLpxeE",
-      "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
-      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
-      "channelTitle": "🍓Никуля Егошева🍓",
-      "publishedAt": "2026-12-08T12:01:43Z",
-      "durationSeconds": 16.0,
       "evidence": null,
       "status": "review"
     }
