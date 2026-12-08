@@ -96,10 +96,14 @@
       [newLabel,fmt(newClips.length),change(newClips.length?newViews:null)],
       [oldLabel,fmt(b.older.count),change(b.older.count?b.older.views:null)]
     ]);
-    const timeline=panel('Динамика по дням','Публикации — по московскому времени. Прирост рассчитан только по роликам, присутствующим в обоих последовательных дневных замерах; он не включает впервые обнаруженные просмотры.');
-    const recent=a.timeline.slice(-30),max=Math.max(1,...recent.map(d=>d.published));
+    const timeline=panel('Динамика по дням','Прирост просмотров — сколько набрали все учтённые ролики между последними замерами двух дней. У новых роликов считаем просмотры с публикации. Даты — по Москве.');
+    const recent=a.timeline.filter(d=>d.hasDailyComparison).slice(-30),max=Math.max(1,...recent.map(d=>d.published));
     if(recent.length){const chart=el('div','rank-publication-chart'),chartDays=recent.slice(-7),chartMax=Math.max(1,...chartDays.map(d=>d.published));chart.setAttribute('aria-label','Публикации за последние семь дат');for(const d of chartDays){const col=el('div','rank-publication-col'),bar=el('span','rank-publication-bar'),value=el('span','rank-publication-value',fmt(d.published));bar.style.height=(100*d.published/chartMax)+'%';col.title=`${d.date}: ${d.published} публикаций`;const track=el('div','rank-publication-track');track.append(bar);col.append(value,track,el('small','',d.date.slice(5).split('-').reverse().join('.')));chart.append(col);}timeline.append(chart);}
-    table(timeline,['Дата','Публикации','Прирост между замерами','Роликов в замере','Интервал'],[...recent].reverse().map(d=>{const cell=el('div','rank-analysis-barcell');const bar=el('span','rank-analysis-bar');bar.style.width=(100*d.published/max)+'%';cell.append(bar,el('b','',fmt(d.published)));return [d.date,cell,change(d.growth),d.growth==null?'—':fmt(d.coverage),d.intervalDays==null?'—':`${d.intervalDays.toLocaleString('ru-RU',{maximumFractionDigits:2})} д`];}));
+    if(recent.length){
+      table(timeline,['Дата','Публикации','Прирост просмотров','Из них у новых','Роликов учтено','Интервал'],[...recent].reverse().map(d=>{const cell=el('div','rank-analysis-barcell');const bar=el('span','rank-analysis-bar');bar.style.width=(100*d.published/max)+'%';cell.append(bar,el('b','',fmt(d.published)));return [d.date,cell,change(d.growth),change(d.newGrowth),fmt(d.coverage),`${d.intervalDays.toLocaleString('ru-RU',{maximumFractionDigits:2})} д`];}));
+    }else{
+      timeline.append(el('p','rank-empty','Пока нет замеров за соседние дни для дневного сравнения.'));
+    }
     const life=panel('Жизненный цикл роликов','Возраст на момент последнего сбора. Медиана просмотров — накопленная, а активность — доля роликов с положительным сопоставимым приростом за сутки.');
     table(life,['Возраст','Роликов','Медиана','Активных / измерено','Прирост'],a.lifecycle.map(d=>[d.label,fmt(d.count),fmt(d.median),`${fmt(d.active)} / ${fmt(d.measured)}`,change(d.growth)]));
     const studies=window.RemixStudies.analyze(videos,snapshots,updatedAt);
