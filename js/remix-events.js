@@ -207,7 +207,8 @@
       const toolbar=el('div','rank-contributions-toolbar'),download=el('button','outline','Скачать CSV');
       download.type='button';
       download.addEventListener('click',()=>{
-        const csv=contributionsCsv(r,[...negative,...positive],{project:project?.title,platform:isTikTok?'TikTok':'YouTube'});
+        const exportRows=[...negative,...positive].map(row=>({...row,thumbnail:row.thumbnail?new URL(row.thumbnail,document.baseURI).href:null}));
+        const csv=contributionsCsv(r,exportRows,{project:project?.title,platform:isTikTok?'TikTok':'YouTube'});
         const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
         const stamp=time=>new Date(time).toISOString().slice(0,16).replace(':','-')+'Z';
         const file=el('a');file.href=url;
@@ -216,11 +217,11 @@
       });
       toolbar.append(el('p','rank-analysis-note',`Отрицательный вклад ${signed(sum(negative))} · Положительный вклад ${signed(sum(positive))} · Итого ${signed(r.totalChange)}`),download);
       content.append(toolbar);
-      for(const [label,rows] of [['Отрицательный вклад',negative],['Положительный вклад',positive]]){
-        if(!rows.length)continue;
+      for(const [label,groupRows] of [['Отрицательный вклад',negative],['Положительный вклад',positive]]){
+        if(!groupRows.length)continue;
         const group=el('section','rank-contributions'),list=el('ul','rank-contributions-list');
         group.append(el('h3','',label),list);content.append(group);
-        for(const {name,authorName,authorUrl,url,thumbnail,status,before,after,change} of rows){
+        for(const {name,authorName,authorUrl,url,thumbnail,status,before,after,change} of groupRows){
           const row=el('li','rank-contribution'),copy=el('div','rank-contribution-copy');
           const title=el(url?'a':'span','',name);
           if(url){title.href=url;title.target='_blank';title.rel='noopener noreferrer';}

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url);
-const {collect,updates,collectUpdate}=require('../js/remix-events.js');
+const {collect,updates,collectUpdate,contributionsCsv}=require('../js/remix-events.js');
 const t=n=>new Date(Date.UTC(2026,11,5,n)).toISOString();
 const video=(id,views,publishedAt=t(-72))=>({id,views,publishedAt});
 const videos=[video('old',1100),video('drop',90),video('new',400,t(10)),video('late',1000)];
@@ -23,6 +23,13 @@ assert.equal(collect(videos,[],history,t(12),'24h').start,Date.parse(t(6)));
 const removed=collect([video('old',10)],[],[{updatedAt:t(6),views:{old:0,removed:20,unknown:null}}],t(12),'7d');
 assert.equal(removed.totalChange,-10);assert.equal(removed.growth,10);
 assert.deepEqual(removed.contributions,[{id:'old',before:0,after:10,change:10},{id:'removed',before:20,after:null,change:-20}]);
+const csv=contributionsCsv(removed,[
+  {...removed.contributions[1],name:'Выбывший',status:'Выбыл из замера'},
+  {...removed.contributions[0],name:'=1+1; "ролик"',authorName:'  @Автор',url:'https://example.test/short'}
+],{project:'Окаянная',platform:'YouTube'});
+assert(csv.startsWith('\uFEFF"Проект";"Площадка";"Начало замера (МСК)"'));
+assert(csv.includes('"Выбывший";;20;;-20;"Выбыл из замера"'));
+assert(csv.includes(`"'=1+1; ""ролик""";"'  @Автор";0;10;10;;"https://example.test/short"`));
 assert.equal(collect([video('old',0)],[],[{updatedAt:t(6),views:{old:0}}],t(12)).totalChange,0);
 assert.equal(collect([video('old',0)],[],[{updatedAt:t(6),views:{old:null}}],t(12)).totalChange,null);
 const recross=collect([video('old',1100)],[],[{updatedAt:t(6),views:{old:1100}},{updatedAt:t(9),views:{old:950}}],t(12));
