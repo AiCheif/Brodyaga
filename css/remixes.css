@@ -182,6 +182,8 @@ html.reload-top body{overflow-anchor:none}
 .shorts-page .shorts-controls{display:flex;align-items:center;gap:12px;margin:24px 0 10px}
 .shorts-page .shorts-sort{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:14px}
 .shorts-page .shorts-sort select{max-width:none;min-height:44px}
+.shorts-page .rank-source-filter{flex-wrap:wrap;max-width:100%}
+.shorts-page .rank-source-filter select{max-width:100%;min-width:0}
 .rank-growth-filter{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;margin:0 0 10px}
 .rank-growth-filter .shorts-sort{max-width:100%}
 .rank-growth-filter input{width:9rem;min-width:0;min-height:44px;padding:7px 10px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:8px;font:inherit}

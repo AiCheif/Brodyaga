@@ -26,35 +26,23 @@
     });
     return {eligible:eligible.length,measured:measurements.size,slots,frequency};
   }
-  function analyze(videos,authors,snapshots,updatedAt){
-    const end=Date.parse(updatedAt),valid=videos.filter(v=>known(v.views)),byId=new Map(videos.map(v=>[v.id,v]));
-    const buckets={new:{count:0,views:0},older:{count:0,views:0},partial:{count:0,views:0},missing:{count:0,views:0}};
-    const olderBaselines=new Set();
-    for(const v of videos){
-      const g=v.views24hInfo,k=!Number.isFinite(g?.value)?'missing':g.newVideo?'new':g.partial?'partial':'older';
-      buckets[k].count++;
-      if(k!=='missing')buckets[k].views+=g.value;
-      if(k==='older'){
-        const time=Date.parse(g.from);
-        if(Number.isFinite(time))olderBaselines.add(time);
-      }
-    }
-    const total=sum(valid.map(v=>v.views));
+  function dailyTimeline(videos,snapshots,updatedAt,includeId){
+    const end=Date.parse(updatedAt),selected=includeId?videos.filter(video=>includeId(video.id)):videos;
     const publisherDays=new Map();
-    for(const v of videos){const t=Date.parse(v.publishedAt);if(!Number.isFinite(t)||t>end)continue;const key=dayKey(t);publisherDays.set(key,(publisherDays.get(key)||0)+1);}
+    for(const v of selected){const t=Date.parse(v.publishedAt);if(!Number.isFinite(t)||t>end)continue;const key=dayKey(t);publisherDays.set(key,(publisherDays.get(key)||0)+1);}
     const daily=new Map();
     for(const s of snapshots){const t=Date.parse(s.updatedAt);if(!Number.isFinite(t)||t>end)continue;const key=dayKey(t),prior=daily.get(key);if(!prior||t>prior.time)daily.set(key,{time:t,views:s.views||{}});}
     const days=[...new Set([...publisherDays.keys(),...daily.keys()])].sort(),timeline=[];let prior=null;
     const latestDay=Number.isFinite(end)?dayKey(end):null;
     for(const key of days){
       const point=daily.get(key);
-      const measuredViews=Object.values(point?.views||{}).filter(known);
+      const measuredViews=Object.entries(point?.views||{}).filter(([id,views])=>known(views)&&(!includeId||includeId(id))).map(([,views])=>views);
       const totalViews=measuredViews.length?sum(measuredViews):null;
       let growth=null,newGrowth=null,coverage=0,intervalDays=null;
       if(point&&prior){
         intervalDays=(point.time-prior.time)/day;
         let totalGain=0,newGain=0;
-        for(const video of videos){
+        for(const video of selected){
           const current=point.views[video.id],previous=prior.views[video.id];
           if(!known(current))continue;
           const published=Date.parse(video.publishedAt);
@@ -73,6 +61,23 @@
       timeline.push({date:key,published:publisherDays.get(key)||0,growth,newGrowth,coverage,totalViews,intervalDays,hasDailyComparison});
       if(point)prior=point;
     }
+    return timeline;
+  }
+  function analyze(videos,authors,snapshots,updatedAt){
+    const end=Date.parse(updatedAt),valid=videos.filter(v=>known(v.views)),byId=new Map(videos.map(v=>[v.id,v]));
+    const buckets={new:{count:0,views:0},older:{count:0,views:0},partial:{count:0,views:0},missing:{count:0,views:0}};
+    const olderBaselines=new Set();
+    for(const v of videos){
+      const g=v.views24hInfo,k=!Number.isFinite(g?.value)?'missing':g.newVideo?'new':g.partial?'partial':'older';
+      buckets[k].count++;
+      if(k!=='missing')buckets[k].views+=g.value;
+      if(k==='older'){
+        const time=Date.parse(g.from);
+        if(Number.isFinite(time))olderBaselines.add(time);
+      }
+    }
+    const total=sum(valid.map(v=>v.views));
+    const timeline=dailyTimeline(videos,snapshots,updatedAt);
     const authorRows=authors.map(a=>{const clips=(a.videoIds||[]).map(id=>byId.get(id)).filter(Boolean),withViews=clips.filter(v=>known(v.views));const recent=clips.filter(v=>v.views24hInfo?.newVideo);return {name:a.name,count:clips.length,views:sum(withViews.map(v=>v.views)),average:withViews.length?sum(withViews.map(v=>v.views))/withViews.length:null,median:median(withViews.map(v=>v.views)),hits:withViews.filter(v=>v.views>=1000).length,newCount:recent.length,newViews:sum(recent.map(v=>v.views24h))};}).sort((a,b)=>b.views-a.views);
     const ranges=[[0,1,'До суток'],[1,3,'1–3 дня'],[3,7,'3–7 дней'],[7,14,'7–14 дней'],[14,Infinity,'14+ дней']];
     const lifecycle=ranges.map(([lo,hi,label])=>{const clips=valid.filter(v=>{const age=(end-Date.parse(v.publishedAt))/day;return age>=lo&&age<hi;});const measured=clips.filter(v=>Number.isFinite(v.views24h)&&!v.views24hInfo.partial);return {label,count:clips.length,median:median(clips.map(v=>v.views)),active:measured.filter(v=>v.views24h>0).length,measured:measured.length,growth:measured.length?sum(measured.map(v=>v.views24h)):null};});
@@ -82,5 +87,5 @@
     const revived=valid.filter(v=>Number.isFinite(v.views24h)&&!v.views24hInfo.newVideo&&!v.views24hInfo.partial&&v.views24h>0).sort((a,b)=>b.views24h-a.views24h).slice(0,8);
     return {total,knownCount:valid.length,median:median(valid.map(v=>v.views)),hits:valid.filter(v=>v.views>=1000).length,buckets,olderBaselines:[...olderBaselines].sort((a,b)=>a-b),timeline,authorRows,lifecycle,milestones,revived,publication:publicationStudy(videos,authors,snapshots,end)};
   }
-  root.remixAnalysis={analyze};
+  root.remixAnalysis={analyze,dailyTimeline};
 })(globalThis);

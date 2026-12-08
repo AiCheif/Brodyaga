@@ -3,6 +3,10 @@
     "4_LbOZCFSVM",
     "CehR7wqdMgI"
   ],
+  "sourceDetails": [
+    { "id": "4_LbOZCFSVM", "title": "27 ноября", "publishedAt": "2026-11-27T16:30:01Z", "durationSeconds": 10 },
+    { "id": "CehR7wqdMgI", "title": "2 декабря", "publishedAt": "2026-12-02T16:30:27Z", "durationSeconds": 26 }
+  ],
   "matchTerms": [
     "Окаянная"
   ],
@@ -245,6 +249,7 @@
     "Z7VN2AumC4Q",
     "G5bJNJ8f8V8",
     "uBB_qCGtuTA",
-    "DcHWFU3-djg"
+    "DcHWFU3-djg",
+    "FQ083L9Ffto"
   ]
 }

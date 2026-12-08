@@ -89,7 +89,7 @@
     result.events.sort((a,b)=>b.score-a.score||b.time-a.time);
     return result;
   }
-  function contributionsCsv(result,rows,{project='',platform=''}={}){
+  function contributionsCsv(result,rows,{project='',platform='',includeSource=false}={}){
     function cell(value){
       if(value==null)return '';
       if(typeof value==='number')return String(value);
@@ -97,10 +97,11 @@
       return `"${text.replaceAll('"','""')}"`;
     }
     const header=['Проект','Площадка','Начало замера (МСК)','Конец замера (МСК)','Ролик','Автор',
-      'Просмотры в начале','Просмотры в конце','Вклад в изменение просмотров','Статус','Ссылка на ролик','Ссылка на автора','Ссылка на превью'];
+      'Просмотры в начале','Просмотры в конце','Вклад в изменение просмотров','Статус','Ссылка на ролик','Ссылка на автора','Ссылка на превью',
+      ...(includeSource?['Исходный сниппет','Основание']:[])];
     const start=date(result.start),end=date(result.end);
     const data=rows.map(row=>[project,platform,start,end,row.name,row.authorName,row.before,row.after,row.change,
-      row.status,row.url,row.authorUrl,row.thumbnail]);
+      row.status,row.url,row.authorUrl,row.thumbnail,...(includeSource?[row.source?.title,row.source?.evidence]:[])]);
     return '\uFEFF'+[header,...data].map(row=>row.map(cell).join(';')).join('\r\n')+'\r\n';
   }
   const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n;};
@@ -143,14 +144,14 @@
     card.append(copy);
     return card;
   }
-  function render(container,videos,authors,snapshots,updatedAt,showHistory,{preview=false,onOpen,authorHref,project}={}){
+  function render(container,videos,authors,snapshots,updatedAt,showHistory,{preview=false,onOpen,authorHref,project,sourceModel}={}){
     const periods=[['history','Обновления'],['24h','24 часа'],['7d','7 дней']];
     container.replaceChildren(el(preview?'h3':'h2','',preview?'Что изменилось':'События проекта'));
     const toolbar=el('div','rank-events-period'),body=el('div','rank-events-body');
     const journal=el('div','rank-events-journal'),select=el('select','rank-research-filter'),older=el('button','outline','← Старее'),newer=el('button','outline','Новее →');
     const entries=updates(videos,snapshots,updatedAt).slice(1).reverse();
     const byId=new Map(videos.map(video=>[video.id,video])),isTikTok=videos.some(video=>video.platform==='tiktok');
-    let view='events',contributionAge='all';
+    let view='events',contributionAge='all',contributionSource='all';
     select.setAttribute('aria-label','Выберите обновление');
     for(const [i,p] of entries.entries()){const o=el('option','',`${date(p.time)} МСК${i===0?' · последнее':''}${p.snapshot.collectionMode==='add-only'?' · добавление роликов':''}`);o.value=String(i);select.append(o);}
     older.type=newer.type='button';journal.append(el('strong','','Выберите обновление'),select,older,newer);journal.hidden=true;
@@ -211,6 +212,7 @@
       return {...contribution,
         name:video?.title||`Ролик ${id}`,
         publishedAt:video?.publishedAt,
+        source:sourceModel?.describe(id),
         authorName:video?.authorName||video?.channelTitle,
         authorUrl:video?authorHref?.(video):null,
         url:video?.url||(!isTikTok?`https://www.youtube.com/shorts/${encodedId}`:null),
@@ -225,33 +227,36 @@
       const sum=rows=>rows.reduce((total,row)=>total+row.change,0);
       const toolbar=el('div','rank-contributions-toolbar'),download=el('button','outline','Скачать CSV');
       const age=catalog.createAgeFilter(document,contributionAge),summary=el('p','rank-analysis-note'),results=el('div','rank-events-body');
+      const source=sourceModel?.createFilter(document,rows.map(row=>row.id),contributionSource);
       summary.setAttribute('role','status');
       let exportRows=[];
       download.type='button';
       download.addEventListener('click',()=>{
         const csvRows=exportRows.map(row=>({...row,thumbnail:row.thumbnail?new URL(row.thumbnail,document.baseURI).href:null}));
-        const csv=contributionsCsv(r,csvRows,{project:project?.title,platform:isTikTok?'TikTok':'YouTube'});
+        const csv=contributionsCsv(r,csvRows,{project:project?.title,platform:isTikTok?'TikTok':'YouTube',includeSource:Boolean(sourceModel)});
         const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
         const stamp=time=>new Date(time).toISOString().slice(0,16).replace(':','-')+'Z';
         const file=el('a');file.href=url;
         file.download=`vklad-rolikov-${project?.id||'remixes'}-${isTikTok?'tiktok':'youtube'}-${stamp(r.start)}--${stamp(r.end)}.csv`;
         file.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
       });
-      toolbar.append(age.label,summary,download);
+      toolbar.append(age.label);
+      if(source)toolbar.append(source.label);
+      toolbar.append(summary,download);
       content.append(toolbar,results);
       function drawRows(){
-        const selected=rows.filter(row=>catalog.matchesAge(row.publishedAt,r.end,contributionAge));
+        const selected=rows.filter(row=>catalog.matchesAge(row.publishedAt,r.end,contributionAge)&&(!sourceModel||sourceModel.matches(row.id,contributionSource)));
         const positive=selected.filter(row=>row.change>0),negative=selected.filter(row=>row.change<0);
         exportRows=[...negative,...positive];
         download.disabled=!exportRows.length;
-        const totalLabel=contributionAge==='all'?'Итого':'Итого по фильтру';
+        const totalLabel=contributionAge==='all'&&contributionSource==='all'?'Итого':'Итого по фильтру';
         summary.textContent=`Отрицательный вклад ${signed(sum(negative))} · Положительный вклад ${signed(sum(positive))} · ${totalLabel} ${signed(sum(selected))}`;
         results.replaceChildren();
         for(const [label,groupRows] of [['Отрицательный вклад',negative],['Положительный вклад',positive]]){
           if(!groupRows.length)continue;
           const group=el('section','rank-contributions'),list=el('ul','rank-contributions-list');
           group.append(el('h3','',label),list);results.append(group);
-          for(const {name,authorName,authorUrl,url,thumbnail,status,before,after,change} of groupRows){
+          for(const {name,authorName,authorUrl,url,thumbnail,status,before,after,change,source} of groupRows){
             const row=el('li','rank-contribution'),copy=el('div','rank-contribution-copy');
             const title=el(url?'a':'span','',name);
             if(url){title.href=url;title.target='_blank';title.rel='noopener noreferrer';}
@@ -259,12 +264,14 @@
             if(preview)row.append(preview);
             const detail=status||`${fmt(before)} → ${fmt(after)}`;
             copy.append(title);appendAuthor(copy,authorName,authorUrl);copy.append(el('small','',detail));
+            if(source)copy.append(el('small','',source.evidence?`Сниппет от ${source.title} · ${source.evidence.toLocaleLowerCase('ru')}`:source.title));
             row.append(copy,el('strong',change<0?'rank-metric-negative':'',signed(change)));list.append(row);
           }
         }
-        if(!selected.length)results.append(el('p','rank-empty','За этот период нет роликов выбранного возраста с изменением просмотров.'));
+        if(!selected.length)results.append(el('p','rank-empty','За этот период нет роликов по выбранным фильтрам с изменением просмотров.'));
       }
       age.select.addEventListener('change',()=>{contributionAge=age.select.value;drawRows();});
+      source?.select.addEventListener('change',()=>{contributionSource=source.select.value;drawRows();});
       drawRows();
     }
     function renderEvents(content,r){

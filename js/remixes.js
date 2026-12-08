@@ -56,7 +56,7 @@
       if(requested&&!root.hidden){const target=document.getElementById('research-'+requested);if(target)target.scrollIntoView({block:'start'});}
     }catch{window.RemixUX?.event('remix_load_error',{error_area:'research'});if(root.contains(status))status.textContent='Не удалось загрузить записки. Попробуйте открыть вкладку снова.';else if(!root.querySelector('.rank-research-list'))root.append(el('p','rank-empty','Не удалось загрузить записки.'));}
   }
-  function renderAnalysis(videos,authors,snapshots,updatedAt,projectId,initialSection,onSection){
+  function renderAnalysis(videos,authors,snapshots,updatedAt,projectId,initialSection,onSection,sourceModel){
     const root=$('rank-analysis-section');root.replaceChildren();
     root.append(el('h2','','Аналитика проекта'));
     if(!Number.isFinite(Date.parse(updatedAt))||!videos.some(v=>Number.isFinite(v.views))){const empty=()=>el('p','rank-empty','Для анализа пока недостаточно статистики.');return window.RemixAnalysisLayout.create(root,{operational:[empty()],cohort:[empty()],experimental:[empty()]},initialSection,onSection);}
@@ -97,31 +97,45 @@
       [oldLabel,fmt(b.older.count),change(b.older.count?b.older.views:null)]
     ]);
     const timeline=panel('Динамика по дням','Прирост просмотров — сколько набрали все учтённые ролики между последними замерами двух дней. У новых роликов считаем просмотры с публикации. Всего просмотров — сумма в последнем замере дня. Даты — по Москве.');
-    const recent=a.timeline.filter(d=>d.hasDailyComparison).slice(-30),max=Math.max(1,...recent.map(d=>d.published));
-    if(recent.length){
-      const chart=el('div','rank-daily-growth-chart'),chartDays=recent.slice(-7);
-      const values=chartDays.map(d=>d.growth),high=Math.max(0,...values),low=Math.min(0,...values),range=high-low;
-      chart.style.setProperty('--rank-growth-zero',`${range?100*high/range:100}%`);
-      chart.setAttribute('role','img');
-      chart.setAttribute('aria-label',`Прирост просмотров по дням. ${chartDays.map(d=>`${d.date} — ${signed(d.growth)}`).join(', ')}`);
-      for(const d of chartDays){
-        const col=el('div',`rank-daily-growth-col${d.growth<0?' rank-daily-growth-negative':''}`);
-        const track=el('div','rank-daily-growth-track');
-        const bar=el('span','rank-daily-growth-bar');
-        if(range){
-          bar.style.top=`${100*(high-Math.max(0,d.growth))/range}%`;
-          bar.style.height=`${100*Math.abs(d.growth)/range}%`;
-        }
-        col.title=`${d.date} · ${signed(d.growth)} просмотров`;
-        track.append(bar);
-        col.append(el('span','rank-daily-growth-value',signed(d.growth)),track,el('small','',d.date.slice(5).split('-').reverse().join('.')));
-        chart.append(col);
-      }
-      timeline.append(chart);
-      table(timeline,['Дата','Публикации','Прирост просмотров','Из них у новых','Роликов учтено','Всего просмотров'],[...recent].reverse().map(d=>{const cell=el('div','rank-analysis-barcell');const bar=el('span','rank-analysis-bar');bar.style.width=(100*d.published/max)+'%';cell.append(bar,el('b','',fmt(d.published)));return [d.date,cell,change(d.growth),change(d.newGrowth),fmt(d.coverage),fmt(d.totalViews)];}));
-    }else{
-      timeline.append(el('p','rank-empty','Пока нет замеров за соседние дни для дневного сравнения.'));
+    const timelineBody=el('div');
+    if(sourceModel){
+      const source=sourceModel.createFilter(document,videos.map(video=>video.id));
+      timeline.append(source.label);
+      source.select.addEventListener('change',()=>{
+        const selected=source.select.value;
+        drawTimeline(selected==='all'?a.timeline:remixAnalysis.dailyTimeline(videos,snapshots,updatedAt,id=>sourceModel.matches(id,selected)));
+      });
     }
+    timeline.append(timelineBody);
+    function drawTimeline(days){
+      timelineBody.replaceChildren();
+      const recent=days.filter(d=>d.hasDailyComparison).slice(-30),max=Math.max(1,...recent.map(d=>d.published));
+      if(recent.length){
+        const chart=el('div','rank-daily-growth-chart'),chartDays=recent.slice(-7);
+        const values=chartDays.map(d=>d.growth),high=Math.max(0,...values),low=Math.min(0,...values),range=high-low;
+        chart.style.setProperty('--rank-growth-zero',`${range?100*high/range:100}%`);
+        chart.setAttribute('role','img');
+        chart.setAttribute('aria-label',`Прирост просмотров по дням. ${chartDays.map(d=>`${d.date} — ${signed(d.growth)}`).join(', ')}`);
+        for(const d of chartDays){
+          const col=el('div',`rank-daily-growth-col${d.growth<0?' rank-daily-growth-negative':''}`);
+          const track=el('div','rank-daily-growth-track');
+          const bar=el('span','rank-daily-growth-bar');
+          if(range){
+            bar.style.top=`${100*(high-Math.max(0,d.growth))/range}%`;
+            bar.style.height=`${100*Math.abs(d.growth)/range}%`;
+          }
+          col.title=`${d.date} · ${signed(d.growth)} просмотров`;
+          track.append(bar);
+          col.append(el('span','rank-daily-growth-value',signed(d.growth)),track,el('small','',d.date.slice(5).split('-').reverse().join('.')));
+          chart.append(col);
+        }
+        timelineBody.append(chart);
+        table(timelineBody,['Дата','Публикации','Прирост просмотров','Из них у новых','Роликов учтено','Всего просмотров'],[...recent].reverse().map(d=>{const cell=el('div','rank-analysis-barcell');const bar=el('span','rank-analysis-bar');bar.style.width=(100*d.published/max)+'%';cell.append(bar,el('b','',fmt(d.published)));return [d.date,cell,change(d.growth),change(d.newGrowth),fmt(d.coverage),fmt(d.totalViews)];}));
+      }else{
+        timelineBody.append(el('p','rank-empty','Для этой выборки нет замеров за соседние дни.'));
+      }
+    }
+    drawTimeline(a.timeline);
     const life=panel('Жизненный цикл роликов','Возраст на момент последнего сбора. Медиана просмотров — накопленная, а активность — доля роликов с положительным сопоставимым приростом за сутки.');
     table(life,['Возраст','Роликов','Медиана','Активных / измерено','Прирост'],a.lifecycle.map(d=>[d.label,fmt(d.count),fmt(d.median),`${fmt(d.active)} / ${fmt(d.measured)}`,change(d.growth)]));
     const studies=window.RemixStudies.analyze(videos,snapshots,updatedAt);
@@ -320,6 +334,10 @@
     const card=el('article','rank-clip'),a=link(videoURL(video.id),'','rank-clip-link');const img=el('img');const thumb=video.thumbnail&&(video.thumbnail.startsWith('https://')||video.thumbnail.startsWith('img/social/'))?video.thumbnail:platform==='youtube'?`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`:null;if(thumb){img.src=thumb;img.alt='';img.loading='lazy';img.addEventListener('error',()=>img.remove());a.append(img);}
     a.append(el('strong','',video.title||'Ролик'));
     if(video.authorName)a.append(el('small','',video.authorName));
+    if(video.sourceAttribution){
+      const {title,evidence}=video.sourceAttribution;
+      a.append(el('small','',evidence?`Сниппет от ${title} · ${evidence.toLocaleLowerCase('ru')}`:title));
+    }
     if(video.categoryLabel)a.append(el('small','',video.categoryLabel+(video.song?' · '+video.song:'')));
     if(video.status==='missing')a.append(el('small','social-warning','Не найден в последней выдаче'));
     if(Number.isFinite(Date.parse(video.publishedAt)))a.append(el('small','',new Intl.DateTimeFormat('ru-RU',{dateStyle:'medium',timeZone:'Europe/Moscow'}).format(new Date(video.publishedAt))));
@@ -376,11 +394,13 @@
       if(isTikTok){[socialTrack,socialHistory]=await Promise.all([get(project.social.track),get(project.social.history).catch(()=>({videos:{}}))]);data=window.RemixPlatform.tiktok(socialTrack,socialHistory,project.social.mediaBase,scope);window.RemixSocial.renderScope(project,scope,data);}
       else data=await get(project.ranking);
       const videos=data.videos||[],byId=new Map(videos.map(v=>[v.id,v]));platformVideos=byId;
-      let pending=[];
+      let pending=[],sourceModel=null;
       if(!isTikTok)try {
         const sourceResponse=await fetch(`./${project.sources}`,{cache:'no-cache'});
         if(sourceResponse.ok){
           const source=await sourceResponse.json();
+          sourceModel=window.RemixSources.create(source.sourceDetails,data.sourceVideoMembership,videos);
+          if(sourceModel)for(const video of videos)video.sourceAttribution=sourceModel.describe(video.id);
           const skip=new Set([...byId.keys(),...(source.excludeVideoIds||[]),...(data.unavailableVideoIds||[]),...(data.excludedChannelVideos||[]).map(v=>v.id)]);
           pending=[...new Set(source.manualVideoIds||[])].filter(id=>!skip.has(id)).map(id=>({id,title:'Shorts — ожидает статистику'}));
         }
@@ -442,6 +462,11 @@
       $('rank-sort').parentElement.after(videoAge.label);
       videoAge.select.addEventListener('change',()=>{page=1;renderVideos();});
       const growthFilter=$('rank-growth-filter'),growthPeriod=$('rank-growth-period'),growthInput=$('rank-growth-min'),growthError=$('rank-growth-error');
+      const videoSource=sourceModel?.createFilter(document,videos.map(video=>video.id));
+      if(videoSource){
+        growthFilter.append(videoSource.label);
+        videoSource.select.addEventListener('change',()=>{page=1;renderVideos();});
+      }
       let minimumGrowth=null;
       growthPeriod.addEventListener('change',()=>{page=1;renderVideos();});
       growthInput.addEventListener('input',()=>{
@@ -460,12 +485,14 @@
         videoAge.label.hidden=pendingOnly;
         growthFilter.hidden=pendingOnly;
         const age=pendingOnly?'all':videoAge.select.value,minimum=pendingOnly?null:minimumGrowth,period=growthPeriod.value;
+        const snippet=pendingOnly?'all':videoSource?.select.value;
         for(const [id,b] of filterButtons)b.setAttribute('aria-pressed',String(id===videoFilter));$('rank-category-control').hidden=!project.categories||videoFilter==='pending';
         const descriptions={all:'Каталог роликов проекта. Сортировка и фильтры помогают найти нужные видео.',new:'Опубликованы за 24 часа до последнего сбора статистики.',week:'Опубликованы за 7 дней до последнего сбора статистики.',active:'Ролики с положительным известным приростом за сутки или неполный период.',popular:'Ролики, набравшие не менее 1 000 просмотров.',missing:'Ролики, для которых пока нет данных о приросте за сутки.',pending:'Добавлены в отслеживание, но ещё не включены в общую статистику.'};$('rank-description').textContent=descriptions[videoFilter];
         const ordered=source.filter(v=>{
           const growth=v[period];
           return (minimum===null||(Number.isFinite(growth)&&growth>=minimum))
             &&catalog.matchesAge(v.publishedAt,updated,age)&&(!category||v.category===category)
+            &&(!sourceModel||sourceModel.matches(v.id,snippet))
             &&`${v.title||''} ${v.authorName||''} ${v.song||''} ${v.id||''}`.toLocaleLowerCase('ru').includes(query);
         }).sort((a,b)=>compareVideos(a,b,sort));
         const size=24,total=Math.max(1,Math.ceil(ordered.length/size));page=Math.min(page,total);
@@ -497,7 +524,7 @@
         if(scrolled&&!linkedAuthor)scrollToMode();
         if(mode==='classify'){window.RemixClassify.render($('rank-classify-section'),videos,data.updatedAt,project.id).then(()=>{if(scrolled&&mode==='classify')scrollToMode();});return;}
         if(mode==='research'){renderResearch(project).then(()=>{if(scrolled&&mode==='research'&&!new URLSearchParams(location.search).has('note'))scrollToMode();});return;}
-        if(mode==='events'){window.RemixEvents.render($('rank-events-section'),videos,authors,snapshots,data.updatedAt,showHistory,{authorHref,project});if(isTikTok)window.RemixSocial.appendBatchHistory($('rank-events-section'),socialTrack,socialHistory,scope);return;}
+        if(mode==='events'){window.RemixEvents.render($('rank-events-section'),videos,authors,snapshots,data.updatedAt,showHistory,{authorHref,project,sourceModel});if(isTikTok)window.RemixSocial.appendBatchHistory($('rank-events-section'),socialTrack,socialHistory,scope);return;}
         if(mode==='journal'){window.RemixJournal.render($('rank-journal-section'),project);return;}
         if(mode==='analysis'){
           const layout=renderAnalysis(videos,authors,snapshots,data.updatedAt,project.id,analysisSection,(id)=>{
@@ -506,7 +533,7 @@
             history.replaceState(null,'',url);
             updateProjectLinks();
             window.RemixUX?.event('remix_analysis_section',{analysis_section:id});
-          });
+          },sourceModel);
           if(isTikTok)window.RemixSocial.appendSoundComparison(layout.groups.operational,project,videos,scope);
           const experimental=layout.groups.experimental;
           window.RemixClassify.appendAnalysis(experimental,videos,snapshots,data.updatedAt,project.id);

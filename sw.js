@@ -1,7 +1,7 @@
-const CACHE = 'brodyaga-shell-v69';
+const CACHE = 'brodyaga-shell-v70';
 const SHELL = [
-  './js/remix-social-metrics.js?v=3', './js/remix-platform.js?v=1', './js/remix-social.js?v=5', './css/remix-social.css?v=4', './js/remixes.js?v=53', './js/remix-candidates.js?v=4',
-  './audio.html', './remixes.html', './js/remix-catalog.js?v=2', './js/remix-studies.js?v=5', './css/remix-studies.css?v=5', './js/remix-events.js?v=14', './css/remix-events.css?v=7', './js/remix-metrics.js?v=6', './js/remix-analysis.js?v=7', './js/remix-ux.js?v=1', './js/remix-sample.js?v=1', './js/remix-classify.js?v=9', './js/remix-journal.js?v=2', './css/remix-journal.css?v=2', './js/remix-analysis-layout.js?v=2', './css/remix-analysis-layout.css?v=1', './Data/remixes/journal.json', './Data/remixes/classification-samples.json', './Data/social/classifications/tiktok.json', './css/remixes.css?v=13', './manifest.webmanifest', './site-settings.js',
+  './js/remix-social-metrics.js?v=3', './js/remix-platform.js?v=1', './js/remix-social.js?v=5', './css/remix-social.css?v=4', './js/remixes.js?v=54', './js/remix-candidates.js?v=4',
+  './audio.html', './remixes.html', './js/remix-catalog.js?v=2', './js/remix-studies.js?v=5', './css/remix-studies.css?v=5', './js/remix-sources.js?v=1', './js/remix-events.js?v=15', './css/remix-events.css?v=7', './js/remix-metrics.js?v=6', './js/remix-analysis.js?v=8', './js/remix-ux.js?v=1', './js/remix-sample.js?v=1', './js/remix-classify.js?v=9', './js/remix-journal.js?v=2', './css/remix-journal.css?v=2', './js/remix-analysis-layout.js?v=2', './css/remix-analysis-layout.css?v=1', './Data/remixes/journal.json', './Data/remixes/classification-samples.json', './Data/social/classifications/tiktok.json', './css/remixes.css?v=14', './manifest.webmanifest', './site-settings.js',
   './css/site-fonts.css?v=2', './css/site-themes.css', './css/site-common.css?v=12', './css/brodyaga-shell.css?v=3',
   './css/audio-player.css?v=14', './css/site-video-player.css?v=1',
   './js/site-video-player.js?v=1', './js/audio-player.js?v=18', './js/site-live-player.js?v=1', './js/app-install.js?v=1', './js/analytics.js?v=5',
