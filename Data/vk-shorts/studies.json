@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2026-12-07T11:38:58.247Z",
-  "snapshots": 2,
+  "updatedAt": "2026-12-08T10:42:59.373Z",
+  "snapshots": 3,
   "groups": {
+    "translation": {
+      "videos": 63,
+      "views": 10449100,
+      "likes": 0,
+      "likesKnown": 0
+    },
     "unknown": {
       "videos": 105,
-      "views": 13658600,
-      "likes": 28172,
-      "likesKnown": 69
+      "views": 13674800,
+      "likes": 0,
+      "likesKnown": 0
     },
     "original": {
       "videos": 51,
-      "views": 2141200,
-      "likes": 11057,
-      "likesKnown": 27
-    },
-    "translation": {
-      "videos": 62,
-      "views": 10423500,
-      "likes": 16084,
-      "likesKnown": 31
+      "views": 2147000,
+      "likes": 0,
+      "likesKnown": 0
     },
     "personal": {
       "videos": 5,
-      "views": 286300,
-      "likes": 412,
-      "likesKnown": 1
+      "views": 288600,
+      "likes": 0,
+      "likesKnown": 0
     },
     "cover": {
       "videos": 28,
-      "views": 1721800,
-      "likes": 9970,
-      "likesKnown": 19
+      "views": 1723000,
+      "likes": 0,
+      "likesKnown": 0
     }
   },
   "videos": [
     {
-      "id": "-211665841_456240312",
+      "id": "-211665841_456240341",
       "views1h": null,
       "interval1h": null,
       "views24h": null,
@@ -54,7 +54,38 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 1,
+      "trend": [
+        [
+          "2026-12-08T10:42:59.373Z",
+          15500
+        ]
+      ]
+    },
+    {
+      "id": "-211665841_456240312",
+      "views1h": null,
+      "interval1h": null,
+      "views24h": 1000,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
+      "views168h": null,
+      "interval168h": null,
+      "checkpoints": {
+        "1": null,
+        "3": null,
+        "6": null,
+        "12": null,
+        "24": null,
+        "48": null,
+        "72": null,
+        "168": null,
+        "336": null,
+        "720": null
+      },
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -63,6 +94,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           11100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          12100
         ]
       ]
     },
@@ -70,8 +105,11 @@
       "id": "-211665841_456240307",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 1100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -86,7 +124,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -95,6 +133,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           20200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          21300
         ]
       ]
     },
@@ -102,8 +144,11 @@
       "id": "-211665841_456240302",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 2800,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -118,7 +163,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -127,6 +172,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           52800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          55600
         ]
       ]
     },
@@ -134,8 +183,11 @@
       "id": "-211665841_456240300",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 1000,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -150,7 +202,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -159,6 +211,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           29900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          30900
         ]
       ]
     },
@@ -166,8 +222,11 @@
       "id": "-211665841_456240296",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 500,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -182,7 +241,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -191,6 +250,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           27200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          27700
         ]
       ]
     },
@@ -198,8 +261,11 @@
       "id": "-211665841_456240290",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 1100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -214,7 +280,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -223,6 +289,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           85500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          86600
         ]
       ]
     },
@@ -230,8 +300,11 @@
       "id": "-211665841_456240284",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 1400,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -246,7 +319,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -255,6 +328,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           85500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          86900
         ]
       ]
     },
@@ -262,8 +339,11 @@
       "id": "-211665841_456240281",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 1200,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -278,7 +358,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -287,6 +367,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           94500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          95700
         ]
       ]
     },
@@ -294,8 +378,11 @@
       "id": "-211665841_456240231",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 900,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -310,7 +397,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -319,6 +406,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           66900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          67800
         ]
       ]
     },
@@ -326,8 +417,11 @@
       "id": "-211665841_456240226",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 600,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -342,7 +436,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -351,6 +445,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           49200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          49800
         ]
       ]
     },
@@ -358,8 +456,11 @@
       "id": "-211665841_456240219",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 400,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -374,7 +475,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -383,6 +484,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           60700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          61100
         ]
       ]
     },
@@ -390,8 +495,11 @@
       "id": "-211665841_456240216",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 400,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -406,7 +514,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -415,6 +523,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           65700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          66100
         ]
       ]
     },
@@ -422,8 +534,11 @@
       "id": "-211665841_456240202",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 600,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -438,7 +553,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -447,6 +562,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           88600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          89200
         ]
       ]
     },
@@ -454,8 +573,11 @@
       "id": "-211665841_456240200",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 1700,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -470,7 +592,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -479,6 +601,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           102800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          104500
         ]
       ]
     },
@@ -486,8 +612,11 @@
       "id": "-211665841_456240194",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 200,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -502,7 +631,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -511,6 +640,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           41600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          41800
         ]
       ]
     },
@@ -518,8 +651,11 @@
       "id": "-211665841_456240190",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 300,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -534,7 +670,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -543,6 +679,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           106500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          106800
         ]
       ]
     },
@@ -550,8 +690,11 @@
       "id": "-211665841_456240183",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 300,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -566,7 +709,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -575,6 +718,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           86000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          86300
         ]
       ]
     },
@@ -582,8 +729,11 @@
       "id": "-211665841_456240176",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 300,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -598,7 +748,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -607,6 +757,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           288700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          289000
         ]
       ]
     },
@@ -614,8 +768,11 @@
       "id": "-211665841_456240173",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 300,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -630,7 +787,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -639,6 +796,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           79600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          79900
         ]
       ]
     },
@@ -646,8 +807,11 @@
       "id": "-211665841_456240168",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 300,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -662,7 +826,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -671,6 +835,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           255000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          255300
         ]
       ]
     },
@@ -678,8 +846,11 @@
       "id": "-211665841_456240166",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 400,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -694,7 +865,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -703,6 +874,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           277900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          278300
         ]
       ]
     },
@@ -710,8 +885,11 @@
       "id": "-211665841_456240154",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 200,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -726,7 +904,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -735,6 +913,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           115100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          115300
         ]
       ]
     },
@@ -742,8 +924,11 @@
       "id": "-211665841_456240146",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 300,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -758,7 +943,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -767,6 +952,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           250800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          251100
         ]
       ]
     },
@@ -774,8 +963,11 @@
       "id": "-211665841_456240137",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 700,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -790,7 +982,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -799,6 +991,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           950700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          951400
         ]
       ]
     },
@@ -806,8 +1002,11 @@
       "id": "-211665841_456240133",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 200,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -822,7 +1021,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -831,6 +1030,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           76000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          76200
         ]
       ]
     },
@@ -838,8 +1041,11 @@
       "id": "-211665841_456240108",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 300,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -854,7 +1060,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -863,6 +1069,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           194000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          194300
         ]
       ]
     },
@@ -870,8 +1080,11 @@
       "id": "-211665841_456240107",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 1900,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -886,7 +1099,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -895,6 +1108,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           799000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          800900
         ]
       ]
     },
@@ -902,8 +1119,11 @@
       "id": "-211665841_456240102",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 800,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -918,7 +1138,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -927,6 +1147,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           288800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          289600
         ]
       ]
     },
@@ -934,8 +1158,11 @@
       "id": "-211665841_456240096",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 2300,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -950,7 +1177,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -959,6 +1186,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           614900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          617200
         ]
       ]
     },
@@ -966,8 +1197,11 @@
       "id": "-211665841_456240088",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 1100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -982,7 +1216,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -991,6 +1225,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           520700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          521800
         ]
       ]
     },
@@ -998,8 +1236,11 @@
       "id": "-211665841_456240082",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1014,7 +1255,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1023,6 +1264,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           88700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          88800
         ]
       ]
     },
@@ -1030,8 +1275,11 @@
       "id": "-211665841_456240077",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 400,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1046,7 +1294,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1055,6 +1303,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           465100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          465500
         ]
       ]
     },
@@ -1062,8 +1314,11 @@
       "id": "-211665841_456240067",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1078,7 +1333,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1087,6 +1342,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           53500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          53600
         ]
       ]
     },
@@ -1094,8 +1353,11 @@
       "id": "-211665841_456240065",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 1000,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1110,7 +1372,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1119,6 +1381,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           374100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          375100
         ]
       ]
     },
@@ -1126,8 +1392,11 @@
       "id": "-211665841_456240054",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 400,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1142,7 +1411,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1151,6 +1420,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           347300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          347700
         ]
       ]
     },
@@ -1158,8 +1431,11 @@
       "id": "-211665841_456240047",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1174,7 +1450,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1183,6 +1459,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           341100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          341200
         ]
       ]
     },
@@ -1190,8 +1470,11 @@
       "id": "-211665841_456240043",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1206,7 +1489,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1215,6 +1498,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           18300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          18300
         ]
       ]
     },
@@ -1222,8 +1509,11 @@
       "id": "-211665841_456240036",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1238,7 +1528,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1247,6 +1537,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           158500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          158500
         ]
       ]
     },
@@ -1254,8 +1548,11 @@
       "id": "-211665841_456240030",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 300,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1270,7 +1567,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1279,6 +1576,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           104000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          104300
         ]
       ]
     },
@@ -1286,8 +1587,11 @@
       "id": "-211665841_456240027",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1302,7 +1606,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1311,6 +1615,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           76100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          76200
         ]
       ]
     },
@@ -1318,8 +1626,11 @@
       "id": "-211665841_456240017",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1334,7 +1645,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1343,6 +1654,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           382000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          382100
         ]
       ]
     },
@@ -1350,8 +1665,11 @@
       "id": "-211665841_456240003",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1366,7 +1684,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1374,6 +1692,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          198900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           198900
         ]
       ]
@@ -1382,8 +1704,11 @@
       "id": "-211665841_456239994",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1398,7 +1723,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1406,6 +1731,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          333800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           333800
         ]
       ]
@@ -1414,8 +1743,11 @@
       "id": "-211665841_456239987",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1430,7 +1762,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1438,6 +1770,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          1300000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           1300000
         ]
       ]
@@ -1446,8 +1782,11 @@
       "id": "-211665841_456239982",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1462,7 +1801,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1471,6 +1810,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           999800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          999900
         ]
       ]
     },
@@ -1478,8 +1821,11 @@
       "id": "-211665841_456239978",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1494,7 +1840,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1503,6 +1849,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           373100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          373200
         ]
       ]
     },
@@ -1510,8 +1860,11 @@
       "id": "-211665841_456239970",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 200,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1526,7 +1879,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1535,6 +1888,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           225100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          225300
         ]
       ]
     },
@@ -1542,8 +1899,11 @@
       "id": "-211665841_456239964",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1558,7 +1918,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1566,6 +1926,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          85300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           85300
         ]
       ]
@@ -1574,8 +1938,11 @@
       "id": "-211665841_456239959",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1590,7 +1957,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1599,6 +1966,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           152100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          152200
         ]
       ]
     },
@@ -1606,8 +1977,11 @@
       "id": "-211665841_456239956",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 300,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1622,7 +1996,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1631,6 +2005,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           76300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          76600
         ]
       ]
     },
@@ -1638,8 +2016,11 @@
       "id": "-211665841_456239953",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1654,7 +2035,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1663,6 +2044,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           283600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          283700
         ]
       ]
     },
@@ -1670,8 +2055,11 @@
       "id": "-211665841_456239930",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1686,7 +2074,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1694,6 +2082,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          166100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           166100
         ]
       ]
@@ -1702,8 +2094,11 @@
       "id": "-211665841_456239923",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 200,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1718,7 +2113,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1727,6 +2122,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           159600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          159800
         ]
       ]
     },
@@ -1734,8 +2133,11 @@
       "id": "-211665841_456239921",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1750,7 +2152,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1758,6 +2160,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          85700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           85700
         ]
       ]
@@ -1766,8 +2172,11 @@
       "id": "-211665841_456239914",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1782,7 +2191,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1791,6 +2200,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           237300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          237300
         ]
       ]
     },
@@ -1798,8 +2211,11 @@
       "id": "-211665841_456239905",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 400,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1814,7 +2230,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1823,6 +2239,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           658400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          658800
         ]
       ]
     },
@@ -1830,8 +2250,11 @@
       "id": "-211665841_456239901",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1846,7 +2269,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1854,6 +2277,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          77800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           77800
         ]
       ]
@@ -1862,8 +2289,11 @@
       "id": "-211665841_456239895",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 300,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1878,7 +2308,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1887,6 +2317,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           871000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          871300
         ]
       ]
     },
@@ -1894,8 +2328,11 @@
       "id": "-211665841_456239893",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1910,7 +2347,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1918,6 +2355,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          47300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           47300
         ]
       ]
@@ -1926,8 +2367,11 @@
       "id": "-211665841_456239890",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1942,7 +2386,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1950,6 +2394,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          49300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           49300
         ]
       ]
@@ -1958,8 +2406,11 @@
       "id": "-211665841_456239885",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -1974,7 +2425,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -1982,6 +2433,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          34900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           34900
         ]
       ]
@@ -1990,8 +2445,11 @@
       "id": "-211665841_456239883",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 500,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2006,7 +2464,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2015,6 +2473,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           401900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          402400
         ]
       ]
     },
@@ -2022,8 +2484,11 @@
       "id": "-211665841_456239880",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2038,7 +2503,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2046,6 +2511,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          63800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           63800
         ]
       ]
@@ -2054,8 +2523,11 @@
       "id": "-211665841_456239875",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2070,7 +2542,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2078,6 +2550,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          1100000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           1100000
         ]
       ]
@@ -2086,8 +2562,11 @@
       "id": "-211665841_456239866",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2102,7 +2581,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2110,6 +2589,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          1900000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           1900000
         ]
       ]
@@ -2118,8 +2601,11 @@
       "id": "-211665841_456239864",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2134,7 +2620,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2143,6 +2629,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           51000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          51100
         ]
       ]
     },
@@ -2150,8 +2640,11 @@
       "id": "-211665841_456239857",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2166,7 +2659,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2174,6 +2667,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          259200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           259200
         ]
       ]
@@ -2182,8 +2679,11 @@
       "id": "-211665841_456239852",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2198,7 +2698,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2206,6 +2706,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          59300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           59300
         ]
       ]
@@ -2214,8 +2718,11 @@
       "id": "-211665841_456239846",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 500,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2230,7 +2737,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2239,6 +2746,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           834400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          834900
         ]
       ]
     },
@@ -2246,8 +2757,11 @@
       "id": "-211665841_456239837",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 500,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2262,7 +2776,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2271,6 +2785,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           463300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          463800
         ]
       ]
     },
@@ -2278,8 +2796,11 @@
       "id": "-211665841_456239829",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2294,7 +2815,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2302,6 +2823,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          35500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           35500
         ]
       ]
@@ -2310,8 +2835,11 @@
       "id": "-211665841_456239824",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 400,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2326,7 +2854,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2335,6 +2863,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           215200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          215600
         ]
       ]
     },
@@ -2342,8 +2874,11 @@
       "id": "-211665841_456239817",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 600,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2358,7 +2893,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2367,6 +2902,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           996000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          996600
         ]
       ]
     },
@@ -2374,8 +2913,11 @@
       "id": "-211665841_456239812",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2390,7 +2932,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2398,6 +2940,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          30900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           30900
         ]
       ]
@@ -2406,8 +2952,11 @@
       "id": "-211665841_456239806",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 300,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2422,7 +2971,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2431,6 +2980,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           124300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          124600
         ]
       ]
     },
@@ -2438,8 +2991,11 @@
       "id": "-211665841_456239796",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2454,7 +3010,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2462,6 +3018,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          2800000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           2800000
         ]
       ]
@@ -2470,8 +3030,11 @@
       "id": "-211665841_456239792",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2486,7 +3049,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2494,6 +3057,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          27800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           27800
         ]
       ]
@@ -2502,8 +3069,11 @@
       "id": "-211665841_456239742",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2518,7 +3088,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2526,6 +3096,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          444800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           444800
         ]
       ]
@@ -2534,8 +3108,11 @@
       "id": "-211665841_456239738",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 1200,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2550,7 +3127,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2559,6 +3136,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           523300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          524500
         ]
       ]
     },
@@ -2566,8 +3147,11 @@
       "id": "-211665841_456239728",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2582,7 +3166,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2590,6 +3174,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          71800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           71800
         ]
       ]
@@ -2598,8 +3186,11 @@
       "id": "-211665841_456239715",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2614,7 +3205,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2623,6 +3214,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           65200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          65300
         ]
       ]
     },
@@ -2630,8 +3225,11 @@
       "id": "-211665841_456239708",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 600,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2646,7 +3244,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2655,6 +3253,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           225000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          225600
         ]
       ]
     },
@@ -2662,8 +3264,11 @@
       "id": "-211665841_456239695",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 200,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2678,7 +3283,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2687,6 +3292,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           54500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          54700
         ]
       ]
     },
@@ -2694,8 +3303,11 @@
       "id": "-211665841_456239689",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2710,7 +3322,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2718,6 +3330,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          80000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           80000
         ]
       ]
@@ -2726,8 +3342,11 @@
       "id": "-211665841_456239684",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2742,7 +3361,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2750,6 +3369,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          25700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           25700
         ]
       ]
@@ -2758,8 +3381,11 @@
       "id": "-211665841_456239676",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2774,7 +3400,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2782,6 +3408,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          22000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           22000
         ]
       ]
@@ -2790,8 +3420,11 @@
       "id": "-211665841_456239650",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2806,7 +3439,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2815,6 +3448,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           56600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          56600
         ]
       ]
     },
@@ -2822,8 +3459,11 @@
       "id": "-211665841_456239633",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2838,7 +3478,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2846,6 +3486,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          30000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           30000
         ]
       ]
@@ -2854,8 +3498,11 @@
       "id": "-211665841_456239628",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2870,7 +3517,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2879,6 +3526,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           26300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          26300
         ]
       ]
     },
@@ -2886,8 +3537,11 @@
       "id": "-211665841_456239620",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2902,7 +3556,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2910,6 +3564,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          22800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           22800
         ]
       ]
@@ -2918,8 +3576,11 @@
       "id": "-211665841_456239614",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2934,7 +3595,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2942,6 +3603,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          82300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           82300
         ]
       ]
@@ -2950,8 +3615,11 @@
       "id": "-211665841_456239606",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2966,7 +3634,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -2974,6 +3642,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          102000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           102000
         ]
       ]
@@ -2982,8 +3654,11 @@
       "id": "-211665841_456239582",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -2998,7 +3673,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3006,6 +3681,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          32200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           32200
         ]
       ]
@@ -3014,8 +3693,11 @@
       "id": "-211665841_456239580",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 300,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3030,7 +3712,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3039,6 +3721,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           89400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          89700
         ]
       ]
     },
@@ -3046,8 +3732,11 @@
       "id": "-211665841_456239574",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3062,7 +3751,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3070,6 +3759,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          62500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           62500
         ]
       ]
@@ -3078,8 +3771,11 @@
       "id": "-211665841_456239567",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 300,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3094,7 +3790,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3103,6 +3799,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           57700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          58000
         ]
       ]
     },
@@ -3110,8 +3810,11 @@
       "id": "-211665841_456239558",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3126,7 +3829,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3134,6 +3837,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          21000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           21000
         ]
       ]
@@ -3142,8 +3849,11 @@
       "id": "-211665841_456239555",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3158,7 +3868,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3166,6 +3876,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          20800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           20800
         ]
       ]
@@ -3174,8 +3888,11 @@
       "id": "-211665841_456239551",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3190,7 +3907,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3198,6 +3915,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          11900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           11900
         ]
       ]
@@ -3206,8 +3927,11 @@
       "id": "-211665841_456239549",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3222,7 +3946,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3231,6 +3955,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           44600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          44700
         ]
       ]
     },
@@ -3238,8 +3966,11 @@
       "id": "-211665841_456239540",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3254,7 +3985,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3262,6 +3993,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          10700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           10700
         ]
       ]
@@ -3270,8 +4005,11 @@
       "id": "-211665841_456239532",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3286,7 +4024,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3294,6 +4032,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          14000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           14000
         ]
       ]
@@ -3302,8 +4044,11 @@
       "id": "-211665841_456239529",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3318,7 +4063,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3326,6 +4071,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          12400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           12400
         ]
       ]
@@ -3334,8 +4083,11 @@
       "id": "-211665841_456239524",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3350,7 +4102,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3359,6 +4111,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           728000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          728100
         ]
       ]
     },
@@ -3366,8 +4122,11 @@
       "id": "-211665841_456239513",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 300,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3382,7 +4141,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3391,6 +4150,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           62300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          62600
         ]
       ]
     },
@@ -3398,8 +4161,11 @@
       "id": "-211665841_456239486",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3414,7 +4180,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3422,6 +4188,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          16300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           16300
         ]
       ]
@@ -3430,8 +4200,11 @@
       "id": "-211665841_456239475",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3446,7 +4219,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3455,6 +4228,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           11900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          11900
         ]
       ]
     },
@@ -3462,8 +4239,11 @@
       "id": "-211665841_456239465",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3478,7 +4258,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3486,6 +4266,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          114100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           114100
         ]
       ]
@@ -3494,8 +4278,11 @@
       "id": "-211665841_456239461",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3510,7 +4297,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3518,6 +4305,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          13600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           13600
         ]
       ]
@@ -3526,8 +4317,11 @@
       "id": "-211665841_456239454",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3542,7 +4336,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3550,6 +4344,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          81700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           81700
         ]
       ]
@@ -3558,8 +4356,11 @@
       "id": "-211665841_456239449",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3574,7 +4375,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3582,6 +4383,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          11000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           11000
         ]
       ]
@@ -3590,8 +4395,11 @@
       "id": "-211665841_456239440",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3606,7 +4414,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3614,6 +4422,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          40900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           40900
         ]
       ]
@@ -3622,8 +4434,11 @@
       "id": "-211665841_456239435",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3638,7 +4453,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3646,6 +4461,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          10700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           10700
         ]
       ]
@@ -3654,8 +4473,11 @@
       "id": "-211665841_456239432",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3670,7 +4492,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3678,6 +4500,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          11300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           11300
         ]
       ]
@@ -3686,8 +4512,11 @@
       "id": "-211665841_456239421",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3702,7 +4531,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3710,6 +4539,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          10300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           10300
         ]
       ]
@@ -3718,8 +4551,11 @@
       "id": "-211665841_456239418",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3734,7 +4570,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3743,6 +4579,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           10200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          10300
         ]
       ]
     },
@@ -3750,8 +4590,11 @@
       "id": "-211665841_456239416",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3766,7 +4609,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3774,6 +4617,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          11000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           11000
         ]
       ]
@@ -3782,8 +4629,11 @@
       "id": "-211665841_456239411",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3798,7 +4648,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3806,6 +4656,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          10300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           10300
         ]
       ]
@@ -3814,8 +4668,11 @@
       "id": "-211665841_456239405",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3830,7 +4687,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3838,6 +4695,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          8600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           8600
         ]
       ]
@@ -3846,8 +4707,11 @@
       "id": "-211665841_456239404",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3862,7 +4726,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3870,6 +4734,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          8900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           8900
         ]
       ]
@@ -3878,8 +4746,11 @@
       "id": "-211665841_456239402",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3894,7 +4765,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3902,6 +4773,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          11200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           11200
         ]
       ]
@@ -3910,8 +4785,11 @@
       "id": "-211665841_456239398",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3926,7 +4804,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3934,6 +4812,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          8400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           8400
         ]
       ]
@@ -3942,8 +4824,11 @@
       "id": "-211665841_456239394",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3958,7 +4843,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3966,6 +4851,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          11600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           11600
         ]
       ]
@@ -3974,8 +4863,11 @@
       "id": "-211665841_456239392",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -3990,7 +4882,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -3998,6 +4890,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          12400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           12400
         ]
       ]
@@ -4006,8 +4902,11 @@
       "id": "-211665841_456239387",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4022,7 +4921,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4030,6 +4929,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          10200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           10200
         ]
       ]
@@ -4038,8 +4941,11 @@
       "id": "-211665841_456239385",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4054,7 +4960,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4062,6 +4968,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          13500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           13500
         ]
       ]
@@ -4070,8 +4980,11 @@
       "id": "-211665841_456239379",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4086,7 +4999,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4094,6 +5007,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          17600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           17600
         ]
       ]
@@ -4102,8 +5019,11 @@
       "id": "-211665841_456239378",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4118,7 +5038,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4126,6 +5046,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          10500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           10500
         ]
       ]
@@ -4134,8 +5058,11 @@
       "id": "-211665841_456239373",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4150,7 +5077,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4158,6 +5085,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          12100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           12100
         ]
       ]
@@ -4166,8 +5097,11 @@
       "id": "-211665841_456239370",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4182,7 +5116,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4190,6 +5124,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          8000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           8000
         ]
       ]
@@ -4198,8 +5136,11 @@
       "id": "-211665841_456239367",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4214,7 +5155,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4222,6 +5163,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          9000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           9000
         ]
       ]
@@ -4230,8 +5175,11 @@
       "id": "-211665841_456239364",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4246,7 +5194,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4255,6 +5203,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           7700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          7800
         ]
       ]
     },
@@ -4262,8 +5214,11 @@
       "id": "-211665841_456239361",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4278,7 +5233,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4286,6 +5241,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          8100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           8100
         ]
       ]
@@ -4294,8 +5253,11 @@
       "id": "-211665841_456239355",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4310,7 +5272,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4318,6 +5280,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          11900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           11900
         ]
       ]
@@ -4326,8 +5292,11 @@
       "id": "-211665841_456239353",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4342,7 +5311,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4350,6 +5319,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6000
         ]
       ]
@@ -4358,8 +5331,11 @@
       "id": "-211665841_456239347",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4374,7 +5350,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4382,6 +5358,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          9000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           9000
         ]
       ]
@@ -4390,8 +5370,11 @@
       "id": "-211665841_456239338",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4406,7 +5389,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4414,6 +5397,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          8500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           8500
         ]
       ]
@@ -4422,8 +5409,11 @@
       "id": "-211665841_456239336",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4438,7 +5428,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4446,6 +5436,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          7700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           7700
         ]
       ]
@@ -4454,8 +5448,11 @@
       "id": "-211665841_456239326",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4470,7 +5467,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4478,6 +5475,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          10400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           10400
         ]
       ]
@@ -4486,8 +5487,11 @@
       "id": "-211665841_456239322",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4502,7 +5506,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4510,6 +5514,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          9800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           9800
         ]
       ]
@@ -4518,8 +5526,11 @@
       "id": "-211665841_456239319",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4534,7 +5545,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4542,6 +5553,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6200
         ]
       ]
@@ -4550,8 +5565,11 @@
       "id": "-211665841_456239317",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4566,7 +5584,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4574,6 +5592,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          8400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           8400
         ]
       ]
@@ -4582,8 +5604,11 @@
       "id": "-211665841_456239315",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4598,7 +5623,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4606,6 +5631,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          8600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           8600
         ]
       ]
@@ -4614,8 +5643,11 @@
       "id": "-211665841_456239313",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4630,7 +5662,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4638,6 +5670,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5700
         ]
       ]
@@ -4646,8 +5682,11 @@
       "id": "-211665841_456239307",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4662,7 +5701,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4670,6 +5709,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5900
         ]
       ]
@@ -4678,8 +5721,11 @@
       "id": "-211665841_456239304",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4694,7 +5740,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4702,6 +5748,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6400
         ]
       ]
@@ -4710,8 +5760,11 @@
       "id": "-211665841_456239302",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4726,7 +5779,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4735,6 +5788,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           9000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          9000
         ]
       ]
     },
@@ -4742,8 +5799,11 @@
       "id": "-211665841_456239300",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4758,7 +5818,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4766,6 +5826,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6900
         ]
       ]
@@ -4774,8 +5838,11 @@
       "id": "-211665841_456239298",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4790,7 +5857,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4798,6 +5865,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5200
         ]
       ]
@@ -4806,8 +5877,11 @@
       "id": "-211665841_456239295",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4822,7 +5896,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4830,6 +5904,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          9900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           9900
         ]
       ]
@@ -4838,8 +5916,11 @@
       "id": "-211665841_456239292",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4854,7 +5935,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4862,6 +5943,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          8300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           8300
         ]
       ]
@@ -4870,8 +5955,11 @@
       "id": "-211665841_456239290",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4886,7 +5974,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4894,6 +5982,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          8800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           8800
         ]
       ]
@@ -4902,8 +5994,11 @@
       "id": "-211665841_456239288",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4918,7 +6013,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4926,6 +6021,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6500
         ]
       ]
@@ -4934,8 +6033,11 @@
       "id": "-211665841_456239286",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4950,7 +6052,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4958,6 +6060,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6900
         ]
       ]
@@ -4966,8 +6072,11 @@
       "id": "-211665841_456239280",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -4982,7 +6091,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -4991,6 +6100,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           9900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          10000
         ]
       ]
     },
@@ -4998,8 +6111,11 @@
       "id": "-211665841_456239278",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5014,7 +6130,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5022,6 +6138,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6400
         ]
       ]
@@ -5030,8 +6150,11 @@
       "id": "-211665841_456239275",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5046,7 +6169,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5054,6 +6177,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          8300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           8300
         ]
       ]
@@ -5062,8 +6189,11 @@
       "id": "-211665841_456239272",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5078,7 +6208,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5086,6 +6216,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          7200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           7200
         ]
       ]
@@ -5094,8 +6228,11 @@
       "id": "-211665841_456239269",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5110,7 +6247,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5118,6 +6255,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          8700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           8700
         ]
       ]
@@ -5126,8 +6267,11 @@
       "id": "-211665841_456239266",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5142,7 +6286,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5150,6 +6294,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          8200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           8200
         ]
       ]
@@ -5158,8 +6306,11 @@
       "id": "-211665841_456239263",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5174,7 +6325,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5182,6 +6333,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          9300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           9300
         ]
       ]
@@ -5190,8 +6345,11 @@
       "id": "-211665841_456239261",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5206,7 +6364,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5214,6 +6372,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          7900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           7900
         ]
       ]
@@ -5222,8 +6384,11 @@
       "id": "-211665841_456239259",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5238,7 +6403,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5247,6 +6412,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           6800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          6900
         ]
       ]
     },
@@ -5254,8 +6423,11 @@
       "id": "-211665841_456239256",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5270,7 +6442,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5278,6 +6450,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6900
         ]
       ]
@@ -5286,8 +6462,11 @@
       "id": "-211665841_456239255",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5302,7 +6481,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5310,6 +6489,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6500
         ]
       ]
@@ -5318,8 +6501,11 @@
       "id": "-211665841_456239251",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5334,7 +6520,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5342,6 +6528,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6000
         ]
       ]
@@ -5350,8 +6540,11 @@
       "id": "-211665841_456239250",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5366,7 +6559,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5374,6 +6567,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          8000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           8000
         ]
       ]
@@ -5382,8 +6579,11 @@
       "id": "-211665841_456239246",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5398,7 +6598,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5406,6 +6606,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5300
         ]
       ]
@@ -5414,8 +6618,11 @@
       "id": "-211665841_456239244",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5430,7 +6637,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5438,6 +6645,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6800
         ]
       ]
@@ -5446,8 +6657,11 @@
       "id": "-211665841_456239242",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5462,7 +6676,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5470,6 +6684,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          4000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           4000
         ]
       ]
@@ -5478,8 +6696,11 @@
       "id": "-211665841_456239241",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5494,7 +6715,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5502,6 +6723,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          7900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           7900
         ]
       ]
@@ -5510,8 +6735,11 @@
       "id": "-211665841_456239239",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5526,7 +6754,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5534,6 +6762,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          3300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           3300
         ]
       ]
@@ -5542,8 +6774,11 @@
       "id": "-211665841_456239237",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5558,7 +6793,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5566,6 +6801,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          10000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           10000
         ]
       ]
@@ -5574,8 +6813,11 @@
       "id": "-211665841_456239235",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5590,7 +6832,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5598,6 +6840,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5800
         ]
       ]
@@ -5606,8 +6852,11 @@
       "id": "-211665841_456239233",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5622,7 +6871,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5630,6 +6879,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6700
         ]
       ]
@@ -5638,8 +6891,11 @@
       "id": "-211665841_456239231",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5654,7 +6910,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5662,6 +6918,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          7700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           7700
         ]
       ]
@@ -5670,8 +6930,11 @@
       "id": "-211665841_456239229",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5686,7 +6949,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5694,6 +6957,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6400
         ]
       ]
@@ -5702,8 +6969,11 @@
       "id": "-211665841_456239227",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5718,7 +6988,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5726,6 +6996,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5400
         ]
       ]
@@ -5734,8 +7008,11 @@
       "id": "-211665841_456239225",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5750,7 +7027,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5758,6 +7035,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          3400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           3400
         ]
       ]
@@ -5766,8 +7047,11 @@
       "id": "-211665841_456239221",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5782,7 +7066,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5790,6 +7074,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          4400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           4400
         ]
       ]
@@ -5798,8 +7086,11 @@
       "id": "-211665841_456239216",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5814,7 +7105,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5822,6 +7113,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5400
         ]
       ]
@@ -5830,8 +7125,11 @@
       "id": "-211665841_456239212",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5846,7 +7144,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5854,6 +7152,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          3200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           3200
         ]
       ]
@@ -5862,8 +7164,11 @@
       "id": "-211665841_456239209",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5878,7 +7183,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5886,6 +7191,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          3600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           3600
         ]
       ]
@@ -5894,8 +7203,11 @@
       "id": "-211665841_456239205",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5910,7 +7222,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5918,6 +7230,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          7100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           7100
         ]
       ]
@@ -5926,8 +7242,11 @@
       "id": "-211665841_456239203",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5942,7 +7261,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5950,6 +7269,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          8300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           8300
         ]
       ]
@@ -5958,8 +7281,11 @@
       "id": "-211665841_456239198",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -5974,7 +7300,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -5982,6 +7308,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6500
         ]
       ]
@@ -5990,8 +7320,11 @@
       "id": "-211665841_456239196",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6006,7 +7339,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6014,6 +7347,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          4300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           4300
         ]
       ]
@@ -6022,8 +7359,11 @@
       "id": "-211665841_456239194",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6038,7 +7378,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6046,6 +7386,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5400
         ]
       ]
@@ -6054,8 +7398,11 @@
       "id": "-211665841_456239192",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6070,7 +7417,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6078,6 +7425,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5200
         ]
       ]
@@ -6086,8 +7437,11 @@
       "id": "-211665841_456239191",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6102,7 +7456,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6110,6 +7464,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          3900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           3900
         ]
       ]
@@ -6118,8 +7476,11 @@
       "id": "-211665841_456239186",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6134,7 +7495,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6142,6 +7503,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6900
         ]
       ]
@@ -6150,8 +7515,11 @@
       "id": "-211665841_456239183",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6166,7 +7534,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6174,6 +7542,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6700
         ]
       ]
@@ -6182,8 +7554,11 @@
       "id": "-211665841_456239180",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6198,7 +7573,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6206,6 +7581,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5600
         ]
       ]
@@ -6214,8 +7593,11 @@
       "id": "-211665841_456239178",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6230,7 +7612,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6238,6 +7620,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          3900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           3900
         ]
       ]
@@ -6246,8 +7632,11 @@
       "id": "-211665841_456239177",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6262,7 +7651,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6270,6 +7659,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          4800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           4800
         ]
       ]
@@ -6278,8 +7671,11 @@
       "id": "-211665841_456239175",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6294,7 +7690,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6302,6 +7698,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5600
         ]
       ]
@@ -6310,8 +7710,11 @@
       "id": "-211665841_456239173",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6326,7 +7729,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6334,6 +7737,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5700
         ]
       ]
@@ -6342,8 +7749,11 @@
       "id": "-211665841_456239171",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6358,7 +7768,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6366,6 +7776,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5800
         ]
       ]
@@ -6374,8 +7788,11 @@
       "id": "-211665841_456239169",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6390,7 +7807,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6398,6 +7815,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6000
         ]
       ]
@@ -6406,8 +7827,11 @@
       "id": "-211665841_456239167",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6422,7 +7846,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6430,6 +7854,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6600
         ]
       ]
@@ -6438,8 +7866,11 @@
       "id": "-211665841_456239164",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6454,7 +7885,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6462,6 +7893,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          2100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           2100
         ]
       ]
@@ -6470,8 +7905,11 @@
       "id": "-211665841_456239162",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6486,7 +7924,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6494,6 +7932,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          7000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           7000
         ]
       ]
@@ -6502,8 +7944,11 @@
       "id": "-211665841_456239160",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6518,7 +7963,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6526,6 +7971,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6400
         ]
       ]
@@ -6534,8 +7983,11 @@
       "id": "-211665841_456239157",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6550,7 +8002,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6558,6 +8010,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6000
         ]
       ]
@@ -6566,8 +8022,11 @@
       "id": "-211665841_456239155",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6582,7 +8041,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6590,6 +8049,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5800
         ]
       ]
@@ -6598,8 +8061,11 @@
       "id": "-211665841_456239153",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6614,7 +8080,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6622,6 +8088,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6500
         ]
       ]
@@ -6630,8 +8100,11 @@
       "id": "-211665841_456239151",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6646,7 +8119,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6654,6 +8127,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6400
         ]
       ]
@@ -6662,8 +8139,11 @@
       "id": "-211665841_456239149",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6678,7 +8158,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6686,6 +8166,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          9000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           9000
         ]
       ]
@@ -6694,8 +8178,11 @@
       "id": "-211665841_456239146",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6710,7 +8197,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6718,6 +8205,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6000
         ]
       ]
@@ -6726,8 +8217,11 @@
       "id": "-211665841_456239142",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6742,7 +8236,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6750,6 +8244,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          13600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           13600
         ]
       ]
@@ -6758,8 +8256,11 @@
       "id": "-211665841_456239138",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6774,7 +8275,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6782,6 +8283,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5800
         ]
       ]
@@ -6790,8 +8295,11 @@
       "id": "-211665841_456239136",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6806,7 +8314,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6814,6 +8322,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          16000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           16000
         ]
       ]
@@ -6822,8 +8334,11 @@
       "id": "-211665841_456239134",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6838,7 +8353,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6846,6 +8361,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          3600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           3600
         ]
       ]
@@ -6854,8 +8373,11 @@
       "id": "-211665841_456239132",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6870,7 +8392,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6878,6 +8400,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          7200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           7200
         ]
       ]
@@ -6886,8 +8412,11 @@
       "id": "-211665841_456239130",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6902,7 +8431,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6910,6 +8439,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          3400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           3400
         ]
       ]
@@ -6918,8 +8451,11 @@
       "id": "-211665841_456239129",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6934,7 +8470,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6942,6 +8478,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5200
         ]
       ]
@@ -6950,8 +8490,11 @@
       "id": "-211665841_456239127",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6966,7 +8509,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -6974,6 +8517,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5200
         ]
       ]
@@ -6982,8 +8529,11 @@
       "id": "-211665841_456239125",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -6998,7 +8548,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7006,6 +8556,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          7200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           7200
         ]
       ]
@@ -7014,8 +8568,11 @@
       "id": "-211665841_456239123",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7030,7 +8587,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7038,6 +8595,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          7100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           7100
         ]
       ]
@@ -7046,8 +8607,11 @@
       "id": "-211665841_456239121",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7062,7 +8626,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7070,6 +8634,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5400
         ]
       ]
@@ -7078,8 +8646,11 @@
       "id": "-211665841_456239118",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7094,7 +8665,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7102,6 +8673,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          29900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           29900
         ]
       ]
@@ -7110,8 +8685,11 @@
       "id": "-211665841_456239115",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7126,7 +8704,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7134,6 +8712,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          7200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           7200
         ]
       ]
@@ -7142,8 +8724,11 @@
       "id": "-211665841_456239112",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7158,7 +8743,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7166,6 +8751,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6500
         ]
       ]
@@ -7174,8 +8763,11 @@
       "id": "-211665841_456239110",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7190,7 +8782,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7198,6 +8790,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6000
         ]
       ]
@@ -7206,8 +8802,11 @@
       "id": "-211665841_456239109",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7222,7 +8821,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7230,6 +8829,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6200
         ]
       ]
@@ -7238,8 +8841,11 @@
       "id": "-211665841_456239108",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7254,7 +8860,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7262,6 +8868,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6600
         ]
       ]
@@ -7270,8 +8880,11 @@
       "id": "-211665841_456239107",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 100,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7286,7 +8899,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7295,6 +8908,10 @@
         [
           "2026-12-07T11:38:58.247Z",
           5700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          5800
         ]
       ]
     },
@@ -7302,8 +8919,11 @@
       "id": "-211665841_456239105",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7318,7 +8938,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7326,6 +8946,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6500
         ]
       ]
@@ -7334,8 +8958,11 @@
       "id": "-211665841_456239103",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7350,7 +8977,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7358,6 +8985,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          7500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           7500
         ]
       ]
@@ -7366,8 +8997,11 @@
       "id": "-211665841_456239101",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7382,7 +9016,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7390,6 +9024,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          4700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           4700
         ]
       ]
@@ -7398,8 +9036,11 @@
       "id": "-211665841_456239097",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7414,7 +9055,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7422,6 +9063,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          2500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           2500
         ]
       ]
@@ -7430,8 +9075,11 @@
       "id": "-211665841_456239071",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7446,7 +9094,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7454,6 +9102,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          5100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           5100
         ]
       ]
@@ -7462,8 +9114,11 @@
       "id": "-211665841_456239070",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7478,7 +9133,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7486,6 +9141,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6700
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6700
         ]
       ]
@@ -7494,8 +9153,11 @@
       "id": "-211665841_456239066",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7510,7 +9172,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7518,6 +9180,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          2800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           2800
         ]
       ]
@@ -7526,8 +9192,11 @@
       "id": "-211665841_456239065",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7542,7 +9211,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7550,6 +9219,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          3300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           3300
         ]
       ]
@@ -7558,8 +9231,11 @@
       "id": "-211665841_456239063",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7574,7 +9250,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7582,6 +9258,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          3200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           3200
         ]
       ]
@@ -7590,8 +9270,11 @@
       "id": "-211665841_456239062",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7606,7 +9289,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7614,6 +9297,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          3200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           3200
         ]
       ]
@@ -7622,8 +9309,11 @@
       "id": "-211665841_456239060",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7638,7 +9328,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7646,6 +9336,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          4000
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           4000
         ]
       ]
@@ -7654,8 +9348,11 @@
       "id": "-211665841_456239059",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7670,7 +9367,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7678,6 +9375,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          2800
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           2800
         ]
       ]
@@ -7686,8 +9387,11 @@
       "id": "-211665841_456239058",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7702,7 +9406,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7710,6 +9414,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          3400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           3400
         ]
       ]
@@ -7718,8 +9426,11 @@
       "id": "-211665841_456239057",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7734,7 +9445,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7742,6 +9453,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          3400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           3400
         ]
       ]
@@ -7750,8 +9465,11 @@
       "id": "-211665841_456239056",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7766,7 +9484,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7774,6 +9492,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          4500
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           4500
         ]
       ]
@@ -7782,8 +9504,11 @@
       "id": "-211665841_456239055",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7798,7 +9523,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7806,6 +9531,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          3100
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           3100
         ]
       ]
@@ -7814,8 +9543,11 @@
       "id": "-211665841_456239025",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7830,7 +9562,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7838,6 +9570,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          2400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           2400
         ]
       ]
@@ -7846,8 +9582,11 @@
       "id": "-211665841_456239024",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7862,7 +9601,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7870,6 +9609,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          6900
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           6900
         ]
       ]
@@ -7878,8 +9621,11 @@
       "id": "-211665841_456239022",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7894,7 +9640,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7902,6 +9648,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          2300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           2300
         ]
       ]
@@ -7910,8 +9660,11 @@
       "id": "-211665841_456239021",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7926,7 +9679,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7934,6 +9687,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          2400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           2400
         ]
       ]
@@ -7942,8 +9699,11 @@
       "id": "-211665841_456239020",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7958,7 +9718,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7966,6 +9726,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          2400
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           2400
         ]
       ]
@@ -7974,8 +9738,11 @@
       "id": "-211665841_456239019",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -7990,7 +9757,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -7998,6 +9765,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          2600
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           2600
         ]
       ]
@@ -8006,8 +9777,11 @@
       "id": "-211665841_456239018",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -8022,7 +9796,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -8030,6 +9804,10 @@
         ],
         [
           "2026-12-07T11:38:58.247Z",
+          2300
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
           2300
         ]
       ]
@@ -8038,8 +9816,11 @@
       "id": "-211665841_456239017",
       "views1h": null,
       "interval1h": null,
-      "views24h": null,
-      "interval24h": null,
+      "views24h": 0,
+      "interval24h": {
+        "from": "2026-12-07T11:38:58.247Z",
+        "hours": 23.066979444444446
+      },
       "views168h": null,
       "interval168h": null,
       "checkpoints": {
@@ -8054,7 +9835,7 @@
         "336": null,
         "720": null
       },
-      "measurements": 2,
+      "measurements": 3,
       "trend": [
         [
           "2026-12-06T05:34:08.730Z",
@@ -8063,11 +9844,32 @@
         [
           "2026-12-07T11:38:58.247Z",
           3200
+        ],
+        [
+          "2026-12-08T10:42:59.373Z",
+          3200
         ]
       ]
     }
   ],
   "events": [
+    {
+      "id": "-211665841_456239280:milestone:10000:1796726579373",
+      "videoId": "-211665841_456239280",
+      "kind": "milestone",
+      "at": "2026-12-08T10:42:59.373Z",
+      "from": "2026-12-07T11:38:58.247Z",
+      "elapsedHours": 23.066979444444446,
+      "delta": 100,
+      "views": 10000,
+      "threshold": 10000
+    },
+    {
+      "id": "-211665841_456240341:publication:1796661125000",
+      "videoId": "-211665841_456240341",
+      "kind": "publication",
+      "at": "2026-12-07T16:32:05.000Z"
+    },
     {
       "id": "-211665841_456240302:milestone:50000:1796643538247",
       "videoId": "-211665841_456240302",

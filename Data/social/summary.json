@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-07T08:43:08.374Z",
+  "updatedAt": "2026-12-08T10:48:18.104Z",
   "tracks": [
     {
       "id": "new-song",
       "title": "Окаянная",
-      "updatedAt": "2026-12-07T08:43:08.366Z",
+      "updatedAt": "2026-12-08T10:48:18.093Z",
       "sources": {
         "tiktok": {
           "soundId": "7714746621170436872,7713177296463203080",
-          "lastSuccessDate": "2026-12-07",
-          "lastSuccessAt": "2026-12-07T08:43:08.366Z",
-          "lastAttemptAt": "2026-12-07T08:43:08.366Z",
+          "lastSuccessDate": "2026-12-08",
+          "lastSuccessAt": "2026-12-08T10:48:18.093Z",
+          "lastAttemptAt": "2026-12-08T10:48:18.093Z",
           "lastRunStatus": "ok",
           "soundTotalCount": null,
-          "lastBatchCount": 144
+          "lastBatchCount": 154
         },
         "instagram": {
           "soundId": "29175077342186908",
@@ -26,17 +26,17 @@
         }
       },
       "latest": {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "tiktok": {
-          "videos": 144,
-          "activeVideos": 144,
+          "videos": 154,
+          "activeVideos": 154,
           "newVideos": 10,
-          "views": 43510,
-          "likes": 2842,
-          "comments": 346,
-          "ugcVideos": 142,
-          "ugcViews": 36562,
-          "ugcLikes": 2080
+          "views": 47199,
+          "likes": 3063,
+          "comments": 365,
+          "ugcVideos": 152,
+          "ugcViews": 39987,
+          "ugcLikes": 2278
         },
         "instagram": {
           "videos": 50,
@@ -50,15 +50,15 @@
           "ugcLikes": 136
         },
         "combined": {
-          "videos": 194,
-          "activeVideos": 194,
+          "videos": 204,
+          "activeVideos": 204,
           "newVideos": 10,
-          "views": 53550,
-          "likes": 3226,
-          "comments": 458,
-          "ugcVideos": 191,
-          "ugcViews": 38284,
-          "ugcLikes": 2216
+          "views": 57239,
+          "likes": 3447,
+          "comments": 477,
+          "ugcVideos": 201,
+          "ugcViews": 41709,
+          "ugcLikes": 2414
         }
       }
     }
