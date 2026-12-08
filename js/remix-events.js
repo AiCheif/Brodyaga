@@ -102,8 +102,47 @@
       row.status,row.url,row.authorUrl,row.thumbnail]);
     return '\uFEFF'+[header,...data].map(row=>row.map(cell).join(';')).join('\r\n')+'\r\n';
   }
+  const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n;};
+  function videoPreview(thumbnail,url,className){
+    if(!thumbnail)return null;
+    const wrapper=el(url?'a':'span',className);
+    if(url){
+      wrapper.href=url;wrapper.target='_blank';wrapper.rel='noopener noreferrer';
+      wrapper.setAttribute('aria-label','Открыть ролик');
+    }
+    const img=el('img');img.src=thumbnail;img.alt='';img.loading='lazy';
+    img.addEventListener('error',()=>wrapper.remove());
+    wrapper.append(img);
+    return wrapper;
+  }
+  function appendAuthor(copy,name,href){
+    if(!name)return;
+    const author=el('small');
+    if(href){
+      const link=el('a','rank-event-author',name);
+      link.href=href;author.append(link);
+    }else author.textContent=name;
+    copy.append(author);
+  }
+  function createCard({type,label,detail,video,time},showHistory,authorHref){
+    const card=el('article',`rank-event-card rank-event-${type}`),copy=el('div','rank-event-copy');
+    copy.append(el('strong','rank-event-label',label),el('p','rank-event-detail',detail));
+    if(video){
+      const id=encodeURIComponent(video.id),url=video.url||`https://www.youtube.com/shorts/${id}`;
+      const thumbnail=video.thumbnail||(video.platform!=='tiktok'?`https://i.ytimg.com/vi/${id}/hqdefault.jpg`:null);
+      const image=videoPreview(thumbnail,url,'rank-event-thumb');
+      if(image)card.append(image);
+      const name=el('a','rank-analysis-link rank-event-title',video.title||'Ролик');
+      name.href=url;name.target='_blank';name.rel='noopener noreferrer';copy.append(name);
+      appendAuthor(copy,video.authorName||video.channelTitle,authorHref?.(video));
+      const history=el('button','outline rank-event-history','История ↗');
+      history.type='button';history.addEventListener('click',()=>showHistory(video));copy.append(history);
+    }
+    copy.append(el('small','rank-event-date',date(time)+' МСК'));
+    card.append(copy);
+    return card;
+  }
   function render(container,videos,authors,snapshots,updatedAt,showHistory,{preview=false,onOpen,authorHref,project}={}){
-    const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n;};
     const periods=[['history','Обновления'],['24h','24 часа'],['7d','7 дней']];
     container.replaceChildren(el(preview?'h3':'h2','',preview?'Что изменилось':'События проекта'));
     const toolbar=el('div','rank-events-period'),body=el('div','rank-events-body');
@@ -166,27 +205,6 @@
       }else renderEvents(content,r);
       body.append(content);
     }
-    function videoPreview(thumbnail,url,className){
-      if(!thumbnail)return null;
-      const wrapper=el(url?'a':'span',className);
-      if(url){
-        wrapper.href=url;wrapper.target='_blank';wrapper.rel='noopener noreferrer';
-        wrapper.setAttribute('aria-label','Открыть ролик');
-      }
-      const img=el('img');img.src=thumbnail;img.alt='';img.loading='lazy';
-      img.addEventListener('error',()=>wrapper.remove());
-      wrapper.append(img);
-      return wrapper;
-    }
-    function appendAuthor(copy,name,href){
-      if(!name)return;
-      const author=el('small');
-      if(href){
-        const link=el('a','rank-event-author',name);
-        link.href=href;author.append(link);
-      }else author.textContent=name;
-      copy.append(author);
-    }
     function describeContribution(contribution){
       const {id,before,after}=contribution,video=byId.get(id),encodedId=encodeURIComponent(id);
       return {...contribution,
@@ -236,22 +254,7 @@
     function renderEvents(content,r){
       if(!r.events.length){content.append(el('p','rank-empty','Заметных событий не обнаружено.'));return;}
       const list=el('div','rank-events-list');content.append(list);
-      function add(e){const card=el('article',`rank-event-card rank-event-${e.type}`),copy=el('div','rank-event-copy');
-        if(e.video){
-          const url=e.video.url||`https://www.youtube.com/shorts/${encodeURIComponent(e.video.id)}`;
-          const thumbnail=e.video.thumbnail||(e.video.platform!=='tiktok'?`https://i.ytimg.com/vi/${encodeURIComponent(e.video.id)}/hqdefault.jpg`:null);
-          const image=videoPreview(thumbnail,url,'rank-event-thumb');
-          if(image)card.append(image);
-        }
-        copy.append(el('strong','rank-event-label',e.label),el('p','rank-event-detail',e.detail));
-        if(e.video){
-          const name=el('a','rank-analysis-link rank-event-title',e.video.title||'Ролик');
-          name.href=e.video.url||`https://www.youtube.com/shorts/${encodeURIComponent(e.video.id)}`;
-          name.target='_blank';name.rel='noopener noreferrer';copy.append(name);
-          appendAuthor(copy,e.video.authorName||e.video.channelTitle,authorHref?.(e.video));
-          const history=el('button','outline rank-event-history','История ↗');history.type='button';history.addEventListener('click',()=>showHistory(e.video));copy.append(history);
-        }
-        copy.append(el('small','rank-event-date',date(e.time)+' МСК'));card.append(copy);list.append(card);}
+      const add=e=>list.append(createCard(e,showHistory,authorHref));
       const limit=preview?3:12;const visible=preview?r.events.filter((e,i,all)=>!e.video||all.findIndex(other=>other.video?.id===e.video.id)===i):r.events;visible.slice(0,limit).forEach(add);
       if(!preview&&r.events.length>limit){const more=el('button','outline',`Показать ещё (${r.events.length-limit})`);more.type='button';more.addEventListener('click',()=>{r.events.slice(limit).forEach(add);more.remove();});content.append(more);}
     }
@@ -273,5 +276,5 @@
     draw(preview?'latest':'history');
     if(preview){const more=el('button','outline','Все события →');more.type='button';more.addEventListener('click',onOpen);container.append(more);}
   }
-  const api={collect,updates,collectUpdate,contributionsCsv,render};if(typeof module==='object'&&module.exports)module.exports=api;else root.RemixEvents=api;
+  const api={collect,updates,collectUpdate,contributionsCsv,createCard,render};if(typeof module==='object'&&module.exports)module.exports=api;else root.RemixEvents=api;
 })(globalThis);
