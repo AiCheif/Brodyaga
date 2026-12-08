@@ -88,7 +88,21 @@
     result.events.sort((a,b)=>b.score-a.score||b.time-a.time);
     return result;
   }
-  function render(container,videos,authors,snapshots,updatedAt,showHistory,{preview=false,onOpen,authorHref}={}){
+  function contributionsCsv(result,rows,{project='',platform=''}={}){
+    function cell(value){
+      if(value==null)return '';
+      if(typeof value==='number')return String(value);
+      const text=/^\s*[=+\-@＝＋－＠]|^[\t\r\n]/u.test(value)?`'${value}`:value;
+      return `"${text.replaceAll('"','""')}"`;
+    }
+    const header=['Проект','Площадка','Начало замера (МСК)','Конец замера (МСК)','Ролик','Автор',
+      'Просмотры в начале','Просмотры в конце','Вклад в изменение просмотров','Статус','Ссылка на ролик','Ссылка на автора','Ссылка на превью'];
+    const start=date(result.start),end=date(result.end);
+    const data=rows.map(row=>[project,platform,start,end,row.name,row.authorName,row.before,row.after,row.change,
+      row.status,row.url,row.authorUrl,row.thumbnail]);
+    return '\uFEFF'+[header,...data].map(row=>row.map(cell).join(';')).join('\r\n')+'\r\n';
+  }
+  function render(container,videos,authors,snapshots,updatedAt,showHistory,{preview=false,onOpen,authorHref,project}={}){
     const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n;};
     const periods=[['history','Обновления'],['24h','24 часа'],['7d','7 дней']];
     container.replaceChildren(el(preview?'h3':'h2','',preview?'Что изменилось':'События проекта'));
@@ -164,36 +178,56 @@
       wrapper.append(img);
       return wrapper;
     }
-    function appendAuthor(copy,video){
-      const name=video?.authorName||video?.channelTitle;
+    function appendAuthor(copy,name,href){
       if(!name)return;
-      const author=el('small'),href=authorHref?.(video);
+      const author=el('small');
       if(href){
         const link=el('a','rank-event-author',name);
         link.href=href;author.append(link);
       }else author.textContent=name;
       copy.append(author);
     }
+    function describeContribution(contribution){
+      const {id,before,after}=contribution,video=byId.get(id),encodedId=encodeURIComponent(id);
+      return {...contribution,
+        name:video?.title||`Ролик ${id}`,
+        authorName:video?.authorName||video?.channelTitle,
+        authorUrl:video?authorHref?.(video):null,
+        url:video?.url||(!isTikTok?`https://www.youtube.com/shorts/${encodedId}`:null),
+        thumbnail:video?.thumbnail||(!isTikTok?`https://i.ytimg.com/vi/${encodedId}/hqdefault.jpg`:null),
+        status:before===null?'Появился в замере':after===null?'Выбыл из замера':''
+      };
+    }
     function renderContributions(content,r){
       if(r.totalChange===null){content.append(el('p','rank-empty','Для сравнения нужны просмотры в обоих замерах.'));return;}
       if(!r.contributions.length){content.append(el('p','rank-empty','Просмотры по роликам не изменились.'));return;}
-      const positive=r.contributions.filter(row=>row.change>0),negative=r.contributions.filter(row=>row.change<0);
+      const rows=r.contributions.map(describeContribution);
+      const positive=rows.filter(row=>row.change>0),negative=rows.filter(row=>row.change<0);
       const sum=rows=>rows.reduce((total,row)=>total+row.change,0);
-      content.append(el('p','rank-analysis-note',`Отрицательный вклад ${signed(sum(negative))} · Положительный вклад ${signed(sum(positive))} · Итого ${signed(r.totalChange)}`));
+      const toolbar=el('div','rank-contributions-toolbar'),download=el('button','outline','Скачать CSV');
+      download.type='button';
+      download.addEventListener('click',()=>{
+        const csv=contributionsCsv(r,[...negative,...positive],{project:project?.title,platform:isTikTok?'TikTok':'YouTube'});
+        const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+        const stamp=time=>new Date(time).toISOString().slice(0,16).replace(':','-')+'Z';
+        const file=el('a');file.href=url;
+        file.download=`vklad-rolikov-${project?.id||'remixes'}-${isTikTok?'tiktok':'youtube'}-${stamp(r.start)}--${stamp(r.end)}.csv`;
+        file.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+      });
+      toolbar.append(el('p','rank-analysis-note',`Отрицательный вклад ${signed(sum(negative))} · Положительный вклад ${signed(sum(positive))} · Итого ${signed(r.totalChange)}`),download);
+      content.append(toolbar);
       for(const [label,rows] of [['Отрицательный вклад',negative],['Положительный вклад',positive]]){
         if(!rows.length)continue;
         const group=el('section','rank-contributions'),list=el('ul','rank-contributions-list');
         group.append(el('h3','',label),list);content.append(group);
-        for(const {id,before,after,change} of rows){
-          const video=byId.get(id),name=video?.title||`Ролик ${id}`,url=video?.url||(!isTikTok?`https://www.youtube.com/shorts/${encodeURIComponent(id)}`:null);
+        for(const {name,authorName,authorUrl,url,thumbnail,status,before,after,change} of rows){
           const row=el('li','rank-contribution'),copy=el('div','rank-contribution-copy');
           const title=el(url?'a':'span','',name);
           if(url){title.href=url;title.target='_blank';title.rel='noopener noreferrer';}
-          const thumbnail=video?.thumbnail||(!isTikTok?`https://i.ytimg.com/vi/${encodeURIComponent(id)}/hqdefault.jpg`:null);
           const preview=videoPreview(thumbnail,url,'rank-contribution-thumb');
           if(preview)row.append(preview);
-          const detail=before===null?'Появился в замере':after===null?'Выбыл из замера':`${fmt(before)} → ${fmt(after)}`;
-          copy.append(title);appendAuthor(copy,video);copy.append(el('small','',detail));
+          const detail=status||`${fmt(before)} → ${fmt(after)}`;
+          copy.append(title);appendAuthor(copy,authorName,authorUrl);copy.append(el('small','',detail));
           row.append(copy,el('strong',change<0?'rank-metric-negative':'',signed(change)));list.append(row);
         }
       }
@@ -213,7 +247,7 @@
           const name=el('a','rank-analysis-link rank-event-title',e.video.title||'Ролик');
           name.href=e.video.url||`https://www.youtube.com/shorts/${encodeURIComponent(e.video.id)}`;
           name.target='_blank';name.rel='noopener noreferrer';copy.append(name);
-          appendAuthor(copy,e.video);
+          appendAuthor(copy,e.video.authorName||e.video.channelTitle,authorHref?.(e.video));
           const history=el('button','outline rank-event-history','История ↗');history.type='button';history.addEventListener('click',()=>showHistory(e.video));copy.append(history);
         }
         copy.append(el('small','rank-event-date',date(e.time)+' МСК'));card.append(copy);list.append(card);}
@@ -238,5 +272,5 @@
     draw(preview?'latest':'history');
     if(preview){const more=el('button','outline','Все события →');more.type='button';more.addEventListener('click',onOpen);container.append(more);}
   }
-  const api={collect,updates,collectUpdate,render};if(typeof module==='object'&&module.exports)module.exports=api;else root.RemixEvents=api;
+  const api={collect,updates,collectUpdate,contributionsCsv,render};if(typeof module==='object'&&module.exports)module.exports=api;else root.RemixEvents=api;
 })(globalThis);
