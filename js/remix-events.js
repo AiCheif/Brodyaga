@@ -20,16 +20,22 @@
     return collect(historical,authors,series.slice(0,index+1).map(p=>p.snapshot),s.updatedAt,'latest');
   }
   function collect(videos,authors,snapshots,updatedAt,period='latest'){
-    const end=Date.parse(updatedAt),result={events:[],start:null,end,coverage:0,growth:0,newCount:0,total:0};
+    const end=Date.parse(updatedAt),result={events:[],start:null,end,coverage:0,growth:0,newCount:0,total:0,totalChange:null,previousTotal:null};
     if(!Number.isFinite(end))return result;
     const current=Object.fromEntries(videos.filter(v=>known(v.views)&&(v.platform!=='tiktok'||Date.parse(v.observedAt)===end)).map(v=>[v.id,v.views]));
     const points=new Map();
     for(const s of snapshots){const t=Date.parse(s.updatedAt);if(Number.isFinite(t)&&t<end)points.set(t,{time:t,views:s.views||{}});}
     const series=[...points.values()].sort((a,b)=>a.time-b.time);series.push({time:end,views:current});
-    result.total=Object.values(current).reduce((a,b)=>a+b,0);
+    const currentViews=Object.values(current);
+    result.total=currentViews.reduce((a,b)=>a+b,0);
     const start=period==='latest'?series.at(-2):series.find(s=>s.time>=end-(period==='7d'?7:1)*day);
     if(!start||start.time>=end)return result;
     result.start=start.time;
+    const previousIds=Object.keys(start.views).filter(id=>known(start.views[id]));
+    if(previousIds.length&&currentViews.length){
+      result.previousTotal=previousIds.reduce((sum,id)=>sum+start.views[id],0);
+      result.totalChange=result.total-result.previousTotal;
+    }
     const inWindow=series.filter(s=>s.time>=start.time),byId=new Map(videos.map(v=>[v.id,v]));
     const firstByAuthor=new Map();
     for(const a of authors){const first=(a.videoIds||[]).map(id=>byId.get(id)).filter(v=>v&&Number.isFinite(Date.parse(v.publishedAt))).sort((a,b)=>Date.parse(a.publishedAt)-Date.parse(b.publishedAt))[0];if(first)firstByAuthor.set(first.id,a.name);}
@@ -66,9 +72,8 @@
       }
     }
     // A project milestone is comparable only if every newly counted clip was published in the interval.
-    const previousIds=Object.keys(start.views).filter(id=>known(start.views[id]));
     if(previousIds.length&&previousIds.every(id=>known(current[id]))&&Object.keys(current).every(id=>known(start.views[id])||Date.parse(byId.get(id)?.publishedAt)>start.time)){
-      const former=previousIds.reduce((sum,id)=>sum+start.views[id],0),marks=[1000,5000,10000,25000,50000,100000,250000,500000,1000000,2000000,5000000,10000000];
+      const former=result.previousTotal,marks=[1000,5000,10000,25000,50000,100000,250000,500000,1000000,2000000,5000000,10000000];
       const reached=marks.filter(t=>former<t&&result.total>=t).at(-1);
       if(reached)result.events.push({type:'project',label:`Проект преодолел ${fmt(reached)} просмотров`,detail:`${fmt(former)} → ${fmt(result.total)} просмотров в каталоге`,score:120,time:end});
     }
@@ -100,7 +105,26 @@
       for(const b of toolbar.children)b.setAttribute('aria-pressed',String(b.value===period));
       if(r.start===null){body.append(el('p','rank-empty','Для выбранного периода пока недостаточно замеров.'));return;}
       body.append(el('p','rank-analysis-note',`${date(r.start)} — ${date(r.end)} МСК · ${duration(r.end-r.start)}`));
-      const metrics=el('div','rank-history-summary rank-events-kpis');for(const [label,value,negative] of [['Прирост сопоставимых роликов',r.coverage?signed(r.growth):'—',r.growth<0],['Роликов в обоих замерах',fmt(r.coverage)],['Новых публикаций',fmt(r.newCount)]]){const item=el('div');item.append(el('small','',label),el('strong',negative?'rank-metric-negative':'',value));metrics.append(item);}body.append(metrics);
+      if(!preview){
+        const isTikTok=videos.some(video=>video.platform==='tiktok');
+        const headline=el('div','rank-history-summary rank-events-total'),total=el('div');
+        total.append(
+          el('small','',isTikTok?'Изменение просмотров по замеренным роликам':'Изменение общих просмотров'),
+          el('strong',r.totalChange<0?'rank-metric-negative':'',r.totalChange===null?'—':signed(r.totalChange)),
+          el('small','',r.totalChange===null?'Нет данных о просмотрах в одном из замеров.':`${fmt(r.previousTotal)} → ${fmt(r.total)} просмотров`)
+        );
+        headline.append(total);body.append(headline);
+        const details=el('details','rank-events-details'),metrics=el('div','rank-history-summary rank-events-kpis');
+        details.append(el('summary','','Детали расчёта'),el('p','rank-analysis-note','Сравниваются суммы просмотров в начале и в конце периода. На разницу влияют и изменения состава роликов в замерах.'));
+        for(const [label,value,negative] of [
+          ['Прирост сопоставимых роликов',r.coverage?signed(r.growth):'—',r.growth<0],
+          ['Роликов в обоих замерах',fmt(r.coverage)],
+          ['Новых публикаций',fmt(r.newCount)]
+        ]){
+          const item=el('div');item.append(el('small','',label),el('strong',negative?'rank-metric-negative':'',value));metrics.append(item);
+        }
+        details.append(metrics);body.append(details);
+      }
       if(!r.events.length){body.append(el('p','rank-empty','Заметных событий не обнаружено.'));return;}
       const list=el('div','rank-events-list');body.append(list);
       function add(e){const card=el('article',`rank-event-card rank-event-${e.type}`),copy=el('div','rank-event-copy');
