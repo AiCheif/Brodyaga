@@ -437,13 +437,19 @@
         return url.href;
       }
       function updateProjectLinks(){for(const a of $('rank-projects').querySelectorAll('a')){const u=route(a.href);if(a.dataset.social==='true'){u.searchParams.set('platform',platform);if(isTikTok)u.searchParams.set('scope',scope);}else{u.searchParams.delete('platform');u.searchParams.delete('scope');}a.href=u.href;}window.RemixSocial.updateLinks();}
+      const videoAge=catalog.createAgeFilter(document);
+      videoAge.label.hidden=true;
+      $('rank-sort').parentElement.after(videoAge.label);
+      videoAge.select.addEventListener('change',()=>{page=1;renderVideos();});
       const filterButtons=new Map();for(const [id,label] of catalog.filters.filter(([id])=>!isTikTok||id!=='pending')){const n=catalog.select(videos,pending,data.updatedAt,id).length,b=el('button','outline rank-filter-chip');b.type='button';b.setAttribute('aria-pressed','false');b.append(el('span','',label),el('small','',fmt(n)));b.addEventListener('click',()=>{if(mode!=='videos')return;videoFilter=id;page=1;if(id==='pending')$('rank-category').value='';history.replaceState(null,'',route(location.href));updateProjectLinks();renderVideos();window.RemixUX?.event('remix_filter',{filter_value:id,result_count:Number($('rank-count').dataset.results)});});filterButtons.set(id,b);$('rank-video-filters').append(b);}
       function renderVideos(){
         const sort=$('rank-sort').value,query=$('rank-search').value.trim().toLocaleLowerCase('ru');
         const category=videoFilter==='pending'?'':$('rank-category').value,source=catalog.select(videos,pending,data.updatedAt,videoFilter);
+        videoAge.label.hidden=videoFilter==='pending';
+        const age=videoAge.label.hidden?'all':videoAge.select.value;
         for(const [id,b] of filterButtons)b.setAttribute('aria-pressed',String(id===videoFilter));$('rank-category-control').hidden=!project.categories||videoFilter==='pending';
         const descriptions={all:'Каталог роликов проекта. Сортировка и фильтры помогают найти нужные видео.',new:'Опубликованы за 24 часа до последнего сбора статистики.',week:'Опубликованы за 7 дней до последнего сбора статистики.',active:'Ролики с положительным известным приростом за сутки или неполный период.',popular:'Ролики, набравшие не менее 1 000 просмотров.',missing:'Ролики, для которых пока нет данных о приросте за сутки.',pending:'Добавлены в отслеживание, но ещё не включены в общую статистику.'};$('rank-description').textContent=descriptions[videoFilter];
-        const ordered=[...source].filter(v=>(!category||v.category===category)&&`${v.title||''} ${v.authorName||''} ${v.song||''} ${v.id||''}`.toLocaleLowerCase('ru').includes(query)).sort((a,b)=>compareVideos(a,b,sort));
+        const ordered=source.filter(v=>catalog.matchesAge(v.publishedAt,updated,age)&&(!category||v.category===category)&&`${v.title||''} ${v.authorName||''} ${v.song||''} ${v.id||''}`.toLocaleLowerCase('ru').includes(query)).sort((a,b)=>compareVideos(a,b,sort));
         const size=24,total=Math.max(1,Math.ceil(ordered.length/size));page=Math.min(page,total);
         const grid=el('div','rank-clips rank-video-grid');for(const v of ordered.slice((page-1)*size,page*size))grid.append(clip(v));
         $('rank-list').replaceChildren(ordered.length?grid:el('p','empty','Ролики не найдены'));
@@ -459,6 +465,7 @@
         updateProjectLinks();
         $('rank-category-control').hidden=mode!=='videos'||!project.categories;
         $('rank-video-filters').hidden=mode!=='videos';
+        videoAge.label.hidden=mode!=='videos'||videoFilter==='pending';
         for(const key of catalog.modes)$('rank-mode-'+key).setAttribute('aria-pressed',String(key===mode));
         $('rank-catalog-section').hidden=!['authors','videos'].includes(mode);
         $('rank-analysis-section').hidden=mode!=='analysis';
