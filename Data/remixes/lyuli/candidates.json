@@ -1,10 +1,32 @@
 {
-  "updatedAt": "2026-12-08T15:44:52.9735038Z",
+  "updatedAt": "2026-12-08T16:47:02.7553702Z",
   "projectId": "lyuli",
   "matchTerms": [
     "Люли"
   ],
   "candidates": [
+    {
+      "id": "VZIETzZUkNM",
+      "url": "https://www.youtube.com/shorts/VZIETzZUkNM",
+      "title": "8 декабря 2026 г.",
+      "channelId": "UCn9a0g28qWeDH0jUTOaYUTA",
+      "channelTitle": "Печенье и веселья 😆",
+      "publishedAt": "2026-12-08T16:46:26Z",
+      "durationSeconds": 52.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "RgiXuRObKVk",
+      "url": "https://www.youtube.com/shorts/RgiXuRObKVk",
+      "title": "18 ноября 2026 г.",
+      "channelId": "UCn9a0g28qWeDH0jUTOaYUTA",
+      "channelTitle": "Печенье и веселья 😆",
+      "publishedAt": "2026-12-08T16:46:20Z",
+      "durationSeconds": 22.0,
+      "evidence": null,
+      "status": "review"
+    },
     {
       "id": "FQ083L9Ffto",
       "url": "https://www.youtube.com/shorts/FQ083L9Ffto",

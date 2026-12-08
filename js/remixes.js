@@ -73,7 +73,7 @@
       const bar=el('div','rank-analysis-split');bar.setAttribute('role','img');bar.setAttribute('aria-label',`Новые ролики: ${newPct}%, старые ролики: ${oldPct}%`);
       const left=el('span','rank-analysis-new',pct>=12?`${newPct}%`:''),right=el('span','rank-analysis-old',100-pct>=12?`${oldPct}%`:'');left.style.width=pct+'%';right.style.width=(100-pct)+'%';bar.append(left,right);
       const legend=el('div','rank-analysis-legend');for(const [kind,label,share,value] of [['new','Новые ролики',newPct,b.new.views],['old','Старые ролики',oldPct,b.older.views]]){const item=el('span','rank-analysis-legend-item');item.append(el('i',`rank-analysis-swatch rank-analysis-${kind}`),el('span','',`${label}: ${share}%`),el('strong','',signed(value)));legend.append(item);}
-      daily.append(el('strong','rank-analysis-highlight',`${newPct}% сопоставимого прироста — новые ролики`),bar,legend);
+      daily.append(bar,legend);
     }
     table(daily,['Группа','Роликов','Прирост'],[['Новые',fmt(b.new.count),change(b.new.views)],['Старые, около 24 ч',fmt(b.older.count),b.older.count?change(b.older.views):'—'],['Неполный период',fmt(b.partial.count),b.partial.count?change(b.partial.views):'—'],['Без замера',fmt(b.missing.count),'—']]);
     const timeline=panel('Динамика по дням','Публикации — по московскому времени. Прирост рассчитан только по роликам, присутствующим в обоих последовательных дневных замерах; он не включает впервые обнаруженные просмотры.');
