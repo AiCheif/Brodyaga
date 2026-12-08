@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="css/site-fonts.css?v=2">
   <link rel="stylesheet" href="css/site-themes.css">
   <link rel="stylesheet" href="css/site-common.css?v=12">
-  <link rel="stylesheet" href="css/remixes.css?v=12">
+  <link rel="stylesheet" href="css/remixes.css?v=13">
   <link rel="stylesheet" href="css/remix-social.css?v=4">
   <link rel="stylesheet" href="css/remix-events.css?v=7">
   <link rel="stylesheet" href="css/remix-studies.css?v=5">
@@ -56,6 +56,11 @@
 <div class="rank-intro"><h2 id="rank-heading">Авторы</h2><p id="rank-description">Авторы упорядочены по алфавиту.</p></div>
 <div id="rank-video-filters" class="rank-video-filters" role="group" aria-label="Фильтры роликов" hidden></div>
 <div class="shorts-controls"><div class="search"><span aria-hidden="true">⌕</span><input type="search" id="rank-search" placeholder="Найти автора" aria-label="Найти автора"></div><label class="shorts-sort">Сортировка роликов: <select id="rank-sort"><option value="views">По всем просмотрам</option><option value="views24h">За 24 часа</option><option value="views7d">За 7 дней</option><option value="viewsPerDay">В среднем за сутки</option><option value="likes">По лайкам</option><option value="likeRate">По доле лайков</option></select></label></div>
+<div class="rank-growth-filter" id="rank-growth-filter" hidden>
+  <label class="shorts-sort">Прирост за <select id="rank-growth-period"><option value="views24h">24 часа</option><option value="views7d">7 дней</option></select></label>
+  <label class="shorts-sort">Минимальный прирост <input id="rank-growth-min" type="number" min="0" max="9007199254740991" step="1" inputmode="numeric" placeholder="Без порога" aria-describedby="rank-growth-error"></label>
+  <small id="rank-growth-error" role="status" hidden>Введите целое число просмотров от 0.</small>
+</div>
 <label class="shorts-sort" id="rank-category-control" hidden>Категория: <select id="rank-category"><option value="">Все категории</option></select></label>
 <p id="rank-count" class="shorts-count" role="status">Загрузка роликов…</p><div id="rank-list"></div>
 <div id="rank-pagination" class="rank-pagination" hidden></div>
@@ -82,7 +87,7 @@
 <script src="js/remix-social-metrics.js?v=3"></script>
 <script src="js/remix-platform.js?v=1"></script>
 <script src="js/remix-social.js?v=5"></script>
-<script src="js/remixes.js?v=52"></script>
+<script src="js/remixes.js?v=53"></script>
 <script src="js/remix-candidates.js?v=4"></script>
 <script src="js/app-install.js?v=1"></script>
 </body></html>
