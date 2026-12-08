@@ -66,16 +66,31 @@
     const change=n=>n==null?'—':el('span',n<0?'rank-metric-negative':'rank-analysis-gain',signed(n));
     const overview=el('div','rank-history-summary rank-analysis-kpis');
     for(const [label,value] of [['Просмотров',fmt(a.total)],['Медиана на ролик',fmt(a.median)],['Роликов 1 000+',`${fmt(a.hits)} / ${fmt(a.knownCount)}`],['Новых за сутки',fmt(b.new.count)]]){const item=el('div');item.append(el('small','',label),el('strong','',value));overview.append(item);}root.append(overview);
-    const daily=panel('Откуда приходит прирост','Новые ролики учитываются с публикации, старые — по замерам около 24 часов. Неполные интервалы показаны отдельно.');
-    const comparable=b.new.views+b.older.views;
-    if(b.new.views>=0&&b.older.views>=0&&comparable>0){
-      const pct=100*b.new.views/comparable,newPct=Math.round(pct),oldPct=100-newPct;
-      const bar=el('div','rank-analysis-split');bar.setAttribute('role','img');bar.setAttribute('aria-label',`Новые ролики: ${newPct}%, старые ролики: ${oldPct}%`);
+    const end=Date.parse(updatedAt),dayStart=end-86400000;
+    const newClips=videos.filter(v=>v.views24hInfo?.newVideo&&Date.parse(v.publishedAt)>dayStart);
+    const newViews=newClips.reduce((total,v)=>total+v.views24hInfo.value,0);
+    const excluded=videos.length-newClips.length-b.older.count;
+    const clock=new Intl.DateTimeFormat('ru-RU',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Moscow'});
+    const first=a.olderBaselines[0]??dayStart,last=a.olderBaselines.at(-1)??dayStart;
+    const period=first===last
+      ?`Период замера: ${clock.format(first)} — ${clock.format(end)} МСК`
+      :`Начало замера: ${clock.formatRange(first,last)} · Конец: ${clock.format(end)} МСК`;
+    const daily=panel('Откуда приходит прирост',period);
+    const countNote=`Всего роликов: ${fmt(videos.length)}`;
+    daily.append(el('p','rank-analysis-note',excluded?`${countNote} · Вне замера: ${fmt(excluded)}`:countNote));
+    const newLabel='новые < 24 ч',oldLabel='старые > 24 ч';
+    const comparable=newViews+b.older.views;
+    if(newViews>=0&&b.older.views>=0&&comparable>0){
+      const pct=100*newViews/comparable,newPct=Math.round(pct),oldPct=100-newPct;
+      const bar=el('div','rank-analysis-split');bar.setAttribute('role','img');bar.setAttribute('aria-label',`${newLabel}: ${newPct}%, ${oldLabel}: ${oldPct}%`);
       const left=el('span','rank-analysis-new',pct>=12?`${newPct}%`:''),right=el('span','rank-analysis-old',100-pct>=12?`${oldPct}%`:'');left.style.width=pct+'%';right.style.width=(100-pct)+'%';bar.append(left,right);
-      const legend=el('div','rank-analysis-legend');for(const [kind,label,share,value] of [['new','Новые ролики',newPct,b.new.views],['old','Старые ролики',oldPct,b.older.views]]){const item=el('span','rank-analysis-legend-item');item.append(el('i',`rank-analysis-swatch rank-analysis-${kind}`),el('span','',`${label}: ${share}%`),el('strong','',signed(value)));legend.append(item);}
+      const legend=el('div','rank-analysis-legend');for(const [kind,label,share,value] of [['new',newLabel,newPct,newViews],['old',oldLabel,oldPct,b.older.views]]){const item=el('span','rank-analysis-legend-item');item.append(el('i',`rank-analysis-swatch rank-analysis-${kind}`),el('span','',`${label}: ${share}%`),el('strong','',signed(value)));legend.append(item);}
       daily.append(bar,legend);
     }
-    table(daily,['Группа','Роликов','Прирост'],[['Новые',fmt(b.new.count),change(b.new.views)],['Старые, около 24 ч',fmt(b.older.count),b.older.count?change(b.older.views):'—'],['Неполный период',fmt(b.partial.count),b.partial.count?change(b.partial.views):'—'],['Без замера',fmt(b.missing.count),'—']]);
+    table(daily,['Группа','Роликов','Прирост'],[
+      [newLabel,fmt(newClips.length),change(newClips.length?newViews:null)],
+      [oldLabel,fmt(b.older.count),change(b.older.count?b.older.views:null)]
+    ]);
     const timeline=panel('Динамика по дням','Публикации — по московскому времени. Прирост рассчитан только по роликам, присутствующим в обоих последовательных дневных замерах; он не включает впервые обнаруженные просмотры.');
     const recent=a.timeline.slice(-30),max=Math.max(1,...recent.map(d=>d.published));
     if(recent.length){const chart=el('div','rank-publication-chart'),chartDays=recent.slice(-7),chartMax=Math.max(1,...chartDays.map(d=>d.published));chart.setAttribute('aria-label','Публикации за последние семь дат');for(const d of chartDays){const col=el('div','rank-publication-col'),bar=el('span','rank-publication-bar'),value=el('span','rank-publication-value',fmt(d.published));bar.style.height=(100*d.published/chartMax)+'%';col.title=`${d.date}: ${d.published} публикаций`;const track=el('div','rank-publication-track');track.append(bar);col.append(value,track,el('small','',d.date.slice(5).split('-').reverse().join('.')));chart.append(col);}timeline.append(chart);}
@@ -289,7 +304,7 @@
       $('rank-freshness').hidden=!stale;
       const catalog=window.RemixCatalog,params=new URLSearchParams(location.search),initialRoute=catalog.resolve(params.get('mode')==='updates'?'events':params.get('mode'),isTikTok&&params.get('filter')==='pending'?'all':params.get('filter'));
       let mode=initialRoute.mode,page=1,videoFilter=initialRoute.filter,analysisSection=window.RemixAnalysisLayout.normalize(params.get('analysis')),videoSort='date',authorSort='date';
-      const eventTab=$('rank-mode-events');await window.RemixJournal.load();
+      await window.RemixJournal.load();
       const videoOptions=catalog.sortOptions;
       const options={authors:videoOptions,videos:videoOptions};
       const compareVideos=catalog.compare;
@@ -355,7 +370,21 @@
         if(mode==='research'){renderResearch(project).then(()=>{if(scrolled&&mode==='research'&&!new URLSearchParams(location.search).has('note'))scrollToMode();});return;}
         if(mode==='events'){window.RemixEvents.render($('rank-events-section'),videos,authors,snapshots,data.updatedAt,showHistory,{authorHref,project});if(isTikTok)window.RemixSocial.appendBatchHistory($('rank-events-section'),socialTrack,socialHistory,scope);return;}
         if(mode==='journal'){window.RemixJournal.render($('rank-journal-section'),project);return;}
-        if(mode==='analysis'){const layout=renderAnalysis(videos,authors,snapshots,data.updatedAt,project.id,analysisSection,(id)=>{analysisSection=id;const url=window.RemixAnalysisLayout.applyRoute(location.href,'analysis',id);history.replaceState(null,'',url);updateProjectLinks();window.RemixUX?.event('remix_analysis_section',{analysis_section:id});});const preview=el('section','rank-analysis-panel rank-events-preview'),operational=layout.groups.operational;operational.children[1]?.after(preview);window.RemixEvents.render(preview,videos,authors,snapshots,data.updatedAt,showHistory,{preview:true,onOpen:()=>eventTab.click(),authorHref});if(isTikTok)window.RemixSocial.appendSoundComparison(operational,project,videos,scope);const experimental=layout.groups.experimental;window.RemixClassify.appendAnalysis(experimental,videos,snapshots,data.updatedAt,project.id);const formatPanel=experimental.lastElementChild;if(formatPanel)experimental.children[0]?.after(formatPanel);return;}
+        if(mode==='analysis'){
+          const layout=renderAnalysis(videos,authors,snapshots,data.updatedAt,project.id,analysisSection,(id)=>{
+            analysisSection=id;
+            const url=window.RemixAnalysisLayout.applyRoute(location.href,'analysis',id);
+            history.replaceState(null,'',url);
+            updateProjectLinks();
+            window.RemixUX?.event('remix_analysis_section',{analysis_section:id});
+          });
+          if(isTikTok)window.RemixSocial.appendSoundComparison(layout.groups.operational,project,videos,scope);
+          const experimental=layout.groups.experimental;
+          window.RemixClassify.appendAnalysis(experimental,videos,snapshots,data.updatedAt,project.id);
+          const formatPanel=experimental.lastElementChild;
+          if(formatPanel)experimental.children[0]?.after(formatPanel);
+          return;
+        }
         $('rank-heading').textContent=mode==='authors'?'Авторы':'Ролики';
         $('rank-description').textContent=mode==='authors'?'Авторы расположены по алфавиту. Сортировка меняет порядок роликов внутри каждого автора.':'Ролики без данных за выбранный период находятся в конце списка.';
         $('rank-search').placeholder=mode==='authors'?'Найти автора':'Найти ролик или автора';$('rank-search').setAttribute('aria-label',$('rank-search').placeholder);

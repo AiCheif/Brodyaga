@@ -29,7 +29,16 @@
   function analyze(videos,authors,snapshots,updatedAt){
     const end=Date.parse(updatedAt),valid=videos.filter(v=>known(v.views)),byId=new Map(videos.map(v=>[v.id,v]));
     const buckets={new:{count:0,views:0},older:{count:0,views:0},partial:{count:0,views:0},missing:{count:0,views:0}};
-    for(const v of videos){const g=v.views24hInfo,k=!Number.isFinite(g?.value)?'missing':g.newVideo?'new':g.partial?'partial':'older';buckets[k].count++;if(k!=='missing')buckets[k].views+=g.value;}
+    const olderBaselines=new Set();
+    for(const v of videos){
+      const g=v.views24hInfo,k=!Number.isFinite(g?.value)?'missing':g.newVideo?'new':g.partial?'partial':'older';
+      buckets[k].count++;
+      if(k!=='missing')buckets[k].views+=g.value;
+      if(k==='older'){
+        const time=Date.parse(g.from);
+        if(Number.isFinite(time))olderBaselines.add(time);
+      }
+    }
     const total=sum(valid.map(v=>v.views));
     const publisherDays=new Map();
     for(const v of videos){const t=Date.parse(v.publishedAt);if(!Number.isFinite(t)||t>end)continue;const key=dayKey(t);publisherDays.set(key,(publisherDays.get(key)||0)+1);}
@@ -47,7 +56,7 @@
     for(const v of valid){const pub=Date.parse(v.publishedAt);if(!Number.isFinite(pub))continue;const points=root.remixMetrics.history(v.id,snapshots).filter(p=>p.time>=pub&&p.time<=end);const hit=points.find(p=>p.views>=1000);if(hit)milestones.push({id:v.id,title:v.title,author:v.authorName||v.channelTitle,hours:(hit.time-pub)/3600000,views:hit.views});}
     milestones.sort((a,b)=>a.hours-b.hours);
     const revived=valid.filter(v=>Number.isFinite(v.views24h)&&!v.views24hInfo.newVideo&&!v.views24hInfo.partial&&v.views24h>0).sort((a,b)=>b.views24h-a.views24h).slice(0,8);
-    return {total,knownCount:valid.length,median:median(valid.map(v=>v.views)),hits:valid.filter(v=>v.views>=1000).length,buckets,timeline,authorRows,lifecycle,milestones,revived,publication:publicationStudy(videos,authors,snapshots,end)};
+    return {total,knownCount:valid.length,median:median(valid.map(v=>v.views)),hits:valid.filter(v=>v.views>=1000).length,buckets,olderBaselines:[...olderBaselines].sort((a,b)=>a-b),timeline,authorRows,lifecycle,milestones,revived,publication:publicationStudy(videos,authors,snapshots,end)};
   }
   root.remixAnalysis={analyze};
 })(globalThis);
