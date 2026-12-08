@@ -32,6 +32,7 @@
 !/Tools/Install-ShortsMeasurements.ps1
 !/Tools/Run-ShortsMeasurements.ps1
 !/Tools/Export-DailyNews.mjs
+!/Tools/Export-RemixDailyJournal.mjs
 !/Tools/Test-DailyNews.mjs
 /Exports/
 /Private/
