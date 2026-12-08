@@ -9,6 +9,8 @@ const history=[{updatedAt:t(6),views:{old:950,drop:120}},{updatedAt:t(9),views:{
 const r=collect(videos,[{name:'New',videoIds:['new']}],history,t(12));
 assert.equal(r.coverage,2);assert.equal(r.growth,120);assert.equal(r.newCount,1);
 assert.equal(r.previousTotal,1070);assert.equal(r.totalChange,1520);
+assert.deepEqual(r.contributions.map(({id,change})=>[id,change]),[['late',1000],['new',400],['old',150],['drop',-30]]);
+assert.equal(r.contributions.reduce((sum,row)=>sum+row.change,0),r.totalChange);
 assert(r.events.some(e=>e.type==='milestone'&&e.video.id==='old'));
 assert(r.events.some(e=>e.type==='acceleration'&&e.video.id==='old'));
 assert(r.events.some(e=>e.type==='correction'&&e.video.id==='drop'));
@@ -20,6 +22,7 @@ assert.equal(collect(videos,[],[],t(12)).totalChange,null);
 assert.equal(collect(videos,[],history,t(12),'24h').start,Date.parse(t(6)));
 const removed=collect([video('old',10)],[],[{updatedAt:t(6),views:{old:0,removed:20,unknown:null}}],t(12),'7d');
 assert.equal(removed.totalChange,-10);assert.equal(removed.growth,10);
+assert.deepEqual(removed.contributions,[{id:'old',before:0,after:10,change:10},{id:'removed',before:20,after:null,change:-20}]);
 assert.equal(collect([video('old',0)],[],[{updatedAt:t(6),views:{old:0}}],t(12)).totalChange,0);
 assert.equal(collect([video('old',0)],[],[{updatedAt:t(6),views:{old:null}}],t(12)).totalChange,null);
 const recross=collect([video('old',1100)],[],[{updatedAt:t(6),views:{old:1100}},{updatedAt:t(9),views:{old:950}}],t(12));

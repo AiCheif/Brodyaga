@@ -20,7 +20,7 @@
     return collect(historical,authors,series.slice(0,index+1).map(p=>p.snapshot),s.updatedAt,'latest');
   }
   function collect(videos,authors,snapshots,updatedAt,period='latest'){
-    const end=Date.parse(updatedAt),result={events:[],start:null,end,coverage:0,growth:0,newCount:0,total:0,totalChange:null,previousTotal:null};
+    const end=Date.parse(updatedAt),result={events:[],contributions:[],start:null,end,coverage:0,growth:0,newCount:0,total:0,totalChange:null,previousTotal:null};
     if(!Number.isFinite(end))return result;
     const current=Object.fromEntries(videos.filter(v=>known(v.views)&&(v.platform!=='tiktok'||Date.parse(v.observedAt)===end)).map(v=>[v.id,v.views]));
     const points=new Map();
@@ -35,6 +35,12 @@
     if(previousIds.length&&currentViews.length){
       result.previousTotal=previousIds.reduce((sum,id)=>sum+start.views[id],0);
       result.totalChange=result.total-result.previousTotal;
+      for(const id of new Set([...previousIds,...Object.keys(current)])){
+        const before=known(start.views[id])?start.views[id]:null,after=known(current[id])?current[id]:null;
+        const change=(after??0)-(before??0);
+        if(change)result.contributions.push({id,before,after,change});
+      }
+      result.contributions.sort((a,b)=>b.change-a.change||a.id.localeCompare(b.id));
     }
     const inWindow=series.filter(s=>s.time>=start.time),byId=new Map(videos.map(v=>[v.id,v]));
     const firstByAuthor=new Map();
@@ -89,6 +95,8 @@
     const toolbar=el('div','rank-events-period'),body=el('div','rank-events-body');
     const journal=el('div','rank-events-journal'),select=el('select','rank-research-filter'),older=el('button','outline','← Старее'),newer=el('button','outline','Новее →');
     const entries=updates(videos,snapshots,updatedAt).slice(1).reverse();
+    const byId=new Map(videos.map(video=>[video.id,video])),isTikTok=videos.some(video=>video.platform==='tiktok');
+    let view='events';
     select.setAttribute('aria-label','Выберите обновление');
     for(const [i,p] of entries.entries()){const o=el('option','',`${date(p.time)} МСК${i===0?' · последнее':''}${p.snapshot.collectionMode==='add-only'?' · добавление роликов':''}`);o.value=String(i);select.append(o);}
     older.type=newer.type='button';journal.append(el('strong','','Выберите обновление'),select,older,newer);journal.hidden=true;
@@ -106,27 +114,68 @@
       if(r.start===null){body.append(el('p','rank-empty','Для выбранного периода пока недостаточно замеров.'));return;}
       body.append(el('p','rank-analysis-note',`${date(r.start)} — ${date(r.end)} МСК · ${duration(r.end-r.start)}`));
       if(!preview){
-        const isTikTok=videos.some(video=>video.platform==='tiktok');
-        const headline=el('div','rank-history-summary rank-events-total'),total=el('div');
+        const headline=el('div','rank-history-summary rank-events-total'),total=el('div'),newVideos=el('div');
         total.append(
           el('small','',isTikTok?'Изменение просмотров по замеренным роликам':'Изменение общих просмотров'),
           el('strong',r.totalChange<0?'rank-metric-negative':'',r.totalChange===null?'—':signed(r.totalChange)),
           el('small','',r.totalChange===null?'Нет данных о просмотрах в одном из замеров.':`${fmt(r.previousTotal)} → ${fmt(r.total)} просмотров`)
         );
-        headline.append(total);body.append(headline);
+        newVideos.append(el('small','','Новых публикаций'),el('strong','',fmt(r.newCount)));
+        headline.append(total,newVideos);body.append(headline);
         const details=el('details','rank-events-details'),metrics=el('div','rank-history-summary rank-events-kpis');
         details.append(el('summary','','Детали расчёта'),el('p','rank-analysis-note','Сравниваются суммы просмотров в начале и в конце периода. На разницу влияют и изменения состава роликов в замерах.'));
         for(const [label,value,negative] of [
           ['Прирост сопоставимых роликов',r.coverage?signed(r.growth):'—',r.growth<0],
-          ['Роликов в обоих замерах',fmt(r.coverage)],
-          ['Новых публикаций',fmt(r.newCount)]
+          ['Роликов в обоих замерах',fmt(r.coverage)]
         ]){
           const item=el('div');item.append(el('small','',label),el('strong',negative?'rank-metric-negative':'',value));metrics.append(item);
         }
         details.append(metrics);body.append(details);
       }
-      if(!r.events.length){body.append(el('p','rank-empty','Заметных событий не обнаружено.'));return;}
-      const list=el('div','rank-events-list');body.append(list);
+      const content=el('div','rank-events-body');
+      if(!preview){
+        const views=el('div','rank-events-period'),buttons=new Map();
+        views.setAttribute('role','group');views.setAttribute('aria-label','Режим просмотра');
+        for(const [value,label] of [['events','Заметные события'],['contributions','Вклад роликов']]){
+          const button=el('button','outline',label);button.type='button';
+          button.addEventListener('click',()=>{view=value;drawContent();});
+          buttons.set(value,button);views.append(button);
+        }
+        body.append(views);
+        function drawContent(){
+          for(const [value,button] of buttons)button.setAttribute('aria-pressed',String(view===value));
+          content.replaceChildren();
+          if(view==='contributions')renderContributions(content,r);
+          else renderEvents(content,r);
+        }
+        drawContent();
+      }else renderEvents(content,r);
+      body.append(content);
+    }
+    function renderContributions(content,r){
+      if(r.totalChange===null){content.append(el('p','rank-empty','Для сравнения нужны просмотры в обоих замерах.'));return;}
+      if(!r.contributions.length){content.append(el('p','rank-empty','Просмотры по роликам не изменились.'));return;}
+      const positive=r.contributions.filter(row=>row.change>0),negative=r.contributions.filter(row=>row.change<0);
+      const sum=rows=>rows.reduce((total,row)=>total+row.change,0);
+      content.append(el('p','rank-analysis-note',`Положительный вклад ${signed(sum(positive))} · Отрицательный вклад ${signed(sum(negative))} · Итого ${signed(r.totalChange)}`));
+      for(const [label,rows] of [['Положительный вклад',positive],['Отрицательный вклад',negative]]){
+        if(!rows.length)continue;
+        const group=el('section','rank-contributions'),list=el('ul','rank-contributions-list');
+        group.append(el('h3','',label),list);content.append(group);
+        for(const {id,before,after,change} of rows){
+          const video=byId.get(id),name=video?.title||`Ролик ${id}`,url=video?.url||(!isTikTok?`https://www.youtube.com/shorts/${encodeURIComponent(id)}`:null);
+          const row=el('li','rank-contribution'),copy=el('div','rank-contribution-copy');
+          const title=el(url?'a':'span','',name);
+          if(url){title.href=url;title.target='_blank';title.rel='noopener noreferrer';}
+          const detail=before===null?'Появился в замере':after===null?'Выбыл из замера':`${fmt(before)} → ${fmt(after)}`;
+          copy.append(title,el('small','',detail));
+          row.append(copy,el('strong',change<0?'rank-metric-negative':'',signed(change)));list.append(row);
+        }
+      }
+    }
+    function renderEvents(content,r){
+      if(!r.events.length){content.append(el('p','rank-empty','Заметных событий не обнаружено.'));return;}
+      const list=el('div','rank-events-list');content.append(list);
       function add(e){const card=el('article',`rank-event-card rank-event-${e.type}`),copy=el('div','rank-event-copy');
         if(e.video){const a=el('a','rank-event-thumb');a.href=e.video.url||`https://www.youtube.com/shorts/${encodeURIComponent(e.video.id)}`;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label','Открыть ролик');const thumb=e.video.thumbnail||(e.video.platform!=='tiktok'?`https://i.ytimg.com/vi/${encodeURIComponent(e.video.id)}/hqdefault.jpg`:null);if(thumb){const img=el('img');img.src=thumb;img.alt='';img.loading='lazy';img.addEventListener('error',()=>img.remove());a.append(img);card.append(a);}}
         copy.append(el('strong','rank-event-label',e.label),el('p','rank-event-detail',e.detail));
@@ -148,7 +197,7 @@
         }
         copy.append(el('small','rank-event-date',date(e.time)+' МСК'));card.append(copy);list.append(card);}
       const limit=preview?3:12;const visible=preview?r.events.filter((e,i,all)=>!e.video||all.findIndex(other=>other.video?.id===e.video.id)===i):r.events;visible.slice(0,limit).forEach(add);
-      if(!preview&&r.events.length>limit){const more=el('button','outline',`Показать ещё (${r.events.length-limit})`);more.addEventListener('click',()=>{r.events.slice(limit).forEach(add);more.remove();});body.append(more);}
+      if(!preview&&r.events.length>limit){const more=el('button','outline',`Показать ещё (${r.events.length-limit})`);more.type='button';more.addEventListener('click',()=>{r.events.slice(limit).forEach(add);more.remove();});content.append(more);}
     }
     if(!preview){
       for(const [value,label] of periods){
