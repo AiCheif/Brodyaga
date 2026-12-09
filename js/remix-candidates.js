@@ -17,6 +17,7 @@
     const {projects} = await get('./Data/remixes/projects.json');
     const rules = await get('./Data/remixes/candidate-rules.json');
     const ignored = new Set(rules.ignoredVideoIds || []);
+    const excludedChannels = new Set(rules.excludedDiscoveryChannelIds || []);
     const foreign = title => (rules.foreignHandles || []).some(h => new RegExp(h.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\w.-])', 'i').test(title || ''));
     const reports = await Promise.all(projects.filter(p => !p.hidden && !p.hiddenInInterface).map(async p => {
       try { return {project: p, report: await get(`./Data/remixes/${p.id}/candidates.json`)}; }
@@ -35,7 +36,7 @@
     for (const entry of reports.filter(Boolean)) {
       times.push(entry.report.updatedAt);
       for (const video of entry.report.candidates || []) {
-        if (video.status !== 'review' || !/^[\w-]{11}$/.test(video.id) || known.has(video.id) || exclusions.get(entry.project.id)?.has(video.id)) continue;
+        if (video.status !== 'review' || !/^[\w-]{11}$/.test(video.id) || known.has(video.id) || exclusions.get(entry.project.id)?.has(video.id) || excludedChannels.has(video.channelId)) continue;
         if (!candidates.has(video.id)) candidates.set(video.id, {...video, projects: []});
         candidates.get(video.id).projects.push(entry.project.title);
       }

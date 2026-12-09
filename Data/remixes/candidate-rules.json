@@ -10,5 +10,35 @@
   "foreignHandles": [
     "@Risha_Kuznetsova",
     "@gellertlera"
+  ],
+  "discoveryChannelIds": [
+    "UC-LO8VPdb2ZCENweVguDDHA",
+    "UC0MstVtiKbM1bt4BnOG5Hnw",
+    "UC8zQowCy_ORTgHiAQFs_Ubg",
+    "UCBDreykTJb20NnfS2ui5ALA",
+    "UCCnHsxgNRpwx2SJfDenOnXw",
+    "UCDBymABVm4XkDakCPIE3RjA",
+    "UCDdCjyI28liGXi_fstfFoBw",
+    "UCDp2RtgtLpnxcDkdFQ9GmiQ",
+    "UCe8nCV2eQfOD0_OymrKhNtw",
+    "UCh4JEUDwGaAPeilfqgAA-NQ",
+    "UCH635X-DMwFLIwRZI3j3n3A",
+    "UChEx_u7IICWOgqjAuR4gFUg",
+    "UChQD2itY0XsF-Y1iVp66F7A",
+    "UCHSGOVGVfRvOczx11qzZ5Tw",
+    "UClRIVrM8SwxakMMWQ_rEvdA",
+    "UCN1t5vaSbOIPHtgJzcqxt6A",
+    "UCqCy2cu2RYvnpVDvVZ46oTQ",
+    "UCQdVF1sRZPj_phPL3qpqcDQ",
+    "UCsUIn2CqRbF0_Aorq4S1bOg",
+    "UCTwqpmDkCM5H90coD9_bMOQ",
+    "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+    "UCvPaN09a18Vz72xgeCuOctQ",
+    "UCx6AfpyM1lccIcGBACoTZ7A",
+    "UCXImmg9vRj-knL5EgeqTPeg",
+    "UCxqfJ_LUXUhQaKcdCCth4xw"
+  ],
+  "excludedDiscoveryChannelIds": [
+    "UCzjBkyeuuvrLT-x0OmY_8ig"
   ]
 }
