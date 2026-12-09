@@ -1,17 +1,39 @@
 {
-  "updatedAt": "2026-12-09T15:46:19.7314419Z",
+  "updatedAt": "2026-12-09T17:45:02.8177852Z",
   "projectId": "paren-udaloy",
   "matchTerms": [
     "Парень удалой"
   ],
   "candidates": [
     {
-      "id": "wZK04CegE-U",
-      "url": "https://www.youtube.com/shorts/wZK04CegE-U",
-      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
-      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
-      "channelTitle": "🍓Никуля Егошева🍓",
-      "publishedAt": "2026-12-09T14:52:27Z",
+      "id": "fu-m1Btcz1I",
+      "url": "https://www.youtube.com/shorts/fu-m1Btcz1I",
+      "title": "Ника Моисеева @nikamoiseeva  #никамоисеева #ника #музыка #кавер #music #cover #shorts #песни",
+      "channelId": "UC-LO8VPdb2ZCENweVguDDHA",
+      "channelTitle": "Александр О",
+      "publishedAt": "2026-12-09T17:37:04Z",
+      "durationSeconds": 55.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "5g3981KjRt4",
+      "url": "https://www.youtube.com/shorts/5g3981KjRt4",
+      "title": "8. Dezember 2026",
+      "channelId": "UCzjBkyeuuvrLT-x0OmY_8ig",
+      "channelTitle": "Ralph B. 😘 💕",
+      "publishedAt": "2026-12-08T15:21:00Z",
+      "durationSeconds": 41.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "Wjv6Q-BCLEc",
+      "url": "https://www.youtube.com/shorts/Wjv6Q-BCLEc",
+      "title": "8. Dezember 2026",
+      "channelId": "UCzjBkyeuuvrLT-x0OmY_8ig",
+      "channelTitle": "Ralph B. 😘 💕",
+      "publishedAt": "2026-12-08T15:09:53Z",
       "durationSeconds": 44.0,
       "evidence": null,
       "status": "review"
@@ -35,6 +57,28 @@
       "channelTitle": "Ralph B. 😘 💕",
       "publishedAt": "2026-12-08T10:27:39Z",
       "durationSeconds": 16.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "FeqkRsCBAbQ",
+      "url": "https://www.youtube.com/shorts/FeqkRsCBAbQ",
+      "title": "9. Dezember 2026",
+      "channelId": "UCzjBkyeuuvrLT-x0OmY_8ig",
+      "channelTitle": "Ralph B. 😘 💕",
+      "publishedAt": "2026-12-09T16:11:59Z",
+      "durationSeconds": 37.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "wZK04CegE-U",
+      "url": "https://www.youtube.com/shorts/wZK04CegE-U",
+      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+      "channelTitle": "🍓Никуля Егошева🍓",
+      "publishedAt": "2026-12-09T14:52:27Z",
+      "durationSeconds": 44.0,
       "evidence": null,
       "status": "review"
     },
@@ -134,28 +178,6 @@
       "channelTitle": "Ralph B. 😘 💕",
       "publishedAt": "2026-12-08T17:03:14Z",
       "durationSeconds": 20.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "5g3981KjRt4",
-      "url": "https://www.youtube.com/shorts/5g3981KjRt4",
-      "title": "8. Dezember 2026",
-      "channelId": "UCzjBkyeuuvrLT-x0OmY_8ig",
-      "channelTitle": "Ralph B. 😘 💕",
-      "publishedAt": "2026-12-08T15:21:00Z",
-      "durationSeconds": 41.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "Wjv6Q-BCLEc",
-      "url": "https://www.youtube.com/shorts/Wjv6Q-BCLEc",
-      "title": "8. Dezember 2026",
-      "channelId": "UCzjBkyeuuvrLT-x0OmY_8ig",
-      "channelTitle": "Ralph B. 😘 💕",
-      "publishedAt": "2026-12-08T15:09:53Z",
-      "durationSeconds": 44.0,
       "evidence": null,
       "status": "review"
     }
