@@ -67,19 +67,62 @@ async function callback(request,url,env) {
   await db(env,'INSERT INTO connections VALUES (?,?,?) ON CONFLICT(channel) DO UPDATE SET encrypted_token=excluded.encrypted_token,connected_at=excluded.connected_at',row.channel,await encrypt(env,result.refresh_token,row.channel),now()).run();
   return finish('Канал успешно подключён. Можно закрыть страницу.',200);
 }
-async function report(request,url,env) {
+const reportTypes = {
+  daily: {
+    dimensions: 'day',
+    metrics: 'views,engagedViews,estimatedMinutesWatched,averageViewDuration,averageViewPercentage',
+    sort: 'day',
+  },
+  'traffic-sources': {
+    dimensions: 'day,insightTrafficSourceType',
+    metrics: 'views',
+    sort: 'day,insightTrafficSourceType',
+  },
+  'content-types': {
+    dimensions: 'day,creatorContentType',
+    metrics: 'views',
+    sort: 'day,creatorContentType',
+  },
+  retention: {
+    dimensions: 'elapsedVideoTimeRatio',
+    metrics: 'audienceWatchRatio,relativeRetentionPerformance',
+    sort: 'elapsedVideoTimeRatio',
+  },
+};
+
+async function report(url,env) {
   const channel=url.searchParams.get('channel'), video=url.searchParams.get('video'), start=url.searchParams.get('start'), end=url.searchParams.get('end');
+  const type=url.searchParams.get('type') ?? 'daily';
   const dateValid=d=>/^\d{4}-\d{2}-\d{2}$/.test(d??'')&&!isNaN(Date.parse(d))&&new Date(d).toISOString().slice(0,10)===d;
-  if(!channelValid(channel)||(video!==null&&!/^[-\w]{11}$/.test(video))||!dateValid(start)||!dateValid(end)||start>end) return json({error:'invalid_parameters'},400);
+  if(!channelValid(channel)||(video!==null&&!/^[-\w]{11}$/.test(video))||!dateValid(start)||!dateValid(end)||start>end
+    ||!Object.hasOwn(reportTypes,type)||(type==='retention'&&!video)) return json({error:'invalid_parameters'},400);
   const row=await db(env,'SELECT encrypted_token FROM connections WHERE channel=?',channel).first();
   if(!row) return json({error:'not_connected'},404);
   const result=await googleToken(env,{grant_type:'refresh_token',refresh_token:await decrypt(env,row.encrypted_token,channel)});
   if(!result?.access_token) return json({error:'authorization_unavailable'},502);
   const query=new URL('https://youtubeanalytics.googleapis.com/v2/reports');
-  query.search=new URLSearchParams({ids:`channel==${channel}`,startDate:start,endDate:end,dimensions:'day',metrics:'views,engagedViews,estimatedMinutesWatched,averageViewDuration,averageViewPercentage',sort:'day',...(video?{filters:`video==${video}`}:{})});
+  query.search=new URLSearchParams({
+    ids: `channel==${channel}`, startDate: start, endDate: end, ...reportTypes[type],
+    ...(video ? {filters: `video==${video}`} : {}),
+  });
   const response=await fetch(query,{headers:{Authorization:`Bearer ${result.access_token}`}});
-  if(!response.ok) return json({error:'youtube_report_unavailable',upstreamStatus:response.status},502);
-  return json({channel,video,start,end,report:await response.json()});
+  if(!response.ok) {
+    const failure={error:'youtube_report_unavailable',upstreamStatus:response.status};
+    if(type!=='daily') {
+      const {error}=(await response.json().catch(()=>null)) ?? {};
+      if(error) {
+        failure.upstreamError={
+          status: error.status,
+          message: error.message,
+          reasons: Array.isArray(error.errors) ? error.errors.map(item=>item?.reason).filter(Boolean) : [],
+        };
+      }
+    }
+    return json(failure,502);
+  }
+  const payload={channel,video,start,end,report:await response.json()};
+  if(type!=='daily') payload.type=type;
+  return json(payload);
 }
 export default {async fetch(request,env) {
   try {
@@ -98,7 +141,7 @@ export default {async fetch(request,env) {
       return json({url:`${env.PUBLIC_ORIGIN}/connect?invite=${invite}`,channel,expiresInHours:24});
     }
     if(url.pathname==='/admin/connections'&&request.method==='GET') return json((await env.DB.prepare('SELECT channel,connected_at FROM connections').all()).results);
-    if(url.pathname==='/admin/report'&&request.method==='GET') return await report(request,url,env);
+    if(url.pathname==='/admin/report'&&request.method==='GET') return await report(url,env);
     if(url.pathname==='/admin/disconnect'&&request.method==='POST') {
       const {channel}=await request.json();
       if(!channelValid(channel)) return json({error:'invalid_channel'},400);

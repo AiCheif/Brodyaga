@@ -2,16 +2,16 @@
   "meta": {
     "id": "new-song",
     "title": "Окаянная",
-    "updatedAt": "2026-12-08T10:48:18.093Z",
+    "updatedAt": "2026-12-09T08:16:13.477Z",
     "sources": {
       "tiktok": {
         "soundId": "7714746621170436872,7713177296463203080",
-        "lastSuccessDate": "2026-12-08",
-        "lastSuccessAt": "2026-12-08T10:48:18.093Z",
-        "lastAttemptAt": "2026-12-08T10:48:18.093Z",
+        "lastSuccessDate": "2026-12-09",
+        "lastSuccessAt": "2026-12-09T08:16:13.477Z",
+        "lastAttemptAt": "2026-12-09T08:16:13.477Z",
         "lastRunStatus": "ok",
         "soundTotalCount": null,
-        "lastBatchCount": 154
+        "lastBatchCount": 158
       },
       "instagram": {
         "soundId": "29175077342186908",
@@ -167,6 +167,42 @@
         "ugcVideos": 201,
         "ugcViews": 41709,
         "ugcLikes": 2414
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "tiktok": {
+        "videos": 158,
+        "activeVideos": 158,
+        "newVideos": 4,
+        "views": 50336,
+        "likes": 3198,
+        "comments": 385,
+        "ugcVideos": 156,
+        "ugcViews": 42925,
+        "ugcLikes": 2400
+      },
+      "instagram": {
+        "videos": 50,
+        "activeVideos": 50,
+        "newVideos": 0,
+        "views": 10040,
+        "likes": 384,
+        "comments": 112,
+        "ugcVideos": 49,
+        "ugcViews": 1722,
+        "ugcLikes": 136
+      },
+      "combined": {
+        "videos": 208,
+        "activeVideos": 208,
+        "newVideos": 4,
+        "views": 60376,
+        "likes": 3582,
+        "comments": 497,
+        "ugcVideos": 205,
+        "ugcViews": 44647,
+        "ugcLikes": 2536
       }
     }
   ],
@@ -1984,7 +2020,7 @@
       "caption": "Давайте запустим тренд? Снимайте свои видео под этот звук и лучшие я покажу у себя 🙏🏻 Кстати, как вам отрывочек новой песни? #music #музыка #рекомендации #никамоисеева #релиз",
       "createdAt": "2026-11-28T11:07:14.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": true,
       "cover": "media/covers/tiktok/7713177255169641748.jpg",
@@ -1993,19 +2029,19 @@
         "username": "nika.moiseeva",
         "name": "Ника",
         "url": "https://www.tiktok.com/@nika.moiseeva",
-        "followers": 362500,
+        "followers": 363500,
         "avatar": "media/avatars/tiktok/6731567571398607878.jpg"
       },
       "current": {
-        "views": 2557,
-        "likes": 280,
-        "comments": 71,
-        "shares": 129,
-        "saves": 22
+        "views": 2628,
+        "likes": 282,
+        "comments": 72,
+        "shares": 133,
+        "saves": 23
       },
       "delta": {
-        "views": 64,
-        "likes": 3,
+        "views": 71,
+        "likes": 2,
         "comments": 1
       },
       "extra": {
@@ -2023,7 +2059,7 @@
       "caption": "#никамоисеева #тренды #трендытиктока #viralvideo #youtube ",
       "createdAt": "2026-11-28T16:12:19.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713255875498102068.jpg",
@@ -2032,19 +2068,19 @@
         "username": "bacardi523",
         "name": "Aleis.Danger",
         "url": "https://www.tiktok.com/@bacardi523",
-        "followers": 36400,
+        "followers": 36600,
         "avatar": "media/avatars/tiktok/7460017444545168390.jpg"
       },
       "current": {
-        "views": 323,
+        "views": 324,
         "likes": 38,
         "comments": 6,
         "shares": 0,
         "saves": 2
       },
       "delta": {
-        "views": 6,
-        "likes": 1,
+        "views": 1,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -2062,7 +2098,7 @@
       "caption": "Мы уже собрали 217 пресейвов моего нового трека на Яндексе! 🥹❤️ А что, если мы замахнёмся ещё на 300? 🙈 Тогда вместе мы сделаем что-то невероятное! Как думаете, справимся? Очень рассчитываю на вашу поддержку! ❤️ #newmusic #никамоисеева #окаянная #авторскаяпесня #снипет @Ника ",
       "createdAt": "2026-12-02T19:49:56.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714796288918736146.jpg",
@@ -2071,20 +2107,20 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 431,
-        "likes": 35,
-        "comments": 2,
+        "views": 434,
+        "likes": 36,
+        "comments": 3,
         "shares": 2,
         "saves": 0
       },
       "delta": {
-        "views": 2,
-        "likes": 0,
-        "comments": -1
+        "views": 3,
+        "likes": 1,
+        "comments": 1
       },
       "extra": {
         "soundId": "7713177296463203080",
@@ -2101,7 +2137,7 @@
       "caption": "@Ника #никамоисеева #ника #авторскаяпесня #хочуврек #окаянная ",
       "createdAt": "2026-11-29T05:14:15.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713457313159318790.jpg",
@@ -2110,7 +2146,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -2121,7 +2157,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 2,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -2140,7 +2176,7 @@
       "caption": "@Ника #ника #никамоисеева #хочуврек #авторскаяпесня #fyp ",
       "createdAt": "2026-12-01T20:09:34.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714430272267210002.jpg",
@@ -2149,7 +2185,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -2160,7 +2196,7 @@
         "saves": 1
       },
       "delta": {
-        "views": 2,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -2179,7 +2215,7 @@
       "caption": "@Ника #ника #никамоисеева #хочуврек #авторскаяпесня #fyp ",
       "createdAt": "2026-12-01T20:08:15.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714429940300516615.jpg",
@@ -2188,7 +2224,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -2200,7 +2236,7 @@
       },
       "delta": {
         "views": 0,
-        "likes": 1,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -2218,7 +2254,7 @@
       "caption": "@Ника #никамоисеева #ника #окаянная #авторскаяпесня #хочуврек ",
       "createdAt": "2026-11-30T04:29:41.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713816958239575302.jpg",
@@ -2227,19 +2263,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 296,
-        "likes": 30,
+        "views": 298,
+        "likes": 31,
         "comments": 4,
         "shares": 1,
         "saves": 1
       },
       "delta": {
-        "views": 1,
-        "likes": 0,
+        "views": 2,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -2257,7 +2293,7 @@
       "caption": "@Ника #стрим #shorts #creatorsearchinsightsview #трендытиктока #хочувреки ",
       "createdAt": "2026-11-29T09:48:49.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713528148792495393.jpg",
@@ -2266,7 +2302,7 @@
         "username": "veronikaklybnika82",
         "name": "VeronikaKlybnika",
         "url": "https://www.tiktok.com/@veronikaklybnika82",
-        "followers": 2939,
+        "followers": 2940,
         "avatar": "media/avatars/tiktok/7629013861371200534.jpg"
       },
       "current": {
@@ -2277,7 +2313,7 @@
         "saves": 1
       },
       "delta": {
-        "views": 1,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -2296,7 +2332,7 @@
       "caption": "@Ника #авторскаяпесня #ника #никамоисеева #хочуврек #fyp ",
       "createdAt": "2026-11-28T12:42:47.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713201839289765172.jpg",
@@ -2305,7 +2341,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -2316,7 +2352,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 1,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -2335,7 +2371,7 @@
       "caption": "@Ника #никамоисеева #ника #авторскаяпесня #хочуврек #окаянная ",
       "createdAt": "2026-11-29T05:12:29.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713456848606678278.jpg",
@@ -2344,7 +2380,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -2355,7 +2391,7 @@
         "saves": 1
       },
       "delta": {
-        "views": 2,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -2374,7 +2410,7 @@
       "caption": "@Ника #никамоисеева #ника #окаянная #авторскаяпесня #хочуврек ",
       "createdAt": "2026-11-30T04:28:46.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713816715385195777.jpg",
@@ -2383,19 +2419,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 251,
-        "likes": 24,
+        "views": 253,
+        "likes": 25,
         "comments": 3,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 1,
-        "likes": 0,
+        "views": 2,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -2413,7 +2449,7 @@
       "caption": "Давайте запустим новый тренд?  Снимайте видео под звук🙏🏻И, да, как вам новая песня? #окаянная #никамоисеева #снипет #top #newmusic @Ника \n\nПресейв:\nhttps://band.link/dcUeW",
       "createdAt": "2026-11-29T11:34:10.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713555289236081927.jpg",
@@ -2422,18 +2458,18 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 389,
+        "views": 390,
         "likes": 21,
         "comments": 3,
         "shares": 16,
         "saves": 2
       },
       "delta": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0
       },
@@ -2452,7 +2488,7 @@
       "caption": "Давайте запустим новый тренд?  Снимайте видео под звук🙏🏻И, да, как вам новая песня? #окаянная #никамоисеева #снипет #песня #newmusic @Ника \n\nПресейв:\nhttps://band.link/dcUeW",
       "createdAt": "2026-11-30T04:41:39.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713820066424442119.jpg",
@@ -2461,18 +2497,18 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 281,
+        "views": 282,
         "likes": 20,
         "comments": 1,
         "shares": 2,
         "saves": 1
       },
       "delta": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0
       },
@@ -2491,7 +2527,7 @@
       "caption": "#беларусь #трендытиктока #никамоисеева #youtube #viralvideo ",
       "createdAt": "2026-11-29T19:16:20.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713674392135453960.jpg",
@@ -2500,20 +2536,20 @@
         "username": "anubis_.mystic",
         "name": "messi",
         "url": "https://www.tiktok.com/@anubis_.mystic",
-        "followers": 2129,
+        "followers": 2130,
         "avatar": "media/avatars/tiktok/7313157681890804741.jpg"
       },
       "current": {
-        "views": 235,
-        "likes": 20,
-        "comments": 2,
+        "views": 236,
+        "likes": 21,
+        "comments": 3,
         "shares": 0,
         "saves": 1
       },
       "delta": {
         "views": 1,
-        "likes": 0,
-        "comments": 0
+        "likes": 1,
+        "comments": 1
       },
       "extra": {
         "soundId": "7713177296463203080",
@@ -2530,7 +2566,7 @@
       "caption": "Мы уже собрали 217 пресейвов моего нового трека на Яндексе! 🥹❤️\n\nА что, если мы замахнёмся ещё на 300? 🙈 Тогда вместе мы сделаем что-то невероятное!\n\nКак думаете, справимся? Очень рассчитываю на вашу поддержку! (ссылочка на пресейв в описании профиля) ❤️ #NewMusic",
       "createdAt": "2026-12-02T16:37:01.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": true,
       "cover": "media/covers/tiktok/7714746589788654868.jpg",
@@ -2539,20 +2575,20 @@
         "username": "nika.moiseeva",
         "name": "Ника",
         "url": "https://www.tiktok.com/@nika.moiseeva",
-        "followers": 362500,
+        "followers": 363500,
         "avatar": "media/avatars/tiktok/6731567571398607878.jpg"
       },
       "current": {
-        "views": 4655,
-        "likes": 505,
+        "views": 4783,
+        "likes": 516,
         "comments": 76,
         "shares": 166,
         "saves": 19
       },
       "delta": {
-        "views": 200,
-        "likes": 20,
-        "comments": 2
+        "views": 128,
+        "likes": 11,
+        "comments": 0
       },
       "extra": {
         "soundId": "7714746621170436872",
@@ -2569,7 +2605,7 @@
       "caption": "#никамоисеева #трендытиктока #рек #viralvideo #youtube ",
       "createdAt": "2026-12-02T18:27:38.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714775079111904564.jpg",
@@ -2578,18 +2614,18 @@
         "username": "bacardi523",
         "name": "Aleis.Danger",
         "url": "https://www.tiktok.com/@bacardi523",
-        "followers": 36400,
+        "followers": 36600,
         "avatar": "media/avatars/tiktok/7460017444545168390.jpg"
       },
       "current": {
-        "views": 476,
+        "views": 479,
         "likes": 68,
         "comments": 14,
         "shares": 1,
         "saves": 3
       },
       "delta": {
-        "views": 10,
+        "views": 3,
         "likes": 0,
         "comments": 0
       },
@@ -2608,7 +2644,7 @@
       "caption": "@Ника #авторскаяпесня #ника #никамоисеева #окаянная #хочуврек ",
       "createdAt": "2026-12-04T06:23:54.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715330743454485778.jpg",
@@ -2617,18 +2653,18 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 365,
+        "views": 367,
         "likes": 49,
         "comments": 4,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 4,
+        "views": 2,
         "likes": 0,
         "comments": 0
       },
@@ -2647,7 +2683,7 @@
       "caption": "@Ника #ника #никамоисеева #окаянная #авторскаяпесня #хочуврек ",
       "createdAt": "2026-12-05T05:27:25.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715687279695514888.jpg",
@@ -2656,19 +2692,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 561,
+        "views": 568,
         "likes": 50,
         "comments": 6,
         "shares": 1,
         "saves": 1
       },
       "delta": {
-        "views": 27,
-        "likes": 4,
+        "views": 7,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -2686,7 +2722,7 @@
       "caption": "@Ника #хочуврек #окаянная #никамоисеева #ника #авторскаяпесня ",
       "createdAt": "2026-12-02T18:38:24.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714777828662856967.jpg",
@@ -2695,19 +2731,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 350,
+        "views": 351,
         "likes": 44,
         "comments": 3,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 5,
-        "likes": 1,
+        "views": 1,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -2725,7 +2761,7 @@
       "caption": "#никамоисеева #трендытиктока #россия #youtube #cover ",
       "createdAt": "2026-12-02T19:01:53.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714783900328807687.jpg",
@@ -2734,20 +2770,20 @@
         "username": "anubis_.mystic",
         "name": "messi",
         "url": "https://www.tiktok.com/@anubis_.mystic",
-        "followers": 2129,
+        "followers": 2130,
         "avatar": "media/avatars/tiktok/7313157681890804741.jpg"
       },
       "current": {
-        "views": 422,
-        "likes": 37,
-        "comments": 1,
+        "views": 426,
+        "likes": 38,
+        "comments": 2,
         "shares": 0,
         "saves": 1
       },
       "delta": {
-        "views": 6,
+        "views": 4,
         "likes": 1,
-        "comments": 0
+        "comments": 1
       },
       "extra": {
         "soundId": "7714746621170436872",
@@ -2764,7 +2800,7 @@
       "caption": "#никамоисеева #youtube #viralvideo #рек #трендытиктока ",
       "createdAt": "2026-12-02T17:31:06.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714760497215638791.jpg",
@@ -2773,19 +2809,19 @@
         "username": "bacardi523",
         "name": "Aleis.Danger",
         "url": "https://www.tiktok.com/@bacardi523",
-        "followers": 36400,
+        "followers": 36600,
         "avatar": "media/avatars/tiktok/7460017444545168390.jpg"
       },
       "current": {
-        "views": 366,
+        "views": 367,
         "likes": 34,
         "comments": 5,
         "shares": 0,
         "saves": 1
       },
       "delta": {
-        "views": 7,
-        "likes": 1,
+        "views": 1,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -2803,7 +2839,7 @@
       "caption": "@Ника #хочуврек #окаянная #никамоисеева #ника #авторскаяпесня ",
       "createdAt": "2026-12-02T18:37:14.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714777517407669511.jpg",
@@ -2812,7 +2848,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -2823,8 +2859,8 @@
         "saves": 0
       },
       "delta": {
-        "views": 1,
-        "likes": 1,
+        "views": 0,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -2842,7 +2878,7 @@
       "caption": "Мы уже собрали 217 пресейвов моего нового трека на Яндексе! 🥹❤️ А что, если мы замахнёмся ещё на 300? 🙈 Тогда вместе мы сделаем что-то невероятное! Как думаете, справимся? Очень рассчитываю на вашу поддержку! ❤️ #newmusic #никамоисеева #авторскаяпесня #снипет #folk\n\n@Ника \n\nПресейв:\nhttps://band.link/dcUeW",
       "createdAt": "2026-12-04T11:44:26.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715413363206999304.jpg",
@@ -2851,18 +2887,18 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 364,
+        "views": 366,
         "likes": 27,
         "comments": 1,
         "shares": 3,
         "saves": 0
       },
       "delta": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0
       },
@@ -2881,7 +2917,7 @@
       "caption": "@Ника #авторскаяпесня #ника #никамоисеева #окаянная #хочуврек ",
       "createdAt": "2026-12-04T06:18:46.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715329408826887431.jpg",
@@ -2890,18 +2926,18 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 354,
+        "views": 355,
         "likes": 25,
         "comments": 0,
         "shares": 1,
         "saves": 3
       },
       "delta": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0
       },
@@ -2920,7 +2956,7 @@
       "caption": "@Ника #авторскаяпесня #окаянная #никамоисеева #ника #хочуврек ",
       "createdAt": "2026-12-05T13:15:13.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715807820364516616.jpg",
@@ -2929,19 +2965,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 310,
+        "views": 311,
         "likes": 30,
         "comments": 2,
         "shares": 1,
         "saves": 1
       },
       "delta": {
-        "views": 9,
-        "likes": 4,
+        "views": 1,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -2959,7 +2995,7 @@
       "caption": "@Ника #хочуврек #окаянная #никамоисеева #ника #авторскаяпесня ",
       "createdAt": "2026-12-02T18:39:36.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714778150407884040.jpg",
@@ -2968,7 +3004,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -2979,8 +3015,8 @@
         "saves": 0
       },
       "delta": {
-        "views": 3,
-        "likes": 2,
+        "views": 0,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -2998,7 +3034,7 @@
       "caption": "Мы уже собрали 217 пресейвов моего нового трека на Яндексе! 🥹❤️ А что, если мы замахнёмся ещё на 300? 🙈 Тогда вместе мы сделаем что-то невероятное! Как думаете, справимся? Очень рассчитываю на вашу поддержку! ❤️ #newmusic #никамоисеева #авторскаяпесня #снипет #folk\n\n@Ника \n\nПресейв:\nhttps://band.link/dcUeW",
       "createdAt": "2026-12-04T07:20:23.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715345310725328135.jpg",
@@ -3007,11 +3043,11 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 352,
+        "views": 355,
         "likes": 22,
         "comments": 0,
         "shares": 2,
@@ -3037,7 +3073,7 @@
       "caption": "Мы уже собрали 217 пресейвов моего нового трека на Яндексе! 🥹❤️ А что, если мы замахнёмся ещё на 300? 🙈 Тогда вместе мы сделаем что-то невероятное! Как думаете, справимся? Очень рассчитываю на вашу поддержку! ❤️ #newmusic #никамоисеева #окаянная #авторскаяпесня #снипет \n@Ника ",
       "createdAt": "2026-12-02T17:26:28.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714759316607110407.jpg",
@@ -3046,18 +3082,18 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 438,
+        "views": 442,
         "likes": 22,
         "comments": 1,
         "shares": 2,
         "saves": 0
       },
       "delta": {
-        "views": 0,
+        "views": 4,
         "likes": 0,
         "comments": 0
       },
@@ -3076,7 +3112,7 @@
       "caption": "Уже 217 пресейвов на новую песню в Яндекс Музыке! 🥹А соберём ещё 300? Очень верю в нас! #NewMusic #никамоисеева #авторскаяпесня #снипет #пресейв #окаянная \nПресейв:\nhttps://band.link/dcUeW\n@Ника ",
       "createdAt": "2026-12-06T06:50:13.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716079696143715592.jpg",
@@ -3085,19 +3121,19 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 432,
-        "likes": 32,
+        "views": 439,
+        "likes": 33,
         "comments": 7,
         "shares": 3,
         "saves": 1
       },
       "delta": {
-        "views": 14,
-        "likes": 0,
+        "views": 7,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -3115,7 +3151,7 @@
       "caption": "@Ника #хочувреки #трендытиктока #creatorsearchinsightsview #shorts #стрим ",
       "createdAt": "2026-12-02T17:27:34.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714759629653167399.jpg",
@@ -3124,19 +3160,19 @@
         "username": "veronikaklybnika82",
         "name": "VeronikaKlybnika",
         "url": "https://www.tiktok.com/@veronikaklybnika82",
-        "followers": 2939,
+        "followers": 2940,
         "avatar": "media/avatars/tiktok/7629013861371200534.jpg"
       },
       "current": {
-        "views": 273,
-        "likes": 22,
+        "views": 277,
+        "likes": 23,
         "comments": 5,
         "shares": 1,
         "saves": 1
       },
       "delta": {
-        "views": 5,
-        "likes": 0,
+        "views": 4,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -3154,7 +3190,7 @@
       "caption": "@Ника #ника #никамоисеева #окаянная #авторскаяпесня #хочуврек ",
       "createdAt": "2026-12-05T05:29:44.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715687873642630418.jpg",
@@ -3163,7 +3199,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -3174,7 +3210,7 @@
         "saves": 1
       },
       "delta": {
-        "views": 3,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -3193,7 +3229,7 @@
       "caption": "@Ника #стрим #shorts #creatorsearchinsightsview #трендытиктока #хочувреки ",
       "createdAt": "2026-12-03T10:37:59.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715025151850532135.jpg",
@@ -3202,19 +3238,19 @@
         "username": "veronikaklybnika82",
         "name": "VeronikaKlybnika",
         "url": "https://www.tiktok.com/@veronikaklybnika82",
-        "followers": 2939,
+        "followers": 2940,
         "avatar": "media/avatars/tiktok/7629013861371200534.jpg"
       },
       "current": {
-        "views": 287,
+        "views": 288,
         "likes": 22,
         "comments": 3,
         "shares": 1,
         "saves": 1
       },
       "delta": {
-        "views": 3,
-        "likes": 1,
+        "views": 1,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -3232,7 +3268,7 @@
       "caption": "Мы уже собрали 217 пресейвов моего нового трека на Яндексе! 🥹❤️ А что, если мы замахнёмся ещё на 300? 🙈 Тогда вместе мы сделаем что-то невероятное! Как думаете, справимся? Очень рассчитываю на вашу поддержку! ❤️ #newmusic #никамоисеева #авторскаяпесня #снипет #folk\n\n@Ника \n\nПресейв:\nhttps://band.link/dcUeW",
       "createdAt": "2026-12-03T07:04:27.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714970129087515922.jpg",
@@ -3241,18 +3277,18 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 366,
+        "views": 369,
         "likes": 20,
         "comments": 1,
         "shares": 2,
         "saves": 0
       },
       "delta": {
-        "views": 0,
+        "views": 3,
         "likes": 0,
         "comments": 0
       },
@@ -3271,7 +3307,7 @@
       "caption": "@Ника #авторскаяпесня #окаянная #никамоисеева #ника #хочуврек ",
       "createdAt": "2026-12-05T13:10:42.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715806671171489042.jpg",
@@ -3280,20 +3316,20 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 322,
-        "likes": 29,
+        "views": 326,
+        "likes": 30,
         "comments": 1,
         "shares": 0,
         "saves": 0
       },
       "delta": {
-        "views": 16,
-        "likes": 7,
-        "comments": 1
+        "views": 4,
+        "likes": 1,
+        "comments": 0
       },
       "extra": {
         "soundId": "7714746621170436872",
@@ -3310,7 +3346,7 @@
       "caption": "@Ника #ника #никамоисеева #окаянная #авторскаяпесня #хочуврек ",
       "createdAt": "2026-12-05T05:24:00.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715686384077491474.jpg",
@@ -3319,18 +3355,18 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 343,
+        "views": 345,
         "likes": 20,
         "comments": 2,
         "shares": 2,
         "saves": 1
       },
       "delta": {
-        "views": 5,
+        "views": 2,
         "likes": 0,
         "comments": 0
       },
@@ -3349,7 +3385,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-12-04T19:09:43.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715528115371412756.jpg",
@@ -3358,19 +3394,19 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
-        "views": 335,
-        "likes": 23,
+        "views": 337,
+        "likes": 24,
         "comments": 0,
         "shares": 1,
         "saves": 1
       },
       "delta": {
-        "views": 43,
-        "likes": 3,
+        "views": 2,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -3388,7 +3424,7 @@
       "caption": "#nikamoiseeva «Окаянная»\nПресейв https://band.link/dcUeW",
       "createdAt": "2026-12-05T08:32:07.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715734862388350226.jpg",
@@ -3397,19 +3433,19 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 374,
+        "views": 376,
         "likes": 20,
         "comments": 0,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 5,
-        "likes": 1,
+        "views": 2,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -3427,7 +3463,7 @@
       "caption": "Уже 217 пресейвов на новую песню в Яндекс Музыке! 🥹А соберём ещё 300? Очень верю в нас! #NewMusic #никамоисеева #авторскаяпесня #снипет #окаянная \nПресейв:\nhttps://band.link/dcUeW\n@Ника ",
       "createdAt": "2026-12-05T20:58:46.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715927258162007304.jpg",
@@ -3436,19 +3472,19 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 413,
-        "likes": 21,
+        "views": 436,
+        "likes": 22,
         "comments": 2,
         "shares": 2,
         "saves": 0
       },
       "delta": {
-        "views": 17,
-        "likes": 3,
+        "views": 23,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -3466,7 +3502,7 @@
       "caption": "@Ника #хочуврек #окаянная #никамоисеева #ника #авторскаяпесня ",
       "createdAt": "2026-12-02T18:41:03.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714778503182437640.jpg",
@@ -3475,19 +3511,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 349,
-        "likes": 18,
+        "views": 350,
+        "likes": 19,
         "comments": 2,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 0,
-        "likes": 0,
+        "views": 1,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -3505,7 +3541,7 @@
       "caption": "@Ника #хочуврек #окаянная #никамоисеева #ника #авторскаяпесня ",
       "createdAt": "2026-12-02T18:36:00.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714777225840692488.jpg",
@@ -3514,19 +3550,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 302,
-        "likes": 17,
+        "views": 303,
+        "likes": 18,
         "comments": 0,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 0,
-        "likes": 0,
+        "views": 1,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -3544,7 +3580,7 @@
       "caption": "@Ника  #ника #никамоисеева #окаянная #авторскаяпесня #хочуврек ",
       "createdAt": "2026-12-05T05:25:10.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715686676357516552.jpg",
@@ -3553,18 +3589,18 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 275,
+        "views": 305,
         "likes": 18,
         "comments": 1,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 17,
+        "views": 30,
         "likes": 0,
         "comments": 0
       },
@@ -3583,7 +3619,7 @@
       "caption": "Мы уже собрали 217 пресейвов моего нового трека на Яндексе! 🥹❤️ А что, если мы замахнёмся ещё на 300? 🙈 Тогда вместе мы сделаем что-то невероятное! Как думаете, справимся? Очень рассчитываю на вашу поддержку! ❤️ #newmusic #никамоисеева #авторскаяпесня #снипет #folk\n\n@Ника \n\nПресейв:\nhttps://band.link/dcUeW",
       "createdAt": "2026-12-03T16:01:53.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715108611789212935.jpg",
@@ -3592,18 +3628,18 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 358,
+        "views": 361,
         "likes": 16,
         "comments": 0,
         "shares": 2,
         "saves": 0
       },
       "delta": {
-        "views": 1,
+        "views": 3,
         "likes": 0,
         "comments": 0
       },
@@ -3622,7 +3658,7 @@
       "caption": "@Ника #ника #никамоисеева #окаянная #авторскаяпесня #хочуврек ",
       "createdAt": "2026-12-05T05:28:22.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715687466807627026.jpg",
@@ -3631,19 +3667,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 330,
-        "likes": 16,
+        "views": 331,
+        "likes": 17,
         "comments": 1,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 43,
-        "likes": 0,
+        "views": 1,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -3661,7 +3697,7 @@
       "caption": "@Ника #ника #никамоисеева #окаянная #авторскаяпесня #хочуврек ",
       "createdAt": "2026-12-05T05:26:02.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715686897552510226.jpg",
@@ -3670,14 +3706,14 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 369,
-        "likes": 18,
+        "views": 372,
+        "likes": 19,
         "comments": 4,
-        "shares": 1,
+        "shares": 4,
         "saves": 0
       },
       "delta": {
@@ -3700,7 +3736,7 @@
       "caption": "@Ника #авторскаяпесня #ника #никамоисеева #окаянная #хочуврек ",
       "createdAt": "2026-12-02T18:34:11.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714776753415146760.jpg",
@@ -3709,19 +3745,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 248,
-        "likes": 15,
+        "views": 252,
+        "likes": 16,
         "comments": 0,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 0,
-        "likes": 0,
+        "views": 4,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -3739,7 +3775,7 @@
       "caption": "@Ника #авторскаяпесня #ника #никамоисеева #окаянная #хочуврек ",
       "createdAt": "2026-12-04T06:21:28.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715330102782856456.jpg",
@@ -3748,18 +3784,18 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 233,
+        "views": 234,
         "likes": 13,
         "comments": 0,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0
       },
@@ -3778,7 +3814,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-12-03T09:15:06.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715003798346927361.jpg",
@@ -3787,7 +3823,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -3817,7 +3853,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-12-02T19:01:44.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714783876333178133.jpg",
@@ -3826,7 +3862,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -3856,7 +3892,7 @@
       "caption": "@Ника #стрим #shorts #creatorsearchinsightsview #трендытиктока #хочувреки ",
       "createdAt": "2026-12-05T14:17:20.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715823855121485089.jpg",
@@ -3865,18 +3901,18 @@
         "username": "veronikaklybnika82",
         "name": "VeronikaKlybnika",
         "url": "https://www.tiktok.com/@veronikaklybnika82",
-        "followers": 2939,
+        "followers": 2940,
         "avatar": "media/avatars/tiktok/7629013861371200534.jpg"
       },
       "current": {
-        "views": 243,
+        "views": 245,
         "likes": 15,
         "comments": 2,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 5,
+        "views": 2,
         "likes": 0,
         "comments": 0
       },
@@ -3895,7 +3931,7 @@
       "caption": "@Ника #авторскаяпесня #окаянная #никамоисеева #ника #хочуврек ",
       "createdAt": "2026-12-05T13:05:58.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715805448082869512.jpg",
@@ -3904,19 +3940,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 292,
-        "likes": 30,
+        "views": 319,
+        "likes": 33,
         "comments": 2,
         "shares": 0,
         "saves": 1
       },
       "delta": {
-        "views": 7,
-        "likes": 5,
+        "views": 27,
+        "likes": 3,
         "comments": 0
       },
       "extra": {
@@ -3934,7 +3970,7 @@
       "caption": "@Ника #окаянная #никамоисеева #новыйрелиз ",
       "createdAt": "2026-12-04T11:15:13.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715405838302678292.jpg",
@@ -3943,18 +3979,18 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
-        "views": 185,
+        "views": 186,
         "likes": 12,
         "comments": 3,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0
       },
@@ -3973,7 +4009,7 @@
       "caption": "#Авторская песня Окаянная@НикаМоисеева",
       "createdAt": "2026-12-02T18:01:58.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714768443685276934.jpg",
@@ -3986,7 +4022,7 @@
         "avatar": "media/avatars/tiktok/7457197207101244421.jpg"
       },
       "current": {
-        "views": 138,
+        "views": 141,
         "likes": 12,
         "comments": 1,
         "shares": 0,
@@ -4012,7 +4048,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-12-02T16:48:53.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714749617354673429.jpg",
@@ -4021,7 +4057,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -4051,7 +4087,7 @@
       "caption": "@Ника #авторскаяпесня #окаянная #никамоисеева #ника #хочуврек ",
       "createdAt": "2026-12-05T13:13:35.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715807412665519367.jpg",
@@ -4060,18 +4096,18 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 296,
-        "likes": 14,
+        "views": 369,
+        "likes": 15,
         "comments": 1,
         "shares": 1,
         "saves": 1
       },
       "delta": {
-        "views": 7,
+        "views": 73,
         "likes": 1,
         "comments": 0
       },
@@ -4090,7 +4126,7 @@
       "caption": "",
       "createdAt": "2026-12-02T20:14:03.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714802510950649108.jpg",
@@ -4103,14 +4139,14 @@
         "avatar": "media/avatars/tiktok/6980356351961465861.jpg"
       },
       "current": {
-        "views": 107,
+        "views": 109,
         "likes": 11,
         "comments": 1,
         "shares": 2,
         "saves": 1
       },
       "delta": {
-        "views": 3,
+        "views": 2,
         "likes": 0,
         "comments": 0
       },
@@ -4129,7 +4165,7 @@
       "caption": "@Ника #авторскаяпесня #ника #никамоисеева #окаянная #хочуврек ",
       "createdAt": "2026-12-04T06:22:47.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715330431121837330.jpg",
@@ -4138,7 +4174,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -4149,8 +4185,8 @@
         "saves": 0
       },
       "delta": {
-        "views": 2,
-        "likes": 2,
+        "views": 0,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -4168,7 +4204,7 @@
       "caption": "@Ника #авторскаяпесня #ника #никамоисеева #окаянная #хочуврек ",
       "createdAt": "2026-12-04T06:17:31.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715329081444748552.jpg",
@@ -4177,19 +4213,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 221,
-        "likes": 10,
+        "views": 223,
+        "likes": 11,
         "comments": 0,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 15,
-        "likes": 0,
+        "views": 2,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -4207,7 +4243,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-12-02T19:00:33.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714783572715916565.jpg",
@@ -4216,18 +4252,18 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
-        "views": 199,
+        "views": 200,
         "likes": 9,
         "comments": 0,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0
       },
@@ -4246,7 +4282,7 @@
       "caption": "@Ника #авторскаяпесня #ника #никамоисеева #хочуврек #fyp ",
       "createdAt": "2026-11-28T12:41:55.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713201558275722548.jpg",
@@ -4255,7 +4291,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -4266,7 +4302,7 @@
         "saves": 2
       },
       "delta": {
-        "views": 2,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -4285,7 +4321,7 @@
       "caption": "@Ника #стрим #shorts #creatorsearchinsightsview #трендытиктока #хочувреки ",
       "createdAt": "2026-11-28T14:24:07.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713228004482141479.jpg",
@@ -4294,18 +4330,18 @@
         "username": "veronikaklybnika82",
         "name": "VeronikaKlybnika",
         "url": "https://www.tiktok.com/@veronikaklybnika82",
-        "followers": 2939,
+        "followers": 2940,
         "avatar": "media/avatars/tiktok/7629013861371200534.jpg"
       },
       "current": {
-        "views": 678,
+        "views": 679,
         "likes": 18,
         "comments": 4,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 2,
+        "views": 1,
         "likes": 0,
         "comments": 0
       },
@@ -4324,7 +4360,7 @@
       "caption": "@Ника #никамоисеева #новыйрелиз #авторскаяпесня ",
       "createdAt": "2026-11-28T14:03:31.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713222675128192277.jpg",
@@ -4333,7 +4369,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -4363,7 +4399,7 @@
       "caption": "Давайте запустим новый тренд?  Снимайте видео под звук🙏🏻И, да, как вам новая песня? #окаянная #никамоисеева #снипет #песня #newmusic @Ника \n\nПресейв:\nhttps://band.link/dcUeW",
       "createdAt": "2026-12-01T06:44:52.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714222847773658375.jpg",
@@ -4372,11 +4408,11 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 392,
+        "views": 393,
         "likes": 17,
         "comments": 0,
         "shares": 2,
@@ -4402,7 +4438,7 @@
       "caption": "#никамоисеева #youtube #viralvideo #трендытиктока #тренды ",
       "createdAt": "2026-11-28T18:11:31.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713286586669993224.jpg",
@@ -4411,18 +4447,18 @@
         "username": "bacardi523",
         "name": "Aleis.Danger",
         "url": "https://www.tiktok.com/@bacardi523",
-        "followers": 36400,
+        "followers": 36600,
         "avatar": "media/avatars/tiktok/7460017444545168390.jpg"
       },
       "current": {
-        "views": 243,
+        "views": 244,
         "likes": 17,
         "comments": 2,
         "shares": 0,
         "saves": 1
       },
       "delta": {
-        "views": 3,
+        "views": 1,
         "likes": 0,
         "comments": 0
       },
@@ -4441,7 +4477,7 @@
       "caption": "Давайте запустим новый тренд?  Снимайте видео под звук🙏🏻И, да, как вам новая песня? #окаянная #никамоисеева #снипет #top #newmusic @Ника \n\nПресейв:\nhttps://band.link/dcUeW",
       "createdAt": "2026-11-28T17:16:36.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713272446329130248.jpg",
@@ -4450,18 +4486,18 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 376,
+        "views": 378,
         "likes": 16,
         "comments": 2,
         "shares": 3,
         "saves": 1
       },
       "delta": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0
       },
@@ -4480,7 +4516,7 @@
       "caption": "@Ника #стрим #shorts #creatorsearchinsightsview #трендытиктока #хочувреки ",
       "createdAt": "2026-12-02T15:02:34.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714722248535313703.jpg",
@@ -4489,19 +4525,19 @@
         "username": "veronikaklybnika82",
         "name": "VeronikaKlybnika",
         "url": "https://www.tiktok.com/@veronikaklybnika82",
-        "followers": 2939,
+        "followers": 2940,
         "avatar": "media/avatars/tiktok/7629013861371200534.jpg"
       },
       "current": {
-        "views": 252,
+        "views": 254,
         "likes": 17,
         "comments": 3,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 3,
-        "likes": 1,
+        "views": 2,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -4519,7 +4555,7 @@
       "caption": "@Ника #никамоисеева #ника #авторскаяпесня #окаянная #хочуврек ",
       "createdAt": "2026-12-02T06:22:21.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714588164081388818.jpg",
@@ -4528,19 +4564,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 298,
-        "likes": 15,
+        "views": 299,
+        "likes": 16,
         "comments": 0,
         "shares": 1,
         "saves": 0
       },
       "delta": {
         "views": 1,
-        "likes": 0,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -4558,7 +4594,7 @@
       "caption": "Давайте запустим новый тренд?  Снимайте видео под звук🙏🏻И, да, как вам новая песня? #окаянная #никамоисеева #снипет #песня #newmusic @Ника \n\nПресейв:\nhttps://band.link/dcUeW",
       "createdAt": "2026-11-30T10:33:50.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713910815107157256.jpg",
@@ -4567,18 +4603,18 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 269,
+        "views": 270,
         "likes": 14,
         "comments": 2,
         "shares": 2,
         "saves": 0
       },
       "delta": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0
       },
@@ -4597,7 +4633,7 @@
       "caption": "Давайте запустим новый тренд?  Снимайте видео под звук🙏🏻И, да, как вам новая песня? #music #музыка #никамоисеева #снипет #newmusic @Ника ",
       "createdAt": "2026-11-28T15:46:55.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713249331783945490.jpg",
@@ -4606,18 +4642,18 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 345,
+        "views": 346,
         "likes": 14,
         "comments": 1,
         "shares": 2,
         "saves": 0
       },
       "delta": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0
       },
@@ -4636,7 +4672,7 @@
       "caption": "@Ника  #никамоисеева #ника #окаянная #авторскаяпесня #хочуврек ",
       "createdAt": "2026-11-30T04:27:48.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713816479472405812.jpg",
@@ -4645,7 +4681,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -4656,7 +4692,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 1,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -4675,7 +4711,7 @@
       "caption": "@Ника #никамоисеева #ника #окаянная #авторскаяпесня #хочуврек ",
       "createdAt": "2026-11-30T04:25:05.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713815768554622260.jpg",
@@ -4684,7 +4720,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -4695,7 +4731,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 1,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -4714,7 +4750,7 @@
       "caption": "@Ника #никамоисеева #новыйрелиз #авторскаяпесня",
       "createdAt": "2026-11-28T14:18:17.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713226501818256692.jpg",
@@ -4723,7 +4759,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -4753,7 +4789,7 @@
       "caption": "@Ника #авторскаяпесня #ника #никамоисеева #хочуврек #fyp ",
       "createdAt": "2026-11-28T12:21:28.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713196327689145652.jpg",
@@ -4762,19 +4798,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 281,
-        "likes": 13,
+        "views": 283,
+        "likes": 14,
         "comments": 2,
         "shares": 1,
         "saves": 1
       },
       "delta": {
-        "views": 1,
-        "likes": 0,
+        "views": 2,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -4792,7 +4828,7 @@
       "caption": "@Ника #хочувреки #трендытиктока #creatorsearchinsightsview #shorts #стрим ",
       "createdAt": "2026-11-29T14:56:58.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713607563606068519.jpg",
@@ -4801,7 +4837,7 @@
         "username": "veronikaklybnika82",
         "name": "VeronikaKlybnika",
         "url": "https://www.tiktok.com/@veronikaklybnika82",
-        "followers": 2939,
+        "followers": 2940,
         "avatar": "media/avatars/tiktok/7629013861371200534.jpg"
       },
       "current": {
@@ -4812,7 +4848,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 1,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -4831,7 +4867,7 @@
       "caption": "@Ника #стрим #shorts #creatorsearchinsightsview #трендытиктока #хочувреки ",
       "createdAt": "2026-12-06T14:53:34.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716204290544504103.jpg",
@@ -4840,19 +4876,19 @@
         "username": "veronikaklybnika82",
         "name": "VeronikaKlybnika",
         "url": "https://www.tiktok.com/@veronikaklybnika82",
-        "followers": 2939,
+        "followers": 2940,
         "avatar": "media/avatars/tiktok/7629013861371200534.jpg"
       },
       "current": {
-        "views": 247,
+        "views": 249,
         "likes": 21,
         "comments": 4,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 79,
-        "likes": 3,
+        "views": 2,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -4870,7 +4906,7 @@
       "caption": "@Ника #авторскаяпесня #ника #никамоисеева #окаянная #хочуврек ",
       "createdAt": "2026-12-04T06:20:09.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715329781851557138.jpg",
@@ -4879,19 +4915,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 350,
-        "likes": 8,
+        "views": 357,
+        "likes": 9,
         "comments": 1,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 104,
-        "likes": 0,
+        "views": 7,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -4909,7 +4945,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-12-02T17:01:44.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714752970491006228.jpg",
@@ -4918,7 +4954,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -4948,7 +4984,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-12-05T21:31:08.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715935642483559700.jpg",
@@ -4957,7 +4993,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -4968,8 +5004,8 @@
         "saves": 1
       },
       "delta": {
-        "views": 58,
-        "likes": 2,
+        "views": 0,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -4987,7 +5023,7 @@
       "caption": "",
       "createdAt": "2026-12-04T09:05:44.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715372470634581268.jpg",
@@ -4996,7 +5032,7 @@
         "username": "jason.statham5594",
         "name": "Jason Statham",
         "url": "https://www.tiktok.com/@jason.statham5594",
-        "followers": 123,
+        "followers": 125,
         "avatar": "media/avatars/tiktok/7637548577111442449.jpg"
       },
       "current": {
@@ -5026,7 +5062,7 @@
       "caption": "@Ника #авторскаяпесня #окаянная #никамоисеева #ника #хочуврек ",
       "createdAt": "2026-12-05T13:04:05.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715804966518033682.jpg",
@@ -5035,7 +5071,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -5046,8 +5082,8 @@
         "saves": 0
       },
       "delta": {
-        "views": 3,
-        "likes": 1,
+        "views": 0,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -5065,7 +5101,7 @@
       "caption": "Уже 217 пресейвов на новую песню в Яндекс Музыке! 🥹А соберём ещё 300? Очень верю в нас! #NewMusic #никамоисеева @Ника  #авторскаяпесня #снипет #пресейв #окаянная #aiart \nПресейв:\nhttps://band.link/dcUeW",
       "createdAt": "2026-12-06T13:25:52.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716181650534714642.jpg",
@@ -5074,19 +5110,19 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 310,
+        "views": 313,
         "likes": 7,
         "comments": 0,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 148,
-        "likes": 2,
+        "views": 3,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -5104,7 +5140,7 @@
       "caption": "@Ника #никамоисеева #ника #авторскаяпесня #хочуврек #окаянная ",
       "createdAt": "2026-11-29T05:08:51.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713455880418741556.jpg",
@@ -5113,7 +5149,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -5124,7 +5160,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 3,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -5143,7 +5179,7 @@
       "caption": "@Ника #авторскаяпесня #ника #никамоисеева #хочуврек #fyp ",
       "createdAt": "2026-11-28T12:21:58.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713196461206342913.jpg",
@@ -5152,11 +5188,11 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 272,
+        "views": 273,
         "likes": 12,
         "comments": 3,
         "shares": 1,
@@ -5182,7 +5218,7 @@
       "caption": "Давайте запустим новый тренд?  Снимайте видео под звук🙏🏻И, да, как вам новая песня? #music #музыка #никамоисеева #снипет #newmusic @Ника ",
       "createdAt": "2026-11-28T11:20:36.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713180711590579463.jpg",
@@ -5191,18 +5227,18 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 394,
+        "views": 396,
         "likes": 12,
         "comments": 4,
         "shares": 3,
         "saves": 1
       },
       "delta": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0
       },
@@ -5221,7 +5257,7 @@
       "caption": "@Ника #никамоисеева #ника #окаянная #авторскаяпесня #хочуврек ",
       "createdAt": "2026-11-30T04:26:04.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713815927904603398.jpg",
@@ -5230,7 +5266,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -5241,7 +5277,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 1,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -5260,7 +5296,7 @@
       "caption": "Давайте запустим новый тренд?  Снимайте видео под звук🙏🏻И, да, как вам новая песня? #окаянная #никамоисеева #снипет #foryou #newmusic @Ника \n\nПресейв:\nhttps://band.link/dcUeW",
       "createdAt": "2026-11-29T15:03:54.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713609324286741778.jpg",
@@ -5269,18 +5305,18 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 301,
+        "views": 302,
         "likes": 11,
         "comments": 2,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0
       },
@@ -5299,7 +5335,7 @@
       "caption": "Давайте запустим новый тренд?  Снимайте видео под звук🙏🏻И, да, как вам новая песня? #окаянная #никамоисеева #снипет #песня #newmusic @Ника \n\nПресейв:\nhttps://band.link/dcUeW",
       "createdAt": "2026-12-02T12:17:23.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714679685581409554.jpg",
@@ -5308,18 +5344,18 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 287,
+        "views": 289,
         "likes": 10,
         "comments": 0,
         "shares": 3,
         "saves": 0
       },
       "delta": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0
       },
@@ -5338,7 +5374,7 @@
       "caption": "@Ника #никамоисеева #ника #авторскаяпесня #окаянная #хочуврек ",
       "createdAt": "2026-12-02T06:22:47.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714588276513885458.jpg",
@@ -5347,7 +5383,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -5358,7 +5394,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 1,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -5377,7 +5413,7 @@
       "caption": "@Ника #никамоисеева #ника #авторскаяпесня #окаянная #хочуврек ",
       "createdAt": "2026-12-02T06:18:52.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714587259541966088.jpg",
@@ -5386,7 +5422,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -5416,7 +5452,7 @@
       "caption": "@Ника #никамоисеева #ника #авторскаяпесня #окаянная #хочуврек ",
       "createdAt": "2026-12-02T06:17:44.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714586979194752263.jpg",
@@ -5425,7 +5461,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -5455,7 +5491,7 @@
       "caption": "Скоро! Ника Моисеева, авторская",
       "createdAt": "2026-11-28T15:35:31.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713246379031825672.jpg",
@@ -5468,14 +5504,14 @@
         "avatar": "media/avatars/tiktok/7538038666539975698.jpg"
       },
       "current": {
-        "views": 122,
+        "views": 123,
         "likes": 10,
         "comments": 1,
         "shares": 0,
         "saves": 0
       },
       "delta": {
-        "views": 7,
+        "views": 1,
         "likes": 0,
         "comments": 0
       },
@@ -5494,7 +5530,7 @@
       "caption": "@Ника #авторскаяпесня #ника #никамоисеева #хочуврек #fyp ",
       "createdAt": "2026-11-28T12:40:57.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713201225172323602.jpg",
@@ -5503,7 +5539,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -5514,7 +5550,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 3,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -5533,7 +5569,7 @@
       "caption": "@Ника  #авторскаяпесня #ника #никамоисеева #хочуврек #fyp ",
       "createdAt": "2026-11-28T12:02:33.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713191440490237190.jpg",
@@ -5542,11 +5578,11 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 209,
+        "views": 210,
         "likes": 10,
         "comments": 2,
         "shares": 1,
@@ -5572,7 +5608,7 @@
       "caption": "@Ника #никамоисеева #ника #авторскаяпесня #окаянная #хочуврек ",
       "createdAt": "2026-12-02T06:19:47.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714587478119714055.jpg",
@@ -5581,7 +5617,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -5611,7 +5647,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-11-29T10:37:47.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713540743058541844.jpg",
@@ -5620,7 +5656,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -5631,7 +5667,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 3,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -5650,7 +5686,7 @@
       "caption": "@Ника #авторскаяпесня #окаянная #никамоисеева #ника #хочуврек ",
       "createdAt": "2026-12-05T13:07:47.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715805892133899527.jpg",
@@ -5659,19 +5695,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 267,
+        "views": 268,
         "likes": 6,
         "comments": 0,
         "shares": 0,
         "saves": 0
       },
       "delta": {
-        "views": 5,
-        "likes": 2,
+        "views": 1,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -5689,7 +5725,7 @@
       "caption": "@Ника #никамоисеева #новыйрелиз #авторскаяпесня ",
       "createdAt": "2026-11-28T14:04:30.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713222936223616277.jpg",
@@ -5698,7 +5734,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -5728,7 +5764,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-12-02T20:44:56.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714810433021988116.jpg",
@@ -5737,7 +5773,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -5767,7 +5803,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-12-02T07:48:45.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714610454789737748.jpg",
@@ -5776,7 +5812,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -5806,7 +5842,7 @@
       "caption": "@Ника #окаянная #никамоисеева #новыйрелиз ",
       "createdAt": "2026-11-29T15:25:04.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713614800713944326.jpg",
@@ -5815,7 +5851,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -5845,7 +5881,7 @@
       "caption": "@Ника #никамоисеева #ника #авторскаяпесня #хочуврек #окаянная ",
       "createdAt": "2026-11-29T05:09:52.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713456193997425972.jpg",
@@ -5854,7 +5890,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -5865,7 +5901,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 2,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -5884,7 +5920,7 @@
       "caption": "@Ника #никамоисеева #ника #авторскаяпесня #хочуврек #окаянная ",
       "createdAt": "2026-11-29T05:06:24.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713455299885059380.jpg",
@@ -5893,7 +5929,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -5904,7 +5940,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 1,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -5923,7 +5959,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-11-28T17:55:58.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713282581306936596.jpg",
@@ -5932,7 +5968,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -5962,7 +5998,7 @@
       "caption": "@Ника #никамоисеева #новыйрелиз ",
       "createdAt": "2026-11-28T12:52:17.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713204340919487764.jpg",
@@ -5971,7 +6007,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -6001,7 +6037,7 @@
       "caption": "@Ника #авторскаяпесня #ника #никамоисеева #хочуврек #fyp ",
       "createdAt": "2026-11-28T12:19:43.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713195832568204545.jpg",
@@ -6010,7 +6046,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -6021,7 +6057,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 1,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -6040,7 +6076,7 @@
       "caption": "@Ника  #авторскаяпесня #ника #никамоисеева #хочуврек #fyp ",
       "createdAt": "2026-11-28T12:00:47.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713191004584561972.jpg",
@@ -6049,11 +6085,11 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 232,
+        "views": 233,
         "likes": 8,
         "comments": 3,
         "shares": 1,
@@ -6079,7 +6115,7 @@
       "caption": "Давайте запустим новый тренд?  Снимайте видео под звук🙏🏻И, да, как вам новая песня? #окаянная #никамоисеева #снипет #песня #newmusic @Ника \n\nПресейв:\nhttps://band.link/dcUeW",
       "createdAt": "2026-12-02T11:08:08.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714661838545308980.jpg",
@@ -6088,18 +6124,18 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 349,
+        "views": 352,
         "likes": 7,
         "comments": 0,
         "shares": 2,
         "saves": 1
       },
       "delta": {
-        "views": 0,
+        "views": 3,
         "likes": 0,
         "comments": 0
       },
@@ -6118,7 +6154,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-12-02T07:47:04.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714610029017484564.jpg",
@@ -6127,7 +6163,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -6157,7 +6193,7 @@
       "caption": "@Ника #ника #никамоисеева #хочуврек #авторскаяпесня #fyp ",
       "createdAt": "2026-12-01T20:07:16.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714429674864037138.jpg",
@@ -6166,7 +6202,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -6196,7 +6232,7 @@
       "caption": "@Ника #никамоисеева #ника #окаянная #авторскаяпесня #хочуврек ",
       "createdAt": "2026-11-30T04:23:53.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713815457916062982.jpg",
@@ -6205,7 +6241,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -6216,7 +6252,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 1,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -6235,7 +6271,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-11-29T19:16:10.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713674335000562965.jpg",
@@ -6244,7 +6280,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -6274,7 +6310,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-11-29T15:20:24.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713613583493385493.jpg",
@@ -6283,7 +6319,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -6313,7 +6349,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-11-29T11:27:36.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713553596914093313.jpg",
@@ -6322,7 +6358,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -6333,7 +6369,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 2,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -6352,7 +6388,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-11-29T10:38:16.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713540892203699477.jpg",
@@ -6361,19 +6397,19 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
-        "views": 194,
-        "likes": 7,
+        "views": 195,
+        "likes": 6,
         "comments": 0,
         "shares": 1,
         "saves": 1
       },
       "delta": {
         "views": 1,
-        "likes": 0,
+        "likes": -1,
         "comments": 0
       },
       "extra": {
@@ -6391,7 +6427,7 @@
       "caption": "@Ника #окаянная #никамоисеева #новыйрелиз ",
       "createdAt": "2026-11-29T10:28:30.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713538361704598790.jpg",
@@ -6400,7 +6436,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -6430,7 +6466,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-11-28T17:59:38.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713283539982159124.jpg",
@@ -6439,7 +6475,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -6469,7 +6505,7 @@
       "caption": "@Ника #никамоисеева #новыйрелиз #авторскаяпесня ",
       "createdAt": "2026-11-28T14:05:14.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713223147322969364.jpg",
@@ -6478,7 +6514,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -6508,7 +6544,7 @@
       "caption": "@Ника #авторскаяпесня #ника #никамоисеева #хочуврек #fyp ",
       "createdAt": "2026-11-28T12:18:07.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713195458872593670.jpg",
@@ -6517,7 +6553,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -6528,7 +6564,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 1,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -6547,7 +6583,7 @@
       "caption": "@Ника #авторскаяпесня #ника #никамоисеева #хочуврек #fyp ",
       "createdAt": "2026-11-28T11:58:38.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713190429650373940.jpg",
@@ -6556,11 +6592,11 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 214,
+        "views": 215,
         "likes": 7,
         "comments": 2,
         "shares": 1,
@@ -6586,7 +6622,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-12-05T20:01:00.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715912405380910357.jpg",
@@ -6595,18 +6631,18 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
-        "views": 238,
+        "views": 239,
         "likes": 10,
         "comments": 0,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0
       },
@@ -6625,7 +6661,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-12-05T07:16:40.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715715439669595412.jpg",
@@ -6634,7 +6670,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -6645,8 +6681,8 @@
         "saves": 0
       },
       "delta": {
-        "views": 1,
-        "likes": 1,
+        "views": 0,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -6664,7 +6700,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-12-02T07:47:45.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714610194239540500.jpg",
@@ -6673,7 +6709,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -6684,9 +6720,9 @@
         "saves": 0
       },
       "delta": {
-        "views": 1,
-        "likes": 1,
-        "comments": 1
+        "views": 0,
+        "likes": 0,
+        "comments": 0
       },
       "extra": {
         "soundId": "7713177296463203080",
@@ -6703,7 +6739,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-12-02T07:46:00.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714609749676838164.jpg",
@@ -6712,7 +6748,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -6742,7 +6778,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-12-01T20:13:38.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714431326358637844.jpg",
@@ -6751,7 +6787,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -6781,7 +6817,7 @@
       "caption": "@Ника #ника #никамоисеева #хочуврек #авторскаяпесня #fyp ",
       "createdAt": "2026-12-01T20:06:15.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714429411306556679.jpg",
@@ -6790,7 +6826,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -6820,7 +6856,7 @@
       "caption": "@Ника #ника #никамоисеева #хочуврек #авторскаяпесня #fyp ",
       "createdAt": "2026-12-01T20:04:12.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714428883344395538.jpg",
@@ -6829,7 +6865,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -6859,7 +6895,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-11-30T09:33:11.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713895194021661972.jpg",
@@ -6868,11 +6904,11 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
-        "views": 93,
+        "views": 94,
         "likes": 7,
         "comments": 0,
         "shares": 1,
@@ -6880,7 +6916,7 @@
       },
       "delta": {
         "views": 1,
-        "likes": 1,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -6898,7 +6934,7 @@
       "caption": "@Ника #никамоисеева #ника #авторскаяпесня #хочуврек #окаянная ",
       "createdAt": "2026-11-29T05:07:53.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713455663669595444.jpg",
@@ -6907,18 +6943,18 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 259,
+        "views": 260,
         "likes": 6,
         "comments": 1,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 2,
+        "views": 1,
         "likes": 0,
         "comments": 0
       },
@@ -6937,7 +6973,7 @@
       "caption": "#nikamoiseeva «Окаянная» \nпресейв https://band.link/dcUeW",
       "createdAt": "2026-12-05T06:29:06.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7715703164695088392.jpg",
@@ -6946,18 +6982,18 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 188,
+        "views": 190,
         "likes": 5,
         "comments": 0,
         "shares": 0,
         "saves": 0
       },
       "delta": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0
       },
@@ -6976,7 +7012,7 @@
       "caption": "@Ника #никамоисеева #ника #авторскаяпесня #окаянная #хочуврек ",
       "createdAt": "2026-12-02T06:20:40.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714587750787222792.jpg",
@@ -6985,7 +7021,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -7015,7 +7051,7 @@
       "caption": "@Ника #ника #никамоисеева #хочуврек #авторскаяпесня #fyp ",
       "createdAt": "2026-12-01T20:05:06.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7714429134767705362.jpg",
@@ -7024,7 +7060,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -7054,7 +7090,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-11-29T10:33:16.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713539577390189825.jpg",
@@ -7063,7 +7099,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -7074,7 +7110,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 1,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -7093,7 +7129,7 @@
       "caption": "@Ника #авторскаяпесня #ника #никамоисеева #хочуврек #fyp ",
       "createdAt": "2026-11-28T12:17:02.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713194995439865094.jpg",
@@ -7102,7 +7138,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -7113,7 +7149,7 @@
         "saves": 0
       },
       "delta": {
-        "views": 1,
+        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -7132,7 +7168,7 @@
       "caption": "@Ника #авторскаяпесня #ника #никамоисеева #хочуврек #fyp ",
       "createdAt": "2026-11-28T11:59:40.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713190685247065350.jpg",
@@ -7141,7 +7177,7 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
@@ -7171,7 +7207,7 @@
       "caption": "#Авторская песня@Ника \nМоисеева",
       "createdAt": "2026-11-28T11:30:37.000Z",
       "firstSeenAt": "2026-12-06",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7713183267792375047.jpg",
@@ -7210,7 +7246,7 @@
       "caption": "@Ника #хочувреки #трендытиктока #creatorsearchinsightsview #shorts #стрим ",
       "createdAt": "2026-12-06T19:40:58.000Z",
       "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716278341904420135.jpg",
@@ -7219,19 +7255,19 @@
         "username": "veronikaklybnika82",
         "name": "VeronikaKlybnika",
         "url": "https://www.tiktok.com/@veronikaklybnika82",
-        "followers": 2939,
+        "followers": 2940,
         "avatar": "media/avatars/tiktok/7629013861371200534.jpg"
       },
       "current": {
-        "views": 238,
-        "likes": 17,
+        "views": 243,
+        "likes": 18,
         "comments": 4,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 101,
-        "likes": 5,
+        "views": 5,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -7249,7 +7285,7 @@
       "caption": "@Ника #хочуврек #ника #никамоисеева #окаянная #авторскаяпесня ",
       "createdAt": "2026-12-06T16:17:31.000Z",
       "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716225878757297415.jpg",
@@ -7258,19 +7294,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 442,
-        "likes": 30,
+        "views": 463,
+        "likes": 32,
         "comments": 1,
         "shares": 0,
-        "saves": 2
+        "saves": 3
       },
       "delta": {
-        "views": 239,
-        "likes": 21,
+        "views": 21,
+        "likes": 2,
         "comments": 0
       },
       "extra": {
@@ -7288,7 +7324,7 @@
       "caption": "@Ника  #хочуврек #ника #никамоисеева #окаянная #авторскаяпесня ",
       "createdAt": "2026-12-06T16:13:20.000Z",
       "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716224819141954824.jpg",
@@ -7297,20 +7333,20 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 303,
-        "likes": 15,
+        "views": 308,
+        "likes": 16,
         "comments": 1,
         "shares": 0,
         "saves": 0
       },
       "delta": {
-        "views": 172,
-        "likes": 6,
-        "comments": 1
+        "views": 5,
+        "likes": 1,
+        "comments": 0
       },
       "extra": {
         "soundId": "7714746621170436872",
@@ -7327,7 +7363,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз #cats ",
       "createdAt": "2026-12-06T16:17:09.000Z",
       "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716225813821066517.jpg",
@@ -7336,7 +7372,7 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
@@ -7347,8 +7383,8 @@
         "saves": 0
       },
       "delta": {
-        "views": 6,
-        "likes": 1,
+        "views": 0,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -7366,7 +7402,7 @@
       "caption": "@Ника  #хочуврек #ника #никамоисеева #окаянная #авторскаяпесня ",
       "createdAt": "2026-12-06T16:18:54.000Z",
       "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716226239513546002.jpg",
@@ -7375,19 +7411,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 298,
-        "likes": 13,
+        "views": 304,
+        "likes": 15,
         "comments": 0,
         "shares": 0,
         "saves": 0
       },
       "delta": {
-        "views": 162,
-        "likes": 7,
+        "views": 6,
+        "likes": 2,
         "comments": 0
       },
       "extra": {
@@ -7405,7 +7441,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-12-06T19:36:16.000Z",
       "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716277110234516757.jpg",
@@ -7414,19 +7450,19 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
-        "views": 313,
-        "likes": 6,
+        "views": 315,
+        "likes": 7,
         "comments": 0,
         "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 165,
-        "likes": 2,
+        "views": 2,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -7444,7 +7480,7 @@
       "caption": "@Ника  #хочуврек #ника #никамоисеева #окаянная #авторскаяпесня ",
       "createdAt": "2026-12-06T16:15:32.000Z",
       "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716225356952390919.jpg",
@@ -7453,19 +7489,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 248,
-        "likes": 13,
+        "views": 251,
+        "likes": 14,
         "comments": 0,
-        "shares": 0,
+        "shares": 1,
         "saves": 0
       },
       "delta": {
-        "views": 134,
-        "likes": 9,
+        "views": 3,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -7483,7 +7519,7 @@
       "caption": "Уже 217 пресейвов на новую песню в Яндекс Музыке! 🥹А соберём ещё 300? Очень верю в нас! #NewMusic #никамоисеева @Ника  #авторскаяпесня #снипет #пресейв #окаянная \nПресейв:\nhttps://band.link/dcUeW",
       "createdAt": "2026-12-07T07:31:58.000Z",
       "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716461508212968711.jpg",
@@ -7492,19 +7528,19 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 111,
+        "views": 113,
         "likes": 7,
         "comments": 0,
         "shares": 2,
         "saves": 0
       },
       "delta": {
-        "views": 94,
-        "likes": 5,
+        "views": 2,
+        "likes": 0,
         "comments": 0
       },
       "extra": {
@@ -7522,7 +7558,7 @@
       "caption": "@Ника #хочуврек #ника #никамоисеева #окаянная #авторскаяпесня ",
       "createdAt": "2026-12-06T16:11:28.000Z",
       "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716224353284689159.jpg",
@@ -7531,19 +7567,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 208,
-        "likes": 13,
+        "views": 217,
+        "likes": 14,
         "comments": 0,
         "shares": 0,
         "saves": 0
       },
       "delta": {
-        "views": 119,
-        "likes": 11,
+        "views": 9,
+        "likes": 1,
         "comments": 0
       },
       "extra": {
@@ -7561,7 +7597,7 @@
       "caption": "@Ника #хочуврек #ника #никамоисеева #окаянная #авторскаяпесня ",
       "createdAt": "2026-12-06T16:06:26.000Z",
       "firstSeenAt": "2026-12-07",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716223028933250322.jpg",
@@ -7570,19 +7606,19 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 245,
-        "likes": 16,
+        "views": 256,
+        "likes": 20,
         "comments": 0,
         "shares": 2,
-        "saves": 0
+        "saves": 1
       },
       "delta": {
-        "views": 149,
-        "likes": 14,
+        "views": 11,
+        "likes": 4,
         "comments": 0
       },
       "extra": {
@@ -7600,7 +7636,7 @@
       "caption": "@Ника #хочувреки #трендытиктока #creatorsearchinsightsview #shorts #стрим ",
       "createdAt": "2026-12-07T10:34:02.000Z",
       "firstSeenAt": "2026-12-08",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716508475026591015.jpg",
@@ -7609,17 +7645,21 @@
         "username": "veronikaklybnika82",
         "name": "VeronikaKlybnika",
         "url": "https://www.tiktok.com/@veronikaklybnika82",
-        "followers": 2939,
+        "followers": 2940,
         "avatar": "media/avatars/tiktok/7629013861371200534.jpg"
       },
       "current": {
-        "views": 214,
-        "likes": 13,
+        "views": 260,
+        "likes": 14,
         "comments": 3,
         "shares": 2,
         "saves": 1
       },
-      "delta": null,
+      "delta": {
+        "views": 46,
+        "likes": 1,
+        "comments": 0
+      },
       "extra": {
         "soundId": "7713177296463203080",
         "durationSec": 21,
@@ -7635,7 +7675,7 @@
       "caption": "Ника Моисеева - Окаянная @Ника #германия🇩🇪 #авторская #schwann ",
       "createdAt": "2026-12-08T07:47:01.000Z",
       "firstSeenAt": "2026-12-08",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716836503850110247.jpg",
@@ -7644,17 +7684,21 @@
         "username": "user2979628846963",
         "name": "Коля",
         "url": "https://www.tiktok.com/@user2979628846963",
-        "followers": 352,
+        "followers": 356,
         "avatar": "media/avatars/tiktok/7589956108933202977.jpg"
       },
       "current": {
-        "views": 219,
-        "likes": 11,
-        "comments": 4,
+        "views": 613,
+        "likes": 14,
+        "comments": 7,
         "shares": 0,
         "saves": 0
       },
-      "delta": null,
+      "delta": {
+        "views": 394,
+        "likes": 3,
+        "comments": 3
+      },
       "extra": {
         "soundId": "7714746621170436872",
         "durationSec": 25,
@@ -7670,7 +7714,7 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз ",
       "createdAt": "2026-12-07T09:37:49.000Z",
       "firstSeenAt": "2026-12-08",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716493976718576948.jpg",
@@ -7679,17 +7723,21 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
-        "views": 232,
-        "likes": 11,
+        "views": 318,
+        "likes": 15,
         "comments": 0,
         "shares": 1,
         "saves": 0
       },
-      "delta": null,
+      "delta": {
+        "views": 86,
+        "likes": 4,
+        "comments": 0
+      },
       "extra": {
         "soundId": "7714746621170436872",
         "durationSec": 25,
@@ -7705,7 +7753,7 @@
       "caption": "Ника Моисеева - Окаянная @Ника #германия🇩🇪 #alamania🇩🇪 #трава #лебедь ",
       "createdAt": "2026-12-08T05:13:33.000Z",
       "firstSeenAt": "2026-12-08",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716796856856022311.jpg",
@@ -7714,17 +7762,21 @@
         "username": "user2979628846963",
         "name": "Коля",
         "url": "https://www.tiktok.com/@user2979628846963",
-        "followers": 352,
+        "followers": 356,
         "avatar": "media/avatars/tiktok/7589956108933202977.jpg"
       },
       "current": {
-        "views": 540,
-        "likes": 9,
-        "comments": 3,
+        "views": 1444,
+        "likes": 16,
+        "comments": 5,
         "shares": 0,
         "saves": 2
       },
-      "delta": null,
+      "delta": {
+        "views": 904,
+        "likes": 7,
+        "comments": 2
+      },
       "extra": {
         "soundId": "7714746621170436872",
         "durationSec": 25,
@@ -7740,7 +7792,7 @@
       "caption": "@Ника #ника #никамоисеева #авторскаяпесня #окаянная #хочуврек ",
       "createdAt": "2026-12-08T09:11:23.000Z",
       "firstSeenAt": "2026-12-08",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716858187407822087.jpg",
@@ -7749,17 +7801,21 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 24,
-        "likes": 6,
+        "views": 117,
+        "likes": 11,
         "comments": 2,
         "shares": 1,
         "saves": 0
       },
-      "delta": null,
+      "delta": {
+        "views": 93,
+        "likes": 5,
+        "comments": 0
+      },
       "extra": {
         "soundId": "7714746621170436872",
         "durationSec": 25,
@@ -7775,7 +7831,7 @@
       "caption": "@Ника #ника #никамоисеева #авторскаяпесня #окаянная #хочуврек ",
       "createdAt": "2026-12-08T09:10:24.000Z",
       "firstSeenAt": "2026-12-08",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716857979370327304.jpg",
@@ -7784,17 +7840,21 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 26,
-        "likes": 4,
-        "comments": 1,
+        "views": 116,
+        "likes": 10,
+        "comments": 2,
         "shares": 1,
         "saves": 0
       },
-      "delta": null,
+      "delta": {
+        "views": 90,
+        "likes": 6,
+        "comments": 1
+      },
       "extra": {
         "soundId": "7714746621170436872",
         "durationSec": 25,
@@ -7810,7 +7870,7 @@
       "caption": "Уже 217 пресейвов на новую песню в Яндекс Музыке! 🥹А соберём ещё 300? Очень верю в нас! #NewMusic @Ника #никамоисеева #авторскаяпесня #снипет #пресейв #окаянная \nПресейв:\nhttps://band.link/dcUeW",
       "createdAt": "2026-12-08T06:51:51.000Z",
       "firstSeenAt": "2026-12-08",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716822256172731655.jpg",
@@ -7819,17 +7879,21 @@
         "username": "msk239_nn",
         "name": "Сергей М",
         "url": "https://www.tiktok.com/@msk239_nn",
-        "followers": 3283,
+        "followers": 3285,
         "avatar": "media/avatars/tiktok/7277558184566653958.jpg"
       },
       "current": {
-        "views": 45,
-        "likes": 4,
-        "comments": 0,
+        "views": 105,
+        "likes": 6,
+        "comments": 1,
         "shares": 2,
         "saves": 0
       },
-      "delta": null,
+      "delta": {
+        "views": 60,
+        "likes": 2,
+        "comments": 1
+      },
       "extra": {
         "soundId": "7714746621170436872",
         "durationSec": 25,
@@ -7845,26 +7909,30 @@
       "caption": "@Ника #никамоисеева #окаянная #новыйрелиз #завтрак ",
       "createdAt": "2026-12-08T10:42:36.000Z",
       "firstSeenAt": "2026-12-08",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
-      "cover": null,
+      "cover": "media/covers/tiktok/7716881738764504372.jpg",
       "author": {
         "id": "7149062444157043717",
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
-        "views": 1,
-        "likes": 2,
-        "comments": 0,
+        "views": 273,
+        "likes": 12,
+        "comments": 1,
         "shares": 1,
         "saves": 0
       },
-      "delta": null,
+      "delta": {
+        "views": 272,
+        "likes": 10,
+        "comments": 1
+      },
       "extra": {
         "soundId": "7714746621170436872",
         "durationSec": 25,
@@ -7880,7 +7948,7 @@
       "caption": "@Ника #ника #никамоисеева #авторскаяпесня #окаянная #хочуврек ",
       "createdAt": "2026-12-08T09:09:18.000Z",
       "firstSeenAt": "2026-12-08",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716857686167522578.jpg",
@@ -7889,17 +7957,21 @@
         "username": "alex_o159",
         "name": "alex_o",
         "url": "https://www.tiktok.com/@alex_o159",
-        "followers": 1589,
+        "followers": 1591,
         "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
       },
       "current": {
-        "views": 21,
-        "likes": 2,
-        "comments": 1,
+        "views": 103,
+        "likes": 8,
+        "comments": 2,
         "shares": 1,
         "saves": 0
       },
-      "delta": null,
+      "delta": {
+        "views": 82,
+        "likes": 6,
+        "comments": 1
+      },
       "extra": {
         "soundId": "7714746621170436872",
         "durationSec": 25,
@@ -7915,7 +7987,7 @@
       "caption": "@Ника #окаянная #никамоисеева #новыйрелиз ",
       "createdAt": "2026-12-08T10:43:15.000Z",
       "firstSeenAt": "2026-12-08",
-      "lastSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-09",
       "status": "active",
       "isOriginalAuthor": false,
       "cover": "media/covers/tiktok/7716881923217329460.jpg",
@@ -7924,20 +7996,164 @@
         "username": "michael79sh",
         "name": "michael 🇮🇱",
         "url": "https://www.tiktok.com/@michael79sh",
-        "followers": 295,
+        "followers": 296,
         "avatar": "media/avatars/tiktok/7149062444157043717.jpg"
       },
       "current": {
-        "views": 0,
-        "likes": 1,
-        "comments": 0,
+        "views": 126,
+        "likes": 8,
+        "comments": 1,
         "shares": 1,
+        "saves": 0
+      },
+      "delta": {
+        "views": 126,
+        "likes": 7,
+        "comments": 1
+      },
+      "extra": {
+        "soundId": "7714746621170436872",
+        "durationSec": 26,
+        "repostCount": 0,
+        "likesHidden": false,
+        "isAd": false
+      }
+    },
+    "tiktok:7716955752216202529": {
+      "id": "7716955752216202529",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@veronikaklybnika82/video/7716955752216202529",
+      "caption": "@Ника #стрим #shorts #creatorsearchinsightsview #трендытиктока #хочувреки ",
+      "createdAt": "2026-12-08T15:29:49.000Z",
+      "firstSeenAt": "2026-12-09",
+      "lastSeenAt": "2026-12-09",
+      "status": "active",
+      "isOriginalAuthor": false,
+      "cover": "media/covers/tiktok/7716955752216202529.jpg",
+      "author": {
+        "id": "7629013861371200534",
+        "username": "veronikaklybnika82",
+        "name": "VeronikaKlybnika",
+        "url": "https://www.tiktok.com/@veronikaklybnika82",
+        "followers": 2940,
+        "avatar": "media/avatars/tiktok/7629013861371200534.jpg"
+      },
+      "current": {
+        "views": 212,
+        "likes": 25,
+        "comments": 6,
+        "shares": 15,
+        "saves": 2
+      },
+      "delta": null,
+      "extra": {
+        "soundId": "7714746621170436872",
+        "durationSec": 13,
+        "repostCount": 0,
+        "likesHidden": false,
+        "isAd": false
+      }
+    },
+    "tiktok:7716921343974870290": {
+      "id": "7716921343974870290",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@alex_o159/video/7716921343974870290",
+      "caption": "@Ника #хочуврек #окаянная #авторскаяпесня #никамоисеева #ника ",
+      "createdAt": "2026-12-08T13:16:10.000Z",
+      "firstSeenAt": "2026-12-09",
+      "lastSeenAt": "2026-12-09",
+      "status": "active",
+      "isOriginalAuthor": false,
+      "cover": "media/covers/tiktok/7716921343974870290.jpg",
+      "author": {
+        "id": "7619587209126003729",
+        "username": "alex_o159",
+        "name": "alex_o",
+        "url": "https://www.tiktok.com/@alex_o159",
+        "followers": 1591,
+        "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
+      },
+      "current": {
+        "views": 77,
+        "likes": 5,
+        "comments": 0,
+        "shares": 0,
         "saves": 0
       },
       "delta": null,
       "extra": {
         "soundId": "7714746621170436872",
-        "durationSec": 26,
+        "durationSec": 25,
+        "repostCount": 0,
+        "likesHidden": false,
+        "isAd": false
+      }
+    },
+    "tiktok:7716920977149529351": {
+      "id": "7716920977149529351",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@alex_o159/video/7716920977149529351",
+      "caption": "@Ника #ника #никамоисеева #авторскаяпесня #окаянная #хочуврек ",
+      "createdAt": "2026-12-08T13:14:48.000Z",
+      "firstSeenAt": "2026-12-09",
+      "lastSeenAt": "2026-12-09",
+      "status": "active",
+      "isOriginalAuthor": false,
+      "cover": "media/covers/tiktok/7716920977149529351.jpg",
+      "author": {
+        "id": "7619587209126003729",
+        "username": "alex_o159",
+        "name": "alex_o",
+        "url": "https://www.tiktok.com/@alex_o159",
+        "followers": 1591,
+        "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
+      },
+      "current": {
+        "views": 71,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      "delta": null,
+      "extra": {
+        "soundId": "7714746621170436872",
+        "durationSec": 25,
+        "repostCount": 0,
+        "likesHidden": false,
+        "isAd": false
+      }
+    },
+    "tiktok:7716920715735239954": {
+      "id": "7716920715735239954",
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@alex_o159/video/7716920715735239954",
+      "caption": "@Ника #хочуврек #окаянная #авторскаяпесня #никамоисеева #ника ",
+      "createdAt": "2026-12-08T13:13:45.000Z",
+      "firstSeenAt": "2026-12-09",
+      "lastSeenAt": "2026-12-09",
+      "status": "active",
+      "isOriginalAuthor": false,
+      "cover": "media/covers/tiktok/7716920715735239954.jpg",
+      "author": {
+        "id": "7619587209126003729",
+        "username": "alex_o159",
+        "name": "alex_o",
+        "url": "https://www.tiktok.com/@alex_o159",
+        "followers": 1591,
+        "avatar": "media/avatars/tiktok/7619587209126003729.jpg"
+      },
+      "current": {
+        "views": 74,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      "delta": null,
+      "extra": {
+        "soundId": "7714746621170436872",
+        "durationSec": 25,
         "repostCount": 0,
         "likesHidden": false,
         "isAd": false

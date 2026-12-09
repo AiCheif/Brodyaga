@@ -48,7 +48,29 @@ $report = Invoke-RestMethod "$base/admin/report?channel=$channel&video=$video&st
 $report.report
 ```
 
-The endpoint returns daily metrics for one video: views, engaged views, watch time, average duration and percentage viewed. Analytics data may arrive with a delay. Keep raw reports private. Any future publishing, automatic collection or cross-channel aggregation requires an explicit data-use review and author consent.
+Without `type`, `GET /admin/report` returns the existing daily metrics and response format. Omit `video` for the whole channel. Dates are inclusive and use YouTube Analytics days in Pacific time (`America/Los_Angeles`). Keep raw reports private. Any future publishing, automatic collection or cross-channel aggregation requires an explicit data-use review and author consent.
+
+| `type` | Analytics data | Scope |
+|---|---|---|
+| `traffic-sources` | Daily views by `insightTrafficSourceType`. `SHORTS` identifies traffic from the Shorts feed. | Channel or one video |
+| `content-types` | Daily views by `creatorContentType`. `shorts` identifies the Shorts format. | Channel or one video |
+| `retention` | `audienceWatchRatio` and `relativeRetentionPerformance` by `elapsedVideoTimeRatio`, aggregated over the requested period. | One video required |
+
+These reports require the same admin authorization and connected channel. Their responses include `type` and the raw YouTube result in `report`. Failures from the Analytics API include its HTTP status and any reported error details. Report definitions are in the [YouTube Analytics channel reports](https://developers.google.com/youtube/analytics/channel_reports) and [dimensions](https://developers.google.com/youtube/analytics/dimensions).
+
+### MSK239 study export
+
+Run from the repository root in PowerShell 7:
+
+```powershell
+.\Tools\analytics-worker\Export-MSK239.ps1 -Plan
+.\Tools\analytics-worker\Export-MSK239.ps1 -BaselineOnly
+.\Tools\analytics-worker\Export-MSK239.ps1
+```
+
+`-Plan` lists the requests offline. `-BaselineOnly` calls the original daily endpoint for the channel and all seven Shorts, including the retry for `gV6lSqaVmTk`. Run the full export after the owner approves deployment of the new report types. The script uses the existing local DPAPI admin key if present and otherwise prompts for it.
+
+The export writes one JSON file per request and a `status.json` index to a new directory under the user's temporary folder outside Git. The index records requested dates, dates with returned rows, and errors per request. `shortsFeedViews` lists the returned `SHORTS` traffic rows. An absent day or source row leaves a gap in coverage. Retention aggregates have no date column, so their available date range is unknown. The export also requests each video's retention for December 7 and December 8 separately to record whether each day returns data. Shorts-feed impressions, the share who chose to view, and restriction notices are collected separately in Studio.
 
 To disconnect, the author can revoke access in Google Account settings. The administrator must also delete the stored token and any retained private reports:
 

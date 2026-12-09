@@ -2,6 +2,19 @@
   "schemaVersion": 1,
   "posts": [
     {
+      "id": "daily-stats-2026-12-09",
+      "type": "statistics",
+      "category": "release",
+      "date": "2026-12-09",
+      "title": "До премьеры «Окаянной» — 2 дня!",
+      "views": 123202,
+      "daysToRelease": 2,
+      "paragraphs": [
+        "🍓 Ремиксы на «Окаянную» уже набрали 123 202 просмотров!",
+        "Спасибо за вашу поддержку! ❤️"
+      ]
+    },
+    {
       "id": "daily-stats-2026-12-08",
       "type": "statistics",
       "category": "release",

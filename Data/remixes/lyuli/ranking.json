@@ -1,27 +1,28 @@
 {
   "schemaVersion": 1,
   "song": "Люли",
-  "updatedAt": "2026-12-08T20:45:20.5585427Z",
+  "updatedAt": "2026-12-09T15:47:19.0520426Z",
   "collectionMode": "discovery",
-  "lastDiscoveryAt": "2026-12-08T20:45:20.5585427Z",
+  "lastDiscoveryAt": "2026-12-09T15:47:19.0520426Z",
   "sourceVideoIds": [],
   "discoveredVideoIds": [
-    "F4xoCt1ze04"
+    "F4xoCt1ze04",
+    "h1DvzlQaSjY"
   ],
   "excludedChannelVideos": [],
   "stats": {
     "inputEntries": 0,
     "sourceUniqueVideos": 0,
-    "previouslyKnownVideos": 1,
+    "previouslyKnownVideos": 2,
     "channelMatches": 0,
-    "uniqueInputVideos": 1,
+    "uniqueInputVideos": 2,
     "unavailableVideos": 0,
     "excludedArtistVideos": 0,
     "excludedChannelVideos": 0,
-    "videoCount": 1,
+    "videoCount": 2,
     "authorCount": 1,
-    "views": 57,
-    "viewsKnownCount": 1
+    "views": 104,
+    "viewsKnownCount": 2
   },
   "unavailableVideoIds": [],
   "authors": [
@@ -30,14 +31,15 @@
       "name": "Максим Авдошин",
       "url": "https://www.youtube.com/channel/UC0MstVtiKbM1bt4BnOG5Hnw",
       "avatar": "https://yt3.ggpht.com/43m7VDRA4VC1qrDuC99KDMiO49ioBWeQHUYm8FFuj4-3QnQem_oICbsNHUvsfyniDPzu1LMt4Q=s88-c-k-c0x00ffffff-no-rj",
-      "videoCount": 1,
-      "views": 57,
-      "viewsKnownCount": 1,
-      "likes": 2,
-      "likesKnownCount": 1,
+      "videoCount": 2,
+      "views": 104,
+      "viewsKnownCount": 2,
+      "likes": 8,
+      "likesKnownCount": 2,
       "bestVideoId": "F4xoCt1ze04",
       "videoIds": [
-        "F4xoCt1ze04"
+        "F4xoCt1ze04",
+        "h1DvzlQaSjY"
       ],
       "rank": 1
     }
@@ -51,10 +53,23 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-05T15:11:10Z",
       "durationSeconds": 25,
-      "observedAt": "2026-12-08T20:45:20.5541697Z",
-      "views": 57,
+      "observedAt": "2026-12-09T15:47:19.0498845Z",
+      "views": 59,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/F4xoCt1ze04/hqdefault.jpg"
+    },
+    {
+      "id": "h1DvzlQaSjY",
+      "url": "https://www.youtube.com/shorts/h1DvzlQaSjY",
+      "title": "#ника моисеева#люли#рек",
+      "channelId": "UC0MstVtiKbM1bt4BnOG5Hnw",
+      "channelTitle": "Максим Авдошин",
+      "publishedAt": "2026-12-09T07:12:31Z",
+      "durationSeconds": 20,
+      "observedAt": "2026-12-09T15:47:19.0498845Z",
+      "views": 45,
+      "likes": 6,
+      "thumbnail": "https://i.ytimg.com/vi/h1DvzlQaSjY/hqdefault.jpg"
     }
   ]
 }

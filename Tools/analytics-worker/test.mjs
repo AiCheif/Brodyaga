@@ -21,10 +21,24 @@ assert.equal(google.searchParams.get('code_challenge_method'),'S256');
 assert.equal((await call(path,{method:'POST',headers:{Origin:origin}})).status,410);
 const callback=`/oauth/callback?state=${google.searchParams.get('state')}&code=fake`;
 assert.equal((await call(callback)).status,400);
+const analyticsQueries = [];
 globalThis.fetch=async (url,options)=>{
   if(String(url).includes('oauth2.googleapis.com'))return Response.json({access_token:'access',refresh_token:'private-refresh-token',scope:google.searchParams.get('scope')});
   if(String(url).includes('/channels'))return Response.json({items:[{id:channel}]});
-  if(String(url).includes('/reports'))return Response.json({rows:[[1,2]]});
+  if(String(url).includes('/reports')) {
+    assert.equal(options.headers.Authorization, 'Bearer access');
+    const query = Object.fromEntries(new URL(url).searchParams);
+    analyticsQueries.push(query);
+    if (query.filters === 'video==badreport01') {
+      return Response.json({
+        error: {status:'INVALID_ARGUMENT', message:'Unsupported query', errors:[{reason:'badRequest'}]},
+      }, {status:400});
+    }
+    if (query.dimensions === 'elapsedVideoTimeRatio' && query.startDate === query.endDate) {
+      return Response.json({columnHeaders:[{name:'elapsedVideoTimeRatio'}]});
+    }
+    return Response.json({rows:[[1,2]]});
+  }
   throw Error('unexpected fetch');
 };
 const cookies={Cookie:start.headers.get('Set-Cookie').split(';')[0]};
@@ -32,10 +46,63 @@ assert.equal((await call(callback,{headers:cookies})).status,200);
 assert.ok(connections.get(channel));
 assert.ok(!connections.get(channel).includes('private-refresh-token'));
 assert.equal((await call(callback,{headers:cookies})).status,400);
-const report=await call(`/admin/report?channel=${channel}&video=abcdefghijk&start=2026-11-01&end=2026-12-07`,{headers:auth});
+const reportStart = '2026-11-18';
+const reportEnd = '2026-12-08';
+const reportPath = `/admin/report?channel=${channel}&start=${reportStart}&end=${reportEnd}`;
+const report=await call(reportPath+'&video=abcdefghijk',{headers:auth});
 assert.equal(report.status,200);
-assert.deepEqual((await report.json()).report.rows,[[1,2]]);
-const channelReport=await call(`/admin/report?channel=${channel}&start=2026-11-01&end=2026-12-07`,{headers:auth});
+assert.equal(report.headers.get('Cache-Control'), 'no-store');
+assert.deepEqual(await report.json(), {
+  channel, video:'abcdefghijk', start:reportStart, end:reportEnd, report:{rows:[[1,2]]},
+});
+assert.deepEqual(analyticsQueries.at(-1), {
+  ids:`channel==${channel}`, startDate:reportStart, endDate:reportEnd, dimensions:'day',
+  metrics:'views,engagedViews,estimatedMinutesWatched,averageViewDuration,averageViewPercentage',
+  sort:'day', filters:'video==abcdefghijk',
+});
+const channelReport=await call(reportPath,{headers:auth});
 assert.equal(channelReport.status,200);
 assert.equal((await channelReport.json()).video,null);
-console.log('OAuth checks passed');
+assert.equal(analyticsQueries.at(-1).filters, undefined);
+
+for (const [type, video, dimensions, metrics] of [
+  ['traffic-sources', null, 'day,insightTrafficSourceType', 'views'],
+  ['traffic-sources', 'gV6lSqaVmTk', 'day,insightTrafficSourceType', 'views'],
+  ['content-types', null, 'day,creatorContentType', 'views'],
+  ['retention', 'gV6lSqaVmTk', 'elapsedVideoTimeRatio', 'audienceWatchRatio,relativeRetentionPerformance'],
+]) {
+  const response = await call(`${reportPath}&type=${type}${video ? `&video=${video}` : ''}`, {headers:auth});
+  assert.equal(response.status, 200);
+  assert.equal(response.headers.get('Cache-Control'), 'no-store');
+  assert.deepEqual(await response.json(), {
+    channel, video, start:reportStart, end:reportEnd, type, report:{rows:[[1,2]]},
+  });
+  assert.deepEqual(analyticsQueries.at(-1), {
+    ids:`channel==${channel}`, startDate:reportStart, endDate:reportEnd, dimensions, metrics, sort:dimensions,
+    ...(video ? {filters:`video==${video}`} : {}),
+  });
+}
+
+const singleDay = await call(`/admin/report?channel=${channel}&start=2026-12-08&end=2026-12-08&type=retention&video=gV6lSqaVmTk`, {headers:auth});
+assert.equal(singleDay.status, 200);
+assert.deepEqual((await singleDay.json()).report, {columnHeaders:[{name:'elapsedVideoTimeRatio'}]});
+assert.equal(analyticsQueries.at(-1).startDate, '2026-12-08');
+assert.equal(analyticsQueries.at(-1).endDate, '2026-12-08');
+
+const legacyFailure = await call(reportPath+'&video=badreport01', {headers:auth});
+assert.equal(legacyFailure.status, 502);
+assert.deepEqual(await legacyFailure.json(), {error:'youtube_report_unavailable', upstreamStatus:400});
+const upstreamFailure = await call(reportPath+'&type=retention&video=badreport01', {headers:auth});
+assert.equal(upstreamFailure.status, 502);
+assert.deepEqual(await upstreamFailure.json(), {
+  error:'youtube_report_unavailable', upstreamStatus:400,
+  upstreamError:{status:'INVALID_ARGUMENT', message:'Unsupported query', reasons:['badRequest']},
+});
+
+const queryCount = analyticsQueries.length;
+assert.equal((await call(reportPath+'&type=traffic-sources')).status, 401);
+for (const invalid of ['type=retention', 'type=toString', 'type=views', 'type=retention&video=abcdefghijk,gV6lSqaVmTk']) {
+  assert.equal((await call(`${reportPath}&${invalid}`, {headers:auth})).status, 400);
+}
+assert.equal(analyticsQueries.length, queryCount);
+console.log('OAuth and Analytics report checks passed');
