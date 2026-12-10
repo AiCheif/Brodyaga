@@ -1,10 +1,32 @@
 {
-  "updatedAt": "2026-12-10T19:47:42.3820657Z",
+  "updatedAt": "2026-12-10T20:48:09.6954082Z",
   "projectId": "lyuli",
   "matchTerms": [
     "Люли"
   ],
   "candidates": [
+    {
+      "id": "oUNGWasVts8",
+      "url": "https://www.youtube.com/shorts/oUNGWasVts8",
+      "title": "#переводпесни #челентано #ностальгик #стрим #музыка #‎⁨@nikamoiseeva⁩  #viralvideo",
+      "channelId": "UCXImmg9vRj-knL5EgeqTPeg",
+      "channelTitle": "Anubis",
+      "publishedAt": "2026-12-09T19:23:49Z",
+      "durationSeconds": 55.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "DIqqGotIcb0",
+      "url": "https://www.youtube.com/shorts/DIqqGotIcb0",
+      "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCqCy2cu2RYvnpVDvVZ46oTQ",
+      "channelTitle": "Вероника Е",
+      "publishedAt": "2026-12-09T13:45:16Z",
+      "durationSeconds": 10.0,
+      "evidence": null,
+      "status": "review"
+    },
     {
       "id": "YncnZsNny9Q",
       "url": "https://www.youtube.com/shorts/YncnZsNny9Q",
@@ -101,28 +123,6 @@
       "channelTitle": "Сергей Савин",
       "publishedAt": "2026-12-09T20:21:58Z",
       "durationSeconds": 56.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "oUNGWasVts8",
-      "url": "https://www.youtube.com/shorts/oUNGWasVts8",
-      "title": "#переводпесни #челентано #ностальгик #стрим #музыка #‎⁨@nikamoiseeva⁩  #viralvideo",
-      "channelId": "UCXImmg9vRj-knL5EgeqTPeg",
-      "channelTitle": "Anubis",
-      "publishedAt": "2026-12-09T19:23:49Z",
-      "durationSeconds": 55.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "DIqqGotIcb0",
-      "url": "https://www.youtube.com/shorts/DIqqGotIcb0",
-      "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
-      "channelId": "UCqCy2cu2RYvnpVDvVZ46oTQ",
-      "channelTitle": "Вероника Е",
-      "publishedAt": "2026-12-09T13:45:16Z",
-      "durationSeconds": 10.0,
       "evidence": null,
       "status": "review"
     }
