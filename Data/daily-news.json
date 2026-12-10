@@ -2,6 +2,43 @@
   "schemaVersion": 1,
   "posts": [
     {
+      "id": "daily-stats-2026-12-10",
+      "type": "statistics",
+      "category": "release",
+      "date": "2026-12-10",
+      "title": "До премьеры «Окаянной» — 1 день!",
+      "views": 128074,
+      "daysToRelease": 1,
+      "paragraphs": [
+        "🍓 Ремиксы на «Окаянную» уже набрали 128 074 просмотров!",
+        "Спасибо за вашу поддержку! ❤️"
+      ]
+    },
+    {
+      "id": "short-TsYn4OTsaMs-1m",
+      "type": "statistics",
+      "category": "shorts-milestone",
+      "date": "2026-12-10",
+      "title": "У Ники уже 17 шортсов-миллионников!",
+      "views": 1000000,
+      "milestones": [
+        {
+          "id": "short-TsYn4OTsaMs-1m",
+          "kind": "video",
+          "videoId": "TsYn4OTsaMs",
+          "videoTitle": "Какой прекрасный текст ❤️ А вы знали, о чём поётся в песне?",
+          "millionaireCount": 17,
+          "threshold": 1000000,
+          "title": "«Какой прекрасный текст ❤️ А вы знали, о чём поётся в песне?» — 1 000 000 просмотров!",
+          "url": "https://www.youtube.com/shorts/TsYn4OTsaMs"
+        }
+      ],
+      "paragraphs": [
+        "🎉 Ролик «Какой прекрасный текст ❤️ А вы знали, о чём поётся в песне?» преодолел отметку в 1 000 000 просмотров!"
+      ],
+      "url": "https://www.youtube.com/shorts/TsYn4OTsaMs"
+    },
+    {
       "id": "daily-stats-2026-12-09",
       "type": "statistics",
       "category": "release",

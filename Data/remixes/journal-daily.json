@@ -2,6 +2,48 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "id": "daily-nika-shorts-2026-12-10",
+      "projectId": "nika-shorts",
+      "date": "2026-12-10",
+      "time": "12:45",
+      "start": "2026-12-09T09:47:46.986Z",
+      "end": "2026-12-10T09:45:07.591Z",
+      "total": 24365,
+      "previousTotal": 24087,
+      "totalChange": 278,
+      "newCount": 2,
+      "videoCount": 32,
+      "eventCount": 0
+    },
+    {
+      "id": "daily-paren-udaloy-2026-12-10",
+      "projectId": "paren-udaloy",
+      "date": "2026-12-10",
+      "time": "12:44",
+      "start": "2026-12-09T09:45:21.730Z",
+      "end": "2026-12-10T09:44:10.170Z",
+      "total": 582550,
+      "previousTotal": 582460,
+      "totalChange": 90,
+      "newCount": 0,
+      "videoCount": 35,
+      "eventCount": 0
+    },
+    {
+      "id": "daily-new-song-2026-12-10",
+      "projectId": "new-song",
+      "date": "2026-12-10",
+      "time": "12:42",
+      "start": "2026-12-09T09:43:01.947Z",
+      "end": "2026-12-10T09:42:45.009Z",
+      "total": 128541,
+      "previousTotal": 123276,
+      "totalChange": 5265,
+      "newCount": 9,
+      "videoCount": 137,
+      "eventCount": 10
+    },
+    {
       "id": "daily-nika-shorts-2026-12-09",
       "projectId": "nika-shorts",
       "date": "2026-12-09",

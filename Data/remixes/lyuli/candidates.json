@@ -1,10 +1,21 @@
 {
-  "updatedAt": "2026-12-10T08:44:58.1352413Z",
+  "updatedAt": "2026-12-10T11:50:41.5260237Z",
   "projectId": "lyuli",
   "matchTerms": [
     "Люли"
   ],
   "candidates": [
+    {
+      "id": "FipdTHjp6cQ",
+      "url": "https://www.youtube.com/shorts/FipdTHjp6cQ",
+      "title": "❄️❄️❄️❄️❄️",
+      "channelId": "UCh4JEUDwGaAPeilfqgAA-NQ",
+      "channelTitle": "julia@21",
+      "publishedAt": "2026-12-10T08:48:23Z",
+      "durationSeconds": 29.0,
+      "evidence": null,
+      "status": "review"
+    },
     {
       "id": "9HCvjLliSaE",
       "url": "https://www.youtube.com/shorts/9HCvjLliSaE",
