@@ -1,10 +1,65 @@
 {
-  "updatedAt": "2026-12-09T18:43:48.7828289Z",
+  "updatedAt": "2026-12-10T08:43:03.8132030Z",
   "projectId": "new-song",
   "matchTerms": [
     "Окаянная"
   ],
   "candidates": [
+    {
+      "id": "9HCvjLliSaE",
+      "url": "https://www.youtube.com/shorts/9HCvjLliSaE",
+      "title": "@nikamoiseeva  «Фантазёр» #никамоисеева #кавер #фантазер #shorts #twitch",
+      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
+      "channelTitle": "MSK239",
+      "publishedAt": "2026-12-10T08:41:45Z",
+      "durationSeconds": 61.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "6w2tK48Utvs",
+      "url": "https://www.youtube.com/shorts/6w2tK48Utvs",
+      "title": "@nikamoiseeva  «Il tempo se ne va» ,перевод, смысл песни ❤️",
+      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
+      "channelTitle": "MSK239",
+      "publishedAt": "2026-12-10T08:37:29Z",
+      "durationSeconds": 55.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "w4O1OUEC8uc",
+      "url": "https://www.youtube.com/shorts/w4O1OUEC8uc",
+      "title": "#ника моисеева#василёк#авторская песня#рек",
+      "channelId": "UC0MstVtiKbM1bt4BnOG5Hnw",
+      "channelTitle": "Максим Авдошин",
+      "publishedAt": "2026-12-10T07:18:37Z",
+      "durationSeconds": 24.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "RZdQ18VN_TM",
+      "url": "https://www.youtube.com/shorts/RZdQ18VN_TM",
+      "title": "Дора - Капли. LIVE Нижний Новгород, 4.12.2026 #дора #концерт #рек #live",
+      "channelId": "UCBDreykTJb20NnfS2ui5ALA",
+      "channelTitle": "Сергей Савин",
+      "publishedAt": "2026-12-09T20:21:58Z",
+      "durationSeconds": 56.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "oUNGWasVts8",
+      "url": "https://www.youtube.com/shorts/oUNGWasVts8",
+      "title": "#переводпесни #челентано #ностальгик #стрим #музыка #‎⁨@nikamoiseeva⁩  #viralvideo",
+      "channelId": "UCXImmg9vRj-knL5EgeqTPeg",
+      "channelTitle": "Anubis",
+      "publishedAt": "2026-12-09T19:23:49Z",
+      "durationSeconds": 55.0,
+      "evidence": null,
+      "status": "review"
+    },
     {
       "id": "DIqqGotIcb0",
       "url": "https://www.youtube.com/shorts/DIqqGotIcb0",
