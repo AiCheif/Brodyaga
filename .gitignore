@@ -3,4 +3,4 @@
 /Private/
 /.remix-update.lock
 .md
-.wrangler/cache
+.wrangler/cache/
