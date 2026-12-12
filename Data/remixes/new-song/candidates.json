@@ -1,54 +1,10 @@
 {
-  "updatedAt": "2026-12-12T16:42:58.8214919Z",
+  "updatedAt": "2026-12-12T18:43:03.1308967Z",
   "projectId": "new-song",
   "matchTerms": [
     "Окаянная"
   ],
   "candidates": [
-    {
-      "id": "7sJsZrpTGHc",
-      "url": "https://www.youtube.com/shorts/7sJsZrpTGHc",
-      "title": "«Il tempo se ne va» ❤️ #shorts #переводнарусский #никамоисеева",
-      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
-      "channelTitle": "MSK239",
-      "publishedAt": "2026-12-11T09:42:14Z",
-      "durationSeconds": 55.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "YncnZsNny9Q",
-      "url": "https://www.youtube.com/shorts/YncnZsNny9Q",
-      "title": "✨✨✨✨✨",
-      "channelId": "UCh4JEUDwGaAPeilfqgAA-NQ",
-      "channelTitle": "julia@21",
-      "publishedAt": "2026-12-10T15:42:36Z",
-      "durationSeconds": 12.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "bvQ9yjFh1Kw",
-      "url": "https://www.youtube.com/shorts/bvQ9yjFh1Kw",
-      "title": "🍓🍓🍓🍓🍓",
-      "channelId": "UCh4JEUDwGaAPeilfqgAA-NQ",
-      "channelTitle": "julia@21",
-      "publishedAt": "2026-12-10T15:21:19Z",
-      "durationSeconds": 7.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "AyEE83gpArs",
-      "url": "https://www.youtube.com/shorts/AyEE83gpArs",
-      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
-      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
-      "channelTitle": "🍓Никуля Егошева🍓",
-      "publishedAt": "2026-12-10T15:06:12Z",
-      "durationSeconds": 41.0,
-      "evidence": null,
-      "status": "review"
-    },
     {
       "id": "GW8ZguCD388",
       "url": "https://www.youtube.com/shorts/GW8ZguCD388",
@@ -105,17 +61,6 @@
       "status": "review"
     },
     {
-      "id": "IWo6CNK9TBk",
-      "url": "https://www.youtube.com/shorts/IWo6CNK9TBk",
-      "title": "Дора - Hot Girls Club. LIVE Нижний Новгород, 4.12.2026 #дора #концерт #live #recommended",
-      "channelId": "UCBDreykTJb20NnfS2ui5ALA",
-      "channelTitle": "Сергей Савин",
-      "publishedAt": "2026-12-11T21:24:22Z",
-      "durationSeconds": 56.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
       "id": "j7louRN3SM0",
       "url": "https://www.youtube.com/shorts/j7louRN3SM0",
       "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
@@ -127,13 +72,46 @@
       "status": "review"
     },
     {
-      "id": "ORmwfbpBgPs",
-      "url": "https://www.youtube.com/shorts/ORmwfbpBgPs",
-      "title": "11 בדצמבר 2026",
-      "channelId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
-      "channelTitle": "michael shtibelman",
-      "publishedAt": "2026-12-11T18:36:57Z",
-      "durationSeconds": 10.0,
+      "id": "7sJsZrpTGHc",
+      "url": "https://www.youtube.com/shorts/7sJsZrpTGHc",
+      "title": "«Il tempo se ne va» ❤️ #shorts #переводнарусский #никамоисеева",
+      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
+      "channelTitle": "MSK239",
+      "publishedAt": "2026-12-11T09:42:14Z",
+      "durationSeconds": 55.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "YncnZsNny9Q",
+      "url": "https://www.youtube.com/shorts/YncnZsNny9Q",
+      "title": "✨✨✨✨✨",
+      "channelId": "UCh4JEUDwGaAPeilfqgAA-NQ",
+      "channelTitle": "julia@21",
+      "publishedAt": "2026-12-10T15:42:36Z",
+      "durationSeconds": 12.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "bvQ9yjFh1Kw",
+      "url": "https://www.youtube.com/shorts/bvQ9yjFh1Kw",
+      "title": "🍓🍓🍓🍓🍓",
+      "channelId": "UCh4JEUDwGaAPeilfqgAA-NQ",
+      "channelTitle": "julia@21",
+      "publishedAt": "2026-12-10T15:21:19Z",
+      "durationSeconds": 7.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "AyEE83gpArs",
+      "url": "https://www.youtube.com/shorts/AyEE83gpArs",
+      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+      "channelTitle": "🍓Никуля Егошева🍓",
+      "publishedAt": "2026-12-10T15:06:12Z",
+      "durationSeconds": 41.0,
       "evidence": null,
       "status": "review"
     },
@@ -200,6 +178,28 @@
       "channelTitle": "Сергей Савин",
       "publishedAt": "2026-12-09T20:21:58Z",
       "durationSeconds": 56.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "IWo6CNK9TBk",
+      "url": "https://www.youtube.com/shorts/IWo6CNK9TBk",
+      "title": "Дора - Hot Girls Club. LIVE Нижний Новгород, 4.12.2026 #дора #концерт #live #recommended",
+      "channelId": "UCBDreykTJb20NnfS2ui5ALA",
+      "channelTitle": "Сергей Савин",
+      "publishedAt": "2026-12-11T21:24:22Z",
+      "durationSeconds": 56.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "ORmwfbpBgPs",
+      "url": "https://www.youtube.com/shorts/ORmwfbpBgPs",
+      "title": "11 בדצמבר 2026",
+      "channelId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+      "channelTitle": "michael shtibelman",
+      "publishedAt": "2026-12-11T18:36:57Z",
+      "durationSeconds": 10.0,
       "evidence": null,
       "status": "review"
     },
