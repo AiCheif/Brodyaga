@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "song": "Люли",
-  "updatedAt": "2026-12-12T11:45:00.7371357Z",
+  "updatedAt": "2026-12-12T16:45:56.8041039Z",
   "collectionMode": "discovery",
-  "lastDiscoveryAt": "2026-12-12T11:45:00.7371357Z",
+  "lastDiscoveryAt": "2026-12-12T16:45:56.8041039Z",
   "sourceVideoIds": [],
   "discoveredVideoIds": [
     "F4xoCt1ze04",
@@ -23,7 +23,7 @@
     "excludedChannelVideos": 0,
     "videoCount": 4,
     "authorCount": 3,
-    "views": 551,
+    "views": 563,
     "viewsKnownCount": 4
   },
   "unavailableVideoIds": [],
@@ -34,7 +34,7 @@
       "url": "https://www.youtube.com/channel/UC0MstVtiKbM1bt4BnOG5Hnw",
       "avatar": "https://yt3.ggpht.com/43m7VDRA4VC1qrDuC99KDMiO49ioBWeQHUYm8FFuj4-3QnQem_oICbsNHUvsfyniDPzu1LMt4Q=s88-c-k-c0x00ffffff-no-rj",
       "videoCount": 2,
-      "views": 451,
+      "views": 456,
       "viewsKnownCount": 2,
       "likes": 14,
       "likesKnownCount": 2,
@@ -51,7 +51,7 @@
       "url": "https://www.youtube.com/channel/UC-LO8VPdb2ZCENweVguDDHA",
       "avatar": "https://yt3.ggpht.com/nrHszFBeGf-FaF_B-vNtva60AHyheYxcX2KsjxHZk09YwkHeQDWBcGYmBmsu5BdXqkQy3ReV5w=s88-c-k-c0x00ffffff-no-rj",
       "videoCount": 1,
-      "views": 84,
+      "views": 90,
       "viewsKnownCount": 1,
       "likes": 9,
       "likesKnownCount": 1,
@@ -67,9 +67,9 @@
       "url": "https://www.youtube.com/channel/UCDBymABVm4XkDakCPIE3RjA",
       "avatar": "https://yt3.ggpht.com/eO2MxcXJSb7C6TXU2I4h7eRCHEEfHqKSBqeIBGQwPAB_fR0jVQY5F3mI8CKx7vzIUDz2Ofrcndg=s88-c-k-c0x00ffffff-no-rj",
       "videoCount": 1,
-      "views": 16,
+      "views": 17,
       "viewsKnownCount": 1,
-      "likes": 4,
+      "likes": 5,
       "likesKnownCount": 1,
       "bestVideoId": "P-0uA3l_37s",
       "videoIds": [
@@ -87,8 +87,8 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-05T15:11:10Z",
       "durationSeconds": 25,
-      "observedAt": "2026-12-12T11:45:00.7300772Z",
-      "views": 95,
+      "observedAt": "2026-12-12T16:45:56.7992283Z",
+      "views": 96,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/F4xoCt1ze04/hqdefault.jpg"
     },
@@ -100,8 +100,8 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-09T07:12:31Z",
       "durationSeconds": 20,
-      "observedAt": "2026-12-12T11:45:00.7300772Z",
-      "views": 356,
+      "observedAt": "2026-12-12T16:45:56.7992283Z",
+      "views": 360,
       "likes": 12,
       "thumbnail": "https://i.ytimg.com/vi/h1DvzlQaSjY/hqdefault.jpg"
     },
@@ -113,8 +113,8 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-11T01:00:10Z",
       "durationSeconds": 56,
-      "observedAt": "2026-12-12T11:45:00.7300772Z",
-      "views": 84,
+      "observedAt": "2026-12-12T16:45:56.7992283Z",
+      "views": 90,
       "likes": 9,
       "thumbnail": "https://i.ytimg.com/vi/Lr9gtj4068Q/hqdefault.jpg"
     },
@@ -126,9 +126,9 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-12T01:00:01Z",
       "durationSeconds": 39,
-      "observedAt": "2026-12-12T11:45:00.7300772Z",
-      "views": 16,
-      "likes": 4,
+      "observedAt": "2026-12-12T16:45:56.7992283Z",
+      "views": 17,
+      "likes": 5,
       "thumbnail": "https://i.ytimg.com/vi/P-0uA3l_37s/hqdefault.jpg"
     }
   ]
