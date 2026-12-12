@@ -708,6 +708,24 @@
         "comments": 74,
         "shares": 133,
         "saves": 24
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 3222,
+        "likes": 302,
+        "comments": 74,
+        "shares": 133,
+        "saves": 25
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 3397,
+        "likes": 305,
+        "comments": 74,
+        "shares": 133,
+        "saves": 25
       }
     ],
     "tiktok:7713255875498102068": [
@@ -751,6 +769,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 329,
+        "likes": 38,
+        "comments": 6,
+        "shares": 0,
+        "saves": 2
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 332,
+        "likes": 38,
+        "comments": 6,
+        "shares": 0,
+        "saves": 2
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 332,
         "likes": 38,
         "comments": 6,
         "shares": 0,
@@ -802,6 +838,24 @@
         "comments": 3,
         "shares": 2,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 437,
+        "likes": 37,
+        "comments": 2,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 440,
+        "likes": 37,
+        "comments": 3,
+        "shares": 2,
+        "saves": 0
       }
     ],
     "tiktok:7713457313159318790": [
@@ -845,6 +899,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 378,
+        "likes": 31,
+        "comments": 6,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 378,
+        "likes": 31,
+        "comments": 6,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 381,
         "likes": 31,
         "comments": 6,
         "shares": 1,
@@ -896,6 +968,24 @@
         "comments": 2,
         "shares": 2,
         "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 367,
+        "likes": 30,
+        "comments": 2,
+        "shares": 2,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 368,
+        "likes": 30,
+        "comments": 2,
+        "shares": 2,
+        "saves": 1
       }
     ],
     "tiktok:7714429940300516615": [
@@ -939,6 +1029,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 404,
+        "likes": 33,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 406,
+        "likes": 33,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 408,
         "likes": 33,
         "comments": 2,
         "shares": 1,
@@ -990,6 +1098,24 @@
         "comments": 4,
         "shares": 1,
         "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 298,
+        "likes": 31,
+        "comments": 4,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 299,
+        "likes": 31,
+        "comments": 4,
+        "shares": 1,
+        "saves": 1
       }
     ],
     "tiktok:7713528148792495393": [
@@ -1033,6 +1159,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 274,
+        "likes": 29,
+        "comments": 4,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 276,
+        "likes": 29,
+        "comments": 4,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 276,
         "likes": 29,
         "comments": 4,
         "shares": 1,
@@ -1084,6 +1228,24 @@
         "comments": 3,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 282,
+        "likes": 29,
+        "comments": 3,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 283,
+        "likes": 29,
+        "comments": 3,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713456848606678278": [
@@ -1127,6 +1289,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 276,
+        "likes": 27,
+        "comments": 4,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 276,
+        "likes": 27,
+        "comments": 4,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 277,
         "likes": 27,
         "comments": 4,
         "shares": 1,
@@ -1178,6 +1358,24 @@
         "comments": 3,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 254,
+        "likes": 25,
+        "comments": 3,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 256,
+        "likes": 25,
+        "comments": 3,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713555289236081927": [
@@ -1225,6 +1423,24 @@
         "comments": 3,
         "shares": 16,
         "saves": 2
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 391,
+        "likes": 21,
+        "comments": 3,
+        "shares": 16,
+        "saves": 2
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 398,
+        "likes": 22,
+        "comments": 3,
+        "shares": 16,
+        "saves": 2
       }
     ],
     "tiktok:7713820066424442119": [
@@ -1268,6 +1484,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 282,
+        "likes": 20,
+        "comments": 1,
+        "shares": 2,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 283,
+        "likes": 20,
+        "comments": 1,
+        "shares": 2,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 284,
         "likes": 20,
         "comments": 1,
         "shares": 2,
@@ -1319,6 +1553,24 @@
         "comments": 3,
         "shares": 0,
         "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 239,
+        "likes": 23,
+        "comments": 3,
+        "shares": 0,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 240,
+        "likes": 23,
+        "comments": 3,
+        "shares": 0,
+        "saves": 1
       }
     ],
     "tiktok:7714746589788654868": [
@@ -1366,6 +1618,24 @@
         "comments": 77,
         "shares": 166,
         "saves": 19
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 5658,
+        "likes": 548,
+        "comments": 78,
+        "shares": 166,
+        "saves": 19
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 5882,
+        "likes": 555,
+        "comments": 78,
+        "shares": 166,
+        "saves": 19
       }
     ],
     "tiktok:7714775079111904564": [
@@ -1409,6 +1679,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 483,
+        "likes": 69,
+        "comments": 14,
+        "shares": 1,
+        "saves": 3
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 486,
+        "likes": 69,
+        "comments": 14,
+        "shares": 1,
+        "saves": 3
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 487,
         "likes": 69,
         "comments": 14,
         "shares": 1,
@@ -1460,6 +1748,24 @@
         "comments": 4,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 370,
+        "likes": 49,
+        "comments": 4,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 372,
+        "likes": 50,
+        "comments": 4,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7715687279695514888": [
@@ -1507,6 +1813,24 @@
         "comments": 6,
         "shares": 1,
         "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 579,
+        "likes": 51,
+        "comments": 6,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 580,
+        "likes": 51,
+        "comments": 6,
+        "shares": 1,
+        "saves": 1
       }
     ],
     "tiktok:7714777828662856967": [
@@ -1549,6 +1873,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 351,
+        "likes": 44,
+        "comments": 3,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 351,
+        "likes": 44,
+        "comments": 3,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 351,
         "likes": 44,
         "comments": 3,
@@ -1601,6 +1943,24 @@
         "comments": 2,
         "shares": 0,
         "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 435,
+        "likes": 38,
+        "comments": 2,
+        "shares": 0,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 436,
+        "likes": 38,
+        "comments": 2,
+        "shares": 0,
+        "saves": 1
       }
     ],
     "tiktok:7714760497215638791": [
@@ -1644,6 +2004,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 370,
+        "likes": 35,
+        "comments": 5,
+        "shares": 0,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 373,
+        "likes": 35,
+        "comments": 5,
+        "shares": 0,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 373,
         "likes": 35,
         "comments": 5,
         "shares": 0,
@@ -1695,6 +2073,24 @@
         "comments": 2,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 361,
+        "likes": 29,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 361,
+        "likes": 29,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7715413363206999304": [
@@ -1742,6 +2138,24 @@
         "comments": 1,
         "shares": 3,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 367,
+        "likes": 27,
+        "comments": 1,
+        "shares": 3,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 369,
+        "likes": 27,
+        "comments": 1,
+        "shares": 3,
+        "saves": 0
       }
     ],
     "tiktok:7715329408826887431": [
@@ -1784,6 +2198,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 355,
+        "likes": 25,
+        "comments": 0,
+        "shares": 1,
+        "saves": 3
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 355,
+        "likes": 25,
+        "comments": 0,
+        "shares": 1,
+        "saves": 3
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 355,
         "likes": 25,
         "comments": 0,
@@ -1836,6 +2268,24 @@
         "comments": 2,
         "shares": 1,
         "saves": 2
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 411,
+        "likes": 32,
+        "comments": 2,
+        "shares": 1,
+        "saves": 2
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 412,
+        "likes": 32,
+        "comments": 2,
+        "shares": 1,
+        "saves": 2
       }
     ],
     "tiktok:7714778150407884040": [
@@ -1878,6 +2328,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 275,
+        "likes": 25,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 275,
+        "likes": 25,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 275,
         "likes": 25,
         "comments": 2,
@@ -1930,6 +2398,24 @@
         "comments": 0,
         "shares": 2,
         "saves": 2
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 356,
+        "likes": 22,
+        "comments": 0,
+        "shares": 2,
+        "saves": 2
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 360,
+        "likes": 23,
+        "comments": 0,
+        "shares": 2,
+        "saves": 2
       }
     ],
     "tiktok:7714759316607110407": [
@@ -1973,6 +2459,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 442,
+        "likes": 22,
+        "comments": 1,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 443,
+        "likes": 22,
+        "comments": 1,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 444,
         "likes": 22,
         "comments": 1,
         "shares": 2,
@@ -2024,6 +2528,24 @@
         "comments": 8,
         "shares": 3,
         "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 446,
+        "likes": 34,
+        "comments": 8,
+        "shares": 3,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 449,
+        "likes": 34,
+        "comments": 8,
+        "shares": 3,
+        "saves": 1
       }
     ],
     "tiktok:7714759629653167399": [
@@ -2067,6 +2589,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 281,
+        "likes": 24,
+        "comments": 5,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 283,
+        "likes": 24,
+        "comments": 5,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 283,
         "likes": 24,
         "comments": 5,
         "shares": 1,
@@ -2118,6 +2658,24 @@
         "comments": 2,
         "shares": 1,
         "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 356,
+        "likes": 26,
+        "comments": 2,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 357,
+        "likes": 26,
+        "comments": 2,
+        "shares": 1,
+        "saves": 1
       }
     ],
     "tiktok:7715025151850532135": [
@@ -2165,6 +2723,24 @@
         "comments": 3,
         "shares": 1,
         "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 291,
+        "likes": 22,
+        "comments": 3,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 294,
+        "likes": 23,
+        "comments": 3,
+        "shares": 1,
+        "saves": 1
       }
     ],
     "tiktok:7714970129087515922": [
@@ -2208,6 +2784,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 369,
+        "likes": 20,
+        "comments": 1,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 372,
+        "likes": 20,
+        "comments": 1,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 374,
         "likes": 20,
         "comments": 1,
         "shares": 2,
@@ -2259,6 +2853,24 @@
         "comments": 1,
         "shares": 0,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 365,
+        "likes": 33,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 367,
+        "likes": 33,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
       }
     ],
     "tiktok:7715686384077491474": [
@@ -2302,6 +2914,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 348,
+        "likes": 21,
+        "comments": 2,
+        "shares": 2,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 349,
+        "likes": 21,
+        "comments": 2,
+        "shares": 2,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 350,
         "likes": 21,
         "comments": 2,
         "shares": 2,
@@ -2353,6 +2983,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 340,
+        "likes": 24,
+        "comments": 0,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 341,
+        "likes": 24,
+        "comments": 0,
+        "shares": 1,
+        "saves": 1
       }
     ],
     "tiktok:7715734862388350226": [
@@ -2396,6 +3044,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 377,
+        "likes": 20,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 379,
+        "likes": 20,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 381,
         "likes": 20,
         "comments": 0,
         "shares": 1,
@@ -2447,6 +3113,24 @@
         "comments": 2,
         "shares": 2,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 442,
+        "likes": 22,
+        "comments": 2,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 445,
+        "likes": 22,
+        "comments": 2,
+        "shares": 2,
+        "saves": 0
       }
     ],
     "tiktok:7714778503182437640": [
@@ -2489,6 +3173,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 350,
+        "likes": 19,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 350,
+        "likes": 19,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 350,
         "likes": 19,
         "comments": 2,
@@ -2541,6 +3243,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 303,
+        "likes": 18,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 303,
+        "likes": 18,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7715686676357516552": [
@@ -2588,6 +3308,24 @@
         "comments": 1,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 397,
+        "likes": 21,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 398,
+        "likes": 21,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7715108611789212935": [
@@ -2631,6 +3369,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 362,
+        "likes": 17,
+        "comments": 0,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 365,
+        "likes": 17,
+        "comments": 0,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 366,
         "likes": 17,
         "comments": 0,
         "shares": 2,
@@ -2682,6 +3438,24 @@
         "comments": 1,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 371,
+        "likes": 19,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 373,
+        "likes": 19,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7715686897552510226": [
@@ -2725,6 +3499,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 375,
+        "likes": 19,
+        "comments": 4,
+        "shares": 4,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 377,
+        "likes": 19,
+        "comments": 4,
+        "shares": 4,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 379,
         "likes": 19,
         "comments": 4,
         "shares": 4,
@@ -2776,6 +3568,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 254,
+        "likes": 17,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 254,
+        "likes": 17,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7715330102782856456": [
@@ -2823,6 +3633,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 236,
+        "likes": 13,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 236,
+        "likes": 13,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7715003798346927361": [
@@ -2865,6 +3693,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 196,
+        "likes": 14,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 196,
+        "likes": 14,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 196,
         "likes": 14,
         "comments": 0,
@@ -2917,6 +3763,24 @@
         "comments": 1,
         "shares": 1,
         "saves": 3
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 311,
+        "likes": 14,
+        "comments": 1,
+        "shares": 1,
+        "saves": 3
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 311,
+        "likes": 14,
+        "comments": 1,
+        "shares": 1,
+        "saves": 3
       }
     ],
     "tiktok:7715823855121485089": [
@@ -2961,6 +3825,24 @@
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 245,
         "likes": 15,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 249,
+        "likes": 16,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 251,
+        "likes": 17,
         "comments": 2,
         "shares": 1,
         "saves": 0
@@ -3011,6 +3893,24 @@
         "comments": 2,
         "shares": 0,
         "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 402,
+        "likes": 34,
+        "comments": 2,
+        "shares": 0,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 404,
+        "likes": 34,
+        "comments": 2,
+        "shares": 0,
+        "saves": 1
       }
     ],
     "tiktok:7715405838302678292": [
@@ -3053,6 +3953,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 190,
+        "likes": 12,
+        "comments": 3,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 190,
+        "likes": 12,
+        "comments": 3,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 190,
         "likes": 12,
         "comments": 3,
@@ -3105,6 +4023,24 @@
         "comments": 1,
         "shares": 0,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 147,
+        "likes": 13,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 151,
+        "likes": 13,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
       }
     ],
     "tiktok:7714749617354673429": [
@@ -3147,6 +4083,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 164,
+        "likes": 12,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 164,
+        "likes": 12,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 164,
         "likes": 12,
         "comments": 0,
@@ -3199,6 +4153,24 @@
         "comments": 1,
         "shares": 1,
         "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 551,
+        "likes": 16,
+        "comments": 1,
+        "shares": 1,
+        "saves": 2
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 553,
+        "likes": 16,
+        "comments": 1,
+        "shares": 1,
+        "saves": 2
       }
     ],
     "tiktok:7714802510950649108": [
@@ -3246,6 +4218,24 @@
         "comments": 1,
         "shares": 2,
         "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 116,
+        "likes": 13,
+        "comments": 1,
+        "shares": 2,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 118,
+        "likes": 13,
+        "comments": 1,
+        "shares": 2,
+        "saves": 1
       }
     ],
     "tiktok:7715330431121837330": [
@@ -3289,6 +4279,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 328,
+        "likes": 12,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 328,
+        "likes": 12,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 329,
         "likes": 12,
         "comments": 0,
         "shares": 1,
@@ -3340,6 +4348,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 282,
+        "likes": 13,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 282,
+        "likes": 13,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7714783572715916565": [
@@ -3382,6 +4408,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 200,
+        "likes": 9,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 200,
+        "likes": 9,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 200,
         "likes": 9,
         "comments": 0,
@@ -3434,6 +4478,24 @@
         "comments": 2,
         "shares": 1,
         "saves": 2
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 269,
+        "likes": 19,
+        "comments": 2,
+        "shares": 1,
+        "saves": 2
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 270,
+        "likes": 19,
+        "comments": 2,
+        "shares": 1,
+        "saves": 2
       }
     ],
     "tiktok:7713228004482141479": [
@@ -3481,6 +4543,24 @@
         "comments": 4,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 681,
+        "likes": 18,
+        "comments": 4,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 683,
+        "likes": 19,
+        "comments": 4,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713222675128192277": [
@@ -3523,6 +4603,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 195,
+        "likes": 18,
+        "comments": 2,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 195,
+        "likes": 18,
+        "comments": 2,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 195,
         "likes": 18,
         "comments": 2,
@@ -3575,6 +4673,24 @@
         "comments": 0,
         "shares": 2,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 394,
+        "likes": 17,
+        "comments": 0,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 395,
+        "likes": 17,
+        "comments": 0,
+        "shares": 2,
+        "saves": 0
       }
     ],
     "tiktok:7713286586669993224": [
@@ -3617,6 +4733,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 249,
+        "likes": 17,
+        "comments": 2,
+        "shares": 0,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 249,
+        "likes": 17,
+        "comments": 2,
+        "shares": 0,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 249,
         "likes": 17,
         "comments": 2,
@@ -3669,6 +4803,24 @@
         "comments": 2,
         "shares": 3,
         "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 379,
+        "likes": 16,
+        "comments": 2,
+        "shares": 3,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 380,
+        "likes": 16,
+        "comments": 2,
+        "shares": 3,
+        "saves": 1
       }
     ],
     "tiktok:7714722248535313703": [
@@ -3712,6 +4864,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 256,
+        "likes": 17,
+        "comments": 3,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 260,
+        "likes": 17,
+        "comments": 3,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 262,
         "likes": 17,
         "comments": 3,
         "shares": 1,
@@ -3763,6 +4933,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 299,
+        "likes": 16,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 300,
+        "likes": 16,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713910815107157256": [
@@ -3806,6 +4994,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 270,
+        "likes": 14,
+        "comments": 2,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 272,
+        "likes": 14,
+        "comments": 2,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 273,
         "likes": 14,
         "comments": 2,
         "shares": 2,
@@ -3857,6 +5063,24 @@
         "comments": 1,
         "shares": 2,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 347,
+        "likes": 14,
+        "comments": 1,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 349,
+        "likes": 14,
+        "comments": 1,
+        "shares": 2,
+        "saves": 0
       }
     ],
     "tiktok:7713816479472405812": [
@@ -3900,6 +5124,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 407,
+        "likes": 13,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 407,
+        "likes": 13,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 408,
         "likes": 13,
         "comments": 0,
         "shares": 1,
@@ -3951,6 +5193,24 @@
         "comments": 3,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 181,
+        "likes": 14,
+        "comments": 3,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 182,
+        "likes": 14,
+        "comments": 3,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713226501818256692": [
@@ -3993,6 +5253,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 259,
+        "likes": 13,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 259,
+        "likes": 13,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 259,
         "likes": 13,
         "comments": 0,
@@ -4045,6 +5323,24 @@
         "comments": 2,
         "shares": 1,
         "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 284,
+        "likes": 14,
+        "comments": 2,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 284,
+        "likes": 14,
+        "comments": 2,
+        "shares": 1,
+        "saves": 1
       }
     ],
     "tiktok:7713607563606068519": [
@@ -4088,6 +5384,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 203,
+        "likes": 12,
+        "comments": 3,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 207,
+        "likes": 12,
+        "comments": 3,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 207,
         "likes": 12,
         "comments": 3,
         "shares": 1,
@@ -4139,6 +5453,24 @@
         "comments": 4,
         "shares": 2,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 256,
+        "likes": 23,
+        "comments": 4,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 260,
+        "likes": 25,
+        "comments": 4,
+        "shares": 2,
+        "saves": 0
       }
     ],
     "tiktok:7715329781851557138": [
@@ -4181,6 +5513,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 357,
+        "likes": 9,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 357,
+        "likes": 9,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 357,
         "likes": 9,
         "comments": 1,
@@ -4233,6 +5583,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 21,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 21,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7715935642483559700": [
@@ -4276,6 +5644,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 313,
+        "likes": 11,
+        "comments": 0,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 313,
+        "likes": 11,
+        "comments": 0,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 314,
         "likes": 11,
         "comments": 0,
         "shares": 1,
@@ -4327,6 +5713,24 @@
         "comments": 1,
         "shares": 0,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 81,
+        "likes": 6,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 82,
+        "likes": 6,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
       }
     ],
     "tiktok:7715804966518033682": [
@@ -4370,6 +5774,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 274,
+        "likes": 7,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 279,
+        "likes": 7,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 281,
         "likes": 7,
         "comments": 1,
         "shares": 0,
@@ -4421,6 +5843,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 319,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 322,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713455880418741556": [
@@ -4468,6 +5908,24 @@
         "comments": 2,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 366,
+        "likes": 13,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 367,
+        "likes": 13,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713196461206342913": [
@@ -4510,6 +5968,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 273,
+        "likes": 12,
+        "comments": 3,
+        "shares": 1,
+        "saves": 2
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 273,
+        "likes": 12,
+        "comments": 3,
+        "shares": 1,
+        "saves": 2
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 273,
         "likes": 12,
         "comments": 3,
@@ -4562,6 +6038,24 @@
         "comments": 4,
         "shares": 3,
         "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 397,
+        "likes": 12,
+        "comments": 4,
+        "shares": 3,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 399,
+        "likes": 12,
+        "comments": 4,
+        "shares": 3,
+        "saves": 1
       }
     ],
     "tiktok:7713815927904603398": [
@@ -4605,6 +6099,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 201,
+        "likes": 12,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 201,
+        "likes": 12,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 202,
         "likes": 12,
         "comments": 0,
         "shares": 1,
@@ -4656,6 +6168,24 @@
         "comments": 2,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 303,
+        "likes": 11,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 305,
+        "likes": 11,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7714679685581409554": [
@@ -4703,6 +6233,24 @@
         "comments": 0,
         "shares": 3,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 290,
+        "likes": 10,
+        "comments": 0,
+        "shares": 3,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 291,
+        "likes": 10,
+        "comments": 0,
+        "shares": 3,
+        "saves": 0
       }
     ],
     "tiktok:7714588276513885458": [
@@ -4745,6 +6293,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 274,
+        "likes": 10,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 274,
+        "likes": 10,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 274,
         "likes": 10,
         "comments": 1,
@@ -4797,6 +6363,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 277,
+        "likes": 10,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 278,
+        "likes": 10,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7714586979194752263": [
@@ -4840,6 +6424,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 234,
+        "likes": 10,
+        "comments": 0,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 235,
+        "likes": 10,
+        "comments": 0,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 235,
         "likes": 10,
         "comments": 0,
         "shares": 2,
@@ -4891,6 +6493,24 @@
         "comments": 1,
         "shares": 0,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 125,
+        "likes": 10,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 130,
+        "likes": 11,
+        "comments": 2,
+        "shares": 0,
+        "saves": 0
       }
     ],
     "tiktok:7713201225172323602": [
@@ -4935,6 +6555,24 @@
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 256,
         "likes": 11,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 257,
+        "likes": 12,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 258,
+        "likes": 12,
         "comments": 1,
         "shares": 1,
         "saves": 0
@@ -4985,6 +6623,24 @@
         "comments": 2,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 211,
+        "likes": 10,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 213,
+        "likes": 11,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7714587478119714055": [
@@ -5028,6 +6684,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 248,
+        "likes": 9,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 248,
+        "likes": 9,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 249,
         "likes": 9,
         "comments": 0,
         "shares": 1,
@@ -5079,6 +6753,24 @@
         "comments": 1,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 189,
+        "likes": 9,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 190,
+        "likes": 9,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7715805892133899527": [
@@ -5122,6 +6814,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 271,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 274,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 276,
         "likes": 6,
         "comments": 0,
         "shares": 0,
@@ -5173,6 +6883,24 @@
         "comments": 1,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 164,
+        "likes": 9,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 165,
+        "likes": 9,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7714810433021988116": [
@@ -5215,6 +6943,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 171,
+        "likes": 9,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 171,
+        "likes": 9,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 171,
         "likes": 9,
         "comments": 1,
@@ -5267,6 +7013,24 @@
         "comments": 1,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 242,
+        "likes": 8,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 242,
+        "likes": 8,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713614800713944326": [
@@ -5310,6 +7074,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 215,
+        "likes": 9,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 215,
+        "likes": 9,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 217,
         "likes": 9,
         "comments": 1,
         "shares": 1,
@@ -5361,6 +7143,24 @@
         "comments": 1,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 215,
+        "likes": 8,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 215,
+        "likes": 8,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713455299885059380": [
@@ -5408,6 +7208,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 218,
+        "likes": 8,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 220,
+        "likes": 8,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713282581306936596": [
@@ -5450,6 +7268,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 187,
+        "likes": 8,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 187,
+        "likes": 8,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 187,
         "likes": 8,
         "comments": 0,
@@ -5502,6 +7338,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 181,
+        "likes": 8,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 182,
+        "likes": 8,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713195832568204545": [
@@ -5544,6 +7398,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 204,
+        "likes": 8,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 204,
+        "likes": 8,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 204,
         "likes": 8,
         "comments": 1,
@@ -5596,6 +7468,24 @@
         "comments": 3,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 235,
+        "likes": 9,
+        "comments": 3,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 237,
+        "likes": 9,
+        "comments": 3,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7714661838545308980": [
@@ -5639,6 +7529,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 353,
+        "likes": 7,
+        "comments": 0,
+        "shares": 2,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 354,
+        "likes": 7,
+        "comments": 0,
+        "shares": 2,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 354,
         "likes": 7,
         "comments": 0,
         "shares": 2,
@@ -5690,6 +7598,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 273,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 273,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7714429674864037138": [
@@ -5733,6 +7659,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 224,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 224,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 225,
         "likes": 7,
         "comments": 0,
         "shares": 1,
@@ -5784,6 +7728,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 218,
+        "likes": 8,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 219,
+        "likes": 8,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713674335000562965": [
@@ -5826,6 +7788,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 16,
+        "likes": 7,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 16,
+        "likes": 7,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 16,
         "likes": 7,
         "comments": 1,
@@ -5878,6 +7858,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 201,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 201,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713553596914093313": [
@@ -5925,6 +7923,24 @@
         "comments": 1,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 228,
+        "likes": 7,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 229,
+        "likes": 7,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713540892203699477": [
@@ -5967,6 +7983,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 195,
+        "likes": 6,
+        "comments": 0,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 195,
+        "likes": 6,
+        "comments": 0,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 195,
         "likes": 6,
         "comments": 0,
@@ -6019,6 +8053,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 199,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 199,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713283539982159124": [
@@ -6061,6 +8113,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 199,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 199,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 199,
         "likes": 7,
         "comments": 0,
@@ -6113,6 +8183,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 244,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 245,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713195458872593670": [
@@ -6156,6 +8244,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 219,
+        "likes": 7,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 220,
+        "likes": 7,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 220,
         "likes": 7,
         "comments": 2,
         "shares": 1,
@@ -6207,6 +8313,24 @@
         "comments": 2,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 216,
+        "likes": 7,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 219,
+        "likes": 7,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7715912405380910357": [
@@ -6249,6 +8373,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 240,
+        "likes": 10,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 240,
+        "likes": 10,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 240,
         "likes": 10,
         "comments": 0,
@@ -6301,6 +8443,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 285,
+        "likes": 9,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 285,
+        "likes": 9,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7714610194239540500": [
@@ -6344,6 +8504,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 153,
+        "likes": 7,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 154,
+        "likes": 7,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 154,
         "likes": 7,
         "comments": 2,
         "shares": 1,
@@ -6395,6 +8573,24 @@
         "comments": 1,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 187,
+        "likes": 6,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 188,
+        "likes": 6,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7714431326358637844": [
@@ -6437,6 +8633,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 255,
+        "likes": 6,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 255,
+        "likes": 6,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 255,
         "likes": 6,
         "comments": 0,
@@ -6489,6 +8703,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 267,
+        "likes": 6,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 268,
+        "likes": 6,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7714428883344395538": [
@@ -6536,6 +8768,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 270,
+        "likes": 6,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 271,
+        "likes": 6,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713895194021661972": [
@@ -6578,6 +8828,24 @@
       {
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
+        "views": 94,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 94,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
         "views": 94,
         "likes": 7,
         "comments": 0,
@@ -6630,6 +8898,24 @@
         "comments": 1,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 261,
+        "likes": 6,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 261,
+        "likes": 6,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7715703164695088392": [
@@ -6673,6 +8959,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 190,
+        "likes": 5,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 191,
+        "likes": 5,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 193,
         "likes": 5,
         "comments": 0,
         "shares": 0,
@@ -6724,6 +9028,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 204,
+        "likes": 5,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 205,
+        "likes": 5,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7714429134767705362": [
@@ -6767,6 +9089,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 228,
+        "likes": 5,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 228,
+        "likes": 5,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 229,
         "likes": 5,
         "comments": 0,
         "shares": 1,
@@ -6818,6 +9158,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 222,
+        "likes": 5,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 223,
+        "likes": 5,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713194995439865094": [
@@ -6861,6 +9219,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 213,
+        "likes": 5,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 213,
+        "likes": 5,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 214,
         "likes": 5,
         "comments": 2,
         "shares": 1,
@@ -6912,6 +9288,24 @@
         "comments": 1,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 277,
+        "likes": 5,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 279,
+        "likes": 5,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7713183267792375047": [
@@ -6959,6 +9353,24 @@
         "comments": 2,
         "shares": 0,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 81,
+        "likes": 5,
+        "comments": 2,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 82,
+        "likes": 5,
+        "comments": 2,
+        "shares": 0,
+        "saves": 0
       }
     ],
     "tiktok:7716278341904420135": [
@@ -6994,6 +9406,24 @@
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 245,
         "likes": 18,
+        "comments": 4,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 247,
+        "likes": 18,
+        "comments": 4,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 249,
+        "likes": 19,
         "comments": 4,
         "shares": 1,
         "saves": 0
@@ -7035,6 +9465,24 @@
         "comments": 1,
         "shares": 0,
         "saves": 3
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 482,
+        "likes": 34,
+        "comments": 2,
+        "shares": 0,
+        "saves": 4
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 488,
+        "likes": 34,
+        "comments": 2,
+        "shares": 0,
+        "saves": 4
       }
     ],
     "tiktok:7716224819141954824": [
@@ -7069,6 +9517,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 313,
+        "likes": 16,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 317,
+        "likes": 16,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 318,
         "likes": 16,
         "comments": 1,
         "shares": 0,
@@ -7111,6 +9577,24 @@
         "comments": 1,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 108,
+        "likes": 8,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 112,
+        "likes": 9,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7716226239513546002": [
@@ -7149,6 +9633,24 @@
         "comments": 0,
         "shares": 0,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 315,
+        "likes": 16,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 316,
+        "likes": 16,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
       }
     ],
     "tiktok:7716277110234516757": [
@@ -7183,6 +9685,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 315,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 315,
+        "likes": 7,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 318,
         "likes": 7,
         "comments": 0,
         "shares": 1,
@@ -7225,6 +9745,24 @@
         "comments": 1,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 340,
+        "likes": 15,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 342,
+        "likes": 15,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7716461508212968711": [
@@ -7259,6 +9797,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 117,
+        "likes": 7,
+        "comments": 0,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 120,
+        "likes": 7,
+        "comments": 0,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 123,
         "likes": 7,
         "comments": 0,
         "shares": 2,
@@ -7301,6 +9857,24 @@
         "comments": 0,
         "shares": 0,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 272,
+        "likes": 14,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 292,
+        "likes": 14,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
       }
     ],
     "tiktok:7716223028933250322": [
@@ -7339,6 +9913,24 @@
         "comments": 0,
         "shares": 2,
         "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 336,
+        "likes": 24,
+        "comments": 0,
+        "shares": 2,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 339,
+        "likes": 25,
+        "comments": 0,
+        "shares": 2,
+        "saves": 1
       }
     ],
     "tiktok:7716508475026591015": [
@@ -7368,6 +9960,24 @@
         "comments": 3,
         "shares": 2,
         "saves": 1
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 267,
+        "likes": 14,
+        "comments": 3,
+        "shares": 2,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 268,
+        "likes": 15,
+        "comments": 3,
+        "shares": 2,
+        "saves": 1
       }
     ],
     "tiktok:7716836503850110247": [
@@ -7393,6 +10003,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 620,
+        "likes": 18,
+        "comments": 8,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 621,
+        "likes": 18,
+        "comments": 8,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 621,
         "likes": 18,
         "comments": 8,
         "shares": 0,
@@ -7426,6 +10054,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 333,
+        "likes": 16,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 335,
+        "likes": 17,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7716796856856022311": [
@@ -7455,6 +10101,24 @@
         "comments": 5,
         "shares": 0,
         "saves": 2
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 1452,
+        "likes": 18,
+        "comments": 5,
+        "shares": 0,
+        "saves": 2
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 1457,
+        "likes": 20,
+        "comments": 6,
+        "shares": 0,
+        "saves": 2
       }
     ],
     "tiktok:7716858187407822087": [
@@ -7480,6 +10144,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 156,
+        "likes": 11,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 166,
+        "likes": 11,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 169,
         "likes": 11,
         "comments": 2,
         "shares": 1,
@@ -7513,6 +10195,24 @@
         "comments": 2,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 151,
+        "likes": 12,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 160,
+        "likes": 12,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7716822256172731655": [
@@ -7538,6 +10238,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 111,
+        "likes": 6,
+        "comments": 1,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 116,
+        "likes": 6,
+        "comments": 1,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 122,
         "likes": 6,
         "comments": 1,
         "shares": 2,
@@ -7571,6 +10289,24 @@
         "comments": 1,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 280,
+        "likes": 13,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 281,
+        "likes": 13,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7716857686167522578": [
@@ -7597,6 +10333,24 @@
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 138,
         "likes": 9,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 147,
+        "likes": 10,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 148,
+        "likes": 10,
         "comments": 2,
         "shares": 1,
         "saves": 0
@@ -7629,6 +10383,24 @@
         "comments": 1,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 169,
+        "likes": 9,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 174,
+        "likes": 9,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7716955752216202529": [
@@ -7647,6 +10419,24 @@
         "views": 241,
         "likes": 29,
         "comments": 7,
+        "shares": 15,
+        "saves": 2
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 246,
+        "likes": 31,
+        "comments": 8,
+        "shares": 15,
+        "saves": 2
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 253,
+        "likes": 33,
+        "comments": 9,
         "shares": 15,
         "saves": 2
       }
@@ -7669,6 +10459,24 @@
         "comments": 0,
         "shares": 0,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 482,
+        "likes": 10,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 486,
+        "likes": 11,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
       }
     ],
     "tiktok:7716920977149529351": [
@@ -7686,6 +10494,24 @@
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 357,
         "likes": 6,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 366,
+        "likes": 6,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 369,
+        "likes": 7,
         "comments": 1,
         "shares": 0,
         "saves": 0
@@ -7709,6 +10535,24 @@
         "comments": 0,
         "shares": 0,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 462,
+        "likes": 8,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 464,
+        "likes": 8,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
       }
     ],
     "tiktok:7717305586827742503": [
@@ -7720,6 +10564,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 212,
+        "likes": 25,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 223,
+        "likes": 29,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7717320453949263125": [
@@ -7727,6 +10589,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 262,
+        "likes": 11,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 268,
+        "likes": 11,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 274,
         "likes": 11,
         "comments": 2,
         "shares": 1,
@@ -7742,6 +10622,24 @@
         "comments": 1,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 220,
+        "likes": 10,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 227,
+        "likes": 12,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7717231684705340690": [
@@ -7751,6 +10649,24 @@
         "views": 111,
         "likes": 8,
         "comments": 0,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 117,
+        "likes": 8,
+        "comments": 0,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 126,
+        "likes": 9,
+        "comments": 1,
         "shares": 2,
         "saves": 0
       }
@@ -7764,6 +10680,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 259,
+        "likes": 13,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 266,
+        "likes": 14,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7717320914995662101": [
@@ -7771,6 +10705,24 @@
         "date": "2026-12-10",
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 204,
+        "likes": 5,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 252,
+        "likes": 5,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 256,
         "likes": 5,
         "comments": 0,
         "shares": 1,
@@ -7786,6 +10738,24 @@
         "comments": 0,
         "shares": 2,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 103,
+        "likes": 7,
+        "comments": 0,
+        "shares": 2,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 117,
+        "likes": 8,
+        "comments": 1,
+        "shares": 2,
+        "saves": 0
       }
     ],
     "tiktok:7717546507334847764": [
@@ -7795,6 +10765,24 @@
         "views": 40,
         "likes": 4,
         "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 248,
+        "likes": 9,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 253,
+        "likes": 11,
+        "comments": 1,
         "shares": 1,
         "saves": 0
       }
@@ -7808,6 +10796,24 @@
         "comments": 0,
         "shares": 0,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 240,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 246,
+        "likes": 9,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
       }
     ],
     "tiktok:7717583395664022805": [
@@ -7819,6 +10825,24 @@
         "comments": 0,
         "shares": 1,
         "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 261,
+        "likes": 11,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 270,
+        "likes": 13,
+        "comments": 2,
+        "shares": 1,
+        "saves": 0
       }
     ],
     "tiktok:7717296189879667976": [
@@ -7827,6 +10851,126 @@
         "measuredAt": "2026-12-10T09:28:49.330Z",
         "views": 154,
         "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 255,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 261,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      }
+    ],
+    "tiktok:7717718748915879201": [
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 221,
+        "likes": 15,
+        "comments": 2,
+        "shares": 1,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 252,
+        "likes": 26,
+        "comments": 6,
+        "shares": 1,
+        "saves": 2
+      }
+    ],
+    "tiktok:7717707995139919125": [
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 230,
+        "likes": 12,
+        "comments": 1,
+        "shares": 2,
+        "saves": 1
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 296,
+        "likes": 17,
+        "comments": 3,
+        "shares": 2,
+        "saves": 2
+      }
+    ],
+    "tiktok:7717618978495024391": [
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 181,
+        "likes": 4,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 224,
+        "likes": 6,
+        "comments": 2,
+        "shares": 0,
+        "saves": 0
+      }
+    ],
+    "tiktok:7717618420367330568": [
+      {
+        "date": "2026-12-11",
+        "measuredAt": "2026-12-11T10:35:08.995Z",
+        "views": 98,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 463,
+        "likes": 6,
+        "comments": 1,
+        "shares": 0,
+        "saves": 0
+      }
+    ],
+    "tiktok:7718082160770518279": [
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 155,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      }
+    ],
+    "tiktok:7718080385652935937": [
+      {
+        "date": "2026-12-12",
+        "measuredAt": "2026-12-12T11:24:00.487Z",
+        "views": 228,
+        "likes": 4,
         "comments": 0,
         "shares": 0,
         "saves": 0

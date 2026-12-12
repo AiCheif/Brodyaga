@@ -1,28 +1,30 @@
 {
   "schemaVersion": 1,
   "song": "Люли",
-  "updatedAt": "2026-12-10T20:48:09.6954082Z",
+  "updatedAt": "2026-12-12T11:45:00.7371357Z",
   "collectionMode": "discovery",
-  "lastDiscoveryAt": "2026-12-10T20:48:09.6954082Z",
+  "lastDiscoveryAt": "2026-12-12T11:45:00.7371357Z",
   "sourceVideoIds": [],
   "discoveredVideoIds": [
     "F4xoCt1ze04",
-    "h1DvzlQaSjY"
+    "h1DvzlQaSjY",
+    "Lr9gtj4068Q",
+    "P-0uA3l_37s"
   ],
   "excludedChannelVideos": [],
   "stats": {
     "inputEntries": 0,
     "sourceUniqueVideos": 0,
-    "previouslyKnownVideos": 2,
+    "previouslyKnownVideos": 4,
     "channelMatches": 0,
-    "uniqueInputVideos": 2,
+    "uniqueInputVideos": 4,
     "unavailableVideos": 0,
     "excludedArtistVideos": 0,
     "excludedChannelVideos": 0,
-    "videoCount": 2,
-    "authorCount": 1,
-    "views": 412,
-    "viewsKnownCount": 2
+    "videoCount": 4,
+    "authorCount": 3,
+    "views": 551,
+    "viewsKnownCount": 4
   },
   "unavailableVideoIds": [],
   "authors": [
@@ -32,9 +34,9 @@
       "url": "https://www.youtube.com/channel/UC0MstVtiKbM1bt4BnOG5Hnw",
       "avatar": "https://yt3.ggpht.com/43m7VDRA4VC1qrDuC99KDMiO49ioBWeQHUYm8FFuj4-3QnQem_oICbsNHUvsfyniDPzu1LMt4Q=s88-c-k-c0x00ffffff-no-rj",
       "videoCount": 2,
-      "views": 412,
+      "views": 451,
       "viewsKnownCount": 2,
-      "likes": 12,
+      "likes": 14,
       "likesKnownCount": 2,
       "bestVideoId": "h1DvzlQaSjY",
       "videoIds": [
@@ -42,6 +44,38 @@
         "F4xoCt1ze04"
       ],
       "rank": 1
+    },
+    {
+      "channelId": "UC-LO8VPdb2ZCENweVguDDHA",
+      "name": "Александр О",
+      "url": "https://www.youtube.com/channel/UC-LO8VPdb2ZCENweVguDDHA",
+      "avatar": "https://yt3.ggpht.com/nrHszFBeGf-FaF_B-vNtva60AHyheYxcX2KsjxHZk09YwkHeQDWBcGYmBmsu5BdXqkQy3ReV5w=s88-c-k-c0x00ffffff-no-rj",
+      "videoCount": 1,
+      "views": 84,
+      "viewsKnownCount": 1,
+      "likes": 9,
+      "likesKnownCount": 1,
+      "bestVideoId": "Lr9gtj4068Q",
+      "videoIds": [
+        "Lr9gtj4068Q"
+      ],
+      "rank": 2
+    },
+    {
+      "channelId": "UCDBymABVm4XkDakCPIE3RjA",
+      "name": "Александр О",
+      "url": "https://www.youtube.com/channel/UCDBymABVm4XkDakCPIE3RjA",
+      "avatar": "https://yt3.ggpht.com/eO2MxcXJSb7C6TXU2I4h7eRCHEEfHqKSBqeIBGQwPAB_fR0jVQY5F3mI8CKx7vzIUDz2Ofrcndg=s88-c-k-c0x00ffffff-no-rj",
+      "videoCount": 1,
+      "views": 16,
+      "viewsKnownCount": 1,
+      "likes": 4,
+      "likesKnownCount": 1,
+      "bestVideoId": "P-0uA3l_37s",
+      "videoIds": [
+        "P-0uA3l_37s"
+      ],
+      "rank": 3
     }
   ],
   "videos": [
@@ -53,7 +87,7 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-05T15:11:10Z",
       "durationSeconds": 25,
-      "observedAt": "2026-12-10T20:48:09.6914087Z",
+      "observedAt": "2026-12-12T11:45:00.7300772Z",
       "views": 95,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/F4xoCt1ze04/hqdefault.jpg"
@@ -66,10 +100,36 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-09T07:12:31Z",
       "durationSeconds": 20,
-      "observedAt": "2026-12-10T20:48:09.6914087Z",
-      "views": 317,
-      "likes": 10,
+      "observedAt": "2026-12-12T11:45:00.7300772Z",
+      "views": 356,
+      "likes": 12,
       "thumbnail": "https://i.ytimg.com/vi/h1DvzlQaSjY/hqdefault.jpg"
+    },
+    {
+      "id": "Lr9gtj4068Q",
+      "url": "https://www.youtube.com/shorts/Lr9gtj4068Q",
+      "title": "Ника Моисеева - Вите надо выйти @nikamoiseeva #никамоисеева #ника #музыка #music #cover #shorts",
+      "channelId": "UC-LO8VPdb2ZCENweVguDDHA",
+      "channelTitle": "Александр О",
+      "publishedAt": "2026-12-11T01:00:10Z",
+      "durationSeconds": 56,
+      "observedAt": "2026-12-12T11:45:00.7300772Z",
+      "views": 84,
+      "likes": 9,
+      "thumbnail": "https://i.ytimg.com/vi/Lr9gtj4068Q/hqdefault.jpg"
+    },
+    {
+      "id": "P-0uA3l_37s",
+      "url": "https://www.youtube.com/shorts/P-0uA3l_37s",
+      "title": "Ника Моисеева - Там где родился @nikamoiseeva #никамоисеева #ника #музыка #music #cover #shorts",
+      "channelId": "UCDBymABVm4XkDakCPIE3RjA",
+      "channelTitle": "Александр О",
+      "publishedAt": "2026-12-12T01:00:01Z",
+      "durationSeconds": 39,
+      "observedAt": "2026-12-12T11:45:00.7300772Z",
+      "views": 16,
+      "likes": 4,
+      "thumbnail": "https://i.ytimg.com/vi/P-0uA3l_37s/hqdefault.jpg"
     }
   ]
 }

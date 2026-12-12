@@ -2,6 +2,32 @@
   "schemaVersion": 1,
   "posts": [
     {
+      "id": "daily-stats-2026-12-12",
+      "type": "statistics",
+      "category": "release",
+      "date": "2026-12-12",
+      "title": "«Окаянная»: 1 день после премьеры!",
+      "views": 137464,
+      "daysToRelease": -1,
+      "paragraphs": [
+        "🍓 Ремиксы на «Окаянную» уже набрали 137 464 просмотров!",
+        "Спасибо за вашу поддержку! ❤️"
+      ]
+    },
+    {
+      "id": "daily-stats-2026-12-11",
+      "type": "statistics",
+      "category": "release",
+      "date": "2026-12-11",
+      "title": "Сегодня премьера «Окаянной»!",
+      "views": 135198,
+      "daysToRelease": 0,
+      "paragraphs": [
+        "🍓 Ремиксы на «Окаянную» уже набрали 135 198 просмотров!",
+        "Спасибо за вашу поддержку! ❤️"
+      ]
+    },
+    {
       "id": "daily-stats-2026-12-10",
       "type": "statistics",
       "category": "release",
