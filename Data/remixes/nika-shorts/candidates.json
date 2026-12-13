@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:46:50.4226591Z",
+  "updatedAt": "2026-12-13T08:45:22.0019687Z",
   "projectId": "nika-shorts",
   "matchTerms": [
     "четыре стены",
@@ -7,6 +7,28 @@
     "saraperchetiamo"
   ],
   "candidates": [
+    {
+      "id": "IWo6CNK9TBk",
+      "url": "https://www.youtube.com/shorts/IWo6CNK9TBk",
+      "title": "Дора - Hot Girls Club. LIVE Нижний Новгород, 4.12.2026 #дора #концерт #live #recommended",
+      "channelId": "UCBDreykTJb20NnfS2ui5ALA",
+      "channelTitle": "Сергей Савин",
+      "publishedAt": "2026-12-11T21:24:22Z",
+      "durationSeconds": 56.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "ORmwfbpBgPs",
+      "url": "https://www.youtube.com/shorts/ORmwfbpBgPs",
+      "title": "11 בדצמבר 2026",
+      "channelId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+      "channelTitle": "michael shtibelman",
+      "publishedAt": "2026-12-11T18:36:57Z",
+      "durationSeconds": 10.0,
+      "evidence": null,
+      "status": "review"
+    },
     {
       "id": "j7louRN3SM0",
       "url": "https://www.youtube.com/shorts/j7louRN3SM0",
@@ -85,28 +107,6 @@
       "status": "review"
     },
     {
-      "id": "IWo6CNK9TBk",
-      "url": "https://www.youtube.com/shorts/IWo6CNK9TBk",
-      "title": "Дора - Hot Girls Club. LIVE Нижний Новгород, 4.12.2026 #дора #концерт #live #recommended",
-      "channelId": "UCBDreykTJb20NnfS2ui5ALA",
-      "channelTitle": "Сергей Савин",
-      "publishedAt": "2026-12-11T21:24:22Z",
-      "durationSeconds": 56.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "ORmwfbpBgPs",
-      "url": "https://www.youtube.com/shorts/ORmwfbpBgPs",
-      "title": "11 בדצמבר 2026",
-      "channelId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
-      "channelTitle": "michael shtibelman",
-      "publishedAt": "2026-12-11T18:36:57Z",
-      "durationSeconds": 10.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
       "id": "bvQ9yjFh1Kw",
       "url": "https://www.youtube.com/shorts/bvQ9yjFh1Kw",
       "title": "🍓🍓🍓🍓🍓",
@@ -114,17 +114,6 @@
       "channelTitle": "julia@21",
       "publishedAt": "2026-12-10T15:21:19Z",
       "durationSeconds": 7.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "sr3GXhnH9eQ",
-      "url": "https://www.youtube.com/shorts/sr3GXhnH9eQ",
-      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
-      "channelId": "UCqCy2cu2RYvnpVDvVZ46oTQ",
-      "channelTitle": "Вероника Е",
-      "publishedAt": "2026-12-12T14:49:33Z",
-      "durationSeconds": 45.0,
       "evidence": null,
       "status": "review"
     },
@@ -224,6 +213,17 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-09T13:45:16Z",
       "durationSeconds": 10.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "sr3GXhnH9eQ",
+      "url": "https://www.youtube.com/shorts/sr3GXhnH9eQ",
+      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCqCy2cu2RYvnpVDvVZ46oTQ",
+      "channelTitle": "Вероника Е",
+      "publishedAt": "2026-12-12T14:49:33Z",
+      "durationSeconds": 45.0,
       "evidence": null,
       "status": "review"
     }
