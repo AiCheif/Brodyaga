@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "song": "Люли",
-  "updatedAt": "2026-12-13T08:44:56.1196540Z",
+  "updatedAt": "2026-12-13T09:46:56.4326970Z",
   "collectionMode": "discovery",
-  "lastDiscoveryAt": "2026-12-13T08:44:56.1196540Z",
+  "lastDiscoveryAt": "2026-12-13T09:46:56.4326970Z",
   "sourceVideoIds": [],
   "discoveredVideoIds": [
     "0xeTiRvPbwg",
@@ -24,7 +24,7 @@
     "excludedChannelVideos": 0,
     "videoCount": 5,
     "authorCount": 4,
-    "views": 627,
+    "views": 628,
     "viewsKnownCount": 5
   },
   "unavailableVideoIds": [],
@@ -84,7 +84,7 @@
       "url": "https://www.youtube.com/channel/UCxqfJ_LUXUhQaKcdCCth4xw",
       "avatar": "https://yt3.ggpht.com/ypASSz8fbPm9aJuau6wXJgSKu7k0PFlP9pvDFGStUdkS_a92Elqoyr2BGBzQLzo8fXjPdgJSoT8=s88-c-k-c0x00ffffff-no-rj",
       "videoCount": 1,
-      "views": 8,
+      "views": 9,
       "viewsKnownCount": 1,
       "likes": 4,
       "likesKnownCount": 1,
@@ -104,8 +104,8 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-13T01:00:36Z",
       "durationSeconds": 39,
-      "observedAt": "2026-12-13T08:44:56.1104859Z",
-      "views": 8,
+      "observedAt": "2026-12-13T09:46:56.4238835Z",
+      "views": 9,
       "likes": 4,
       "thumbnail": "https://i.ytimg.com/vi/0xeTiRvPbwg/hqdefault.jpg"
     },
@@ -117,7 +117,7 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-05T15:11:10Z",
       "durationSeconds": 25,
-      "observedAt": "2026-12-13T08:44:56.1104859Z",
+      "observedAt": "2026-12-13T09:46:56.4238835Z",
       "views": 96,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/F4xoCt1ze04/hqdefault.jpg"
@@ -130,7 +130,7 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-09T07:12:31Z",
       "durationSeconds": 20,
-      "observedAt": "2026-12-13T08:44:56.1104859Z",
+      "observedAt": "2026-12-13T09:46:56.4238835Z",
       "views": 369,
       "likes": 12,
       "thumbnail": "https://i.ytimg.com/vi/h1DvzlQaSjY/hqdefault.jpg"
@@ -143,7 +143,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-11T01:00:10Z",
       "durationSeconds": 56,
-      "observedAt": "2026-12-13T08:44:56.1104859Z",
+      "observedAt": "2026-12-13T09:46:56.4238835Z",
       "views": 98,
       "likes": 11,
       "thumbnail": "https://i.ytimg.com/vi/Lr9gtj4068Q/hqdefault.jpg"
@@ -156,7 +156,7 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-12T01:00:01Z",
       "durationSeconds": 39,
-      "observedAt": "2026-12-13T08:44:56.1104859Z",
+      "observedAt": "2026-12-13T09:46:56.4238835Z",
       "views": 56,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/P-0uA3l_37s/hqdefault.jpg"

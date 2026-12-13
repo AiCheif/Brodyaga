@@ -1,10 +1,65 @@
 {
-  "updatedAt": "2026-12-13T08:44:56.1196540Z",
+  "updatedAt": "2026-12-13T09:46:56.4326970Z",
   "projectId": "lyuli",
   "matchTerms": [
     "Люли"
   ],
   "candidates": [
+    {
+      "id": "DHHIC5Q1fbo",
+      "url": "https://www.youtube.com/shorts/DHHIC5Q1fbo",
+      "title": "@nikamoiseeva  «Карандаши» #shorts #twitch",
+      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
+      "channelTitle": "MSK239",
+      "publishedAt": "2026-12-12T08:20:22Z",
+      "durationSeconds": 60.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "GW8ZguCD388",
+      "url": "https://www.youtube.com/shorts/GW8ZguCD388",
+      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+      "channelTitle": "🍓Никуля Егошева🍓",
+      "publishedAt": "2026-12-12T14:56:18Z",
+      "durationSeconds": 49.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "sr3GXhnH9eQ",
+      "url": "https://www.youtube.com/shorts/sr3GXhnH9eQ",
+      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCqCy2cu2RYvnpVDvVZ46oTQ",
+      "channelTitle": "Вероника Е",
+      "publishedAt": "2026-12-12T14:49:33Z",
+      "durationSeconds": 45.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "7MlskZLcpfk",
+      "url": "https://www.youtube.com/shorts/7MlskZLcpfk",
+      "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCqCy2cu2RYvnpVDvVZ46oTQ",
+      "channelTitle": "Вероника Е",
+      "publishedAt": "2026-12-12T14:45:22Z",
+      "durationSeconds": 10.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "-NvmNVCFWWU",
+      "url": "https://www.youtube.com/shorts/-NvmNVCFWWU",
+      "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+      "channelTitle": "🍓Никуля Егошева🍓",
+      "publishedAt": "2026-12-12T14:36:26Z",
+      "durationSeconds": 10.0,
+      "evidence": null,
+      "status": "review"
+    },
     {
       "id": "IWo6CNK9TBk",
       "url": "https://www.youtube.com/shorts/IWo6CNK9TBk",
@@ -61,50 +116,6 @@
       "status": "review"
     },
     {
-      "id": "GW8ZguCD388",
-      "url": "https://www.youtube.com/shorts/GW8ZguCD388",
-      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
-      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
-      "channelTitle": "🍓Никуля Егошева🍓",
-      "publishedAt": "2026-12-12T14:56:18Z",
-      "durationSeconds": 49.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "7MlskZLcpfk",
-      "url": "https://www.youtube.com/shorts/7MlskZLcpfk",
-      "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
-      "channelId": "UCqCy2cu2RYvnpVDvVZ46oTQ",
-      "channelTitle": "Вероника Е",
-      "publishedAt": "2026-12-12T14:45:22Z",
-      "durationSeconds": 10.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "-NvmNVCFWWU",
-      "url": "https://www.youtube.com/shorts/-NvmNVCFWWU",
-      "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
-      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
-      "channelTitle": "🍓Никуля Егошева🍓",
-      "publishedAt": "2026-12-12T14:36:26Z",
-      "durationSeconds": 10.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "DHHIC5Q1fbo",
-      "url": "https://www.youtube.com/shorts/DHHIC5Q1fbo",
-      "title": "@nikamoiseeva  «Карандаши» #shorts #twitch",
-      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
-      "channelTitle": "MSK239",
-      "publishedAt": "2026-12-12T08:20:22Z",
-      "durationSeconds": 60.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
       "id": "bvQ9yjFh1Kw",
       "url": "https://www.youtube.com/shorts/bvQ9yjFh1Kw",
       "title": "🍓🍓🍓🍓🍓",
@@ -123,6 +134,17 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-12-10T15:06:12Z",
       "durationSeconds": 41.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "10ypb7LqoTw",
+      "url": "https://www.youtube.com/shorts/10ypb7LqoTw",
+      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+      "channelTitle": "🍓Никуля Егошева🍓",
+      "publishedAt": "2026-12-13T09:35:29Z",
+      "durationSeconds": 55.0,
       "evidence": null,
       "status": "review"
     },
@@ -211,17 +233,6 @@
       "channelTitle": "Вероника Е",
       "publishedAt": "2026-12-09T13:45:16Z",
       "durationSeconds": 10.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "sr3GXhnH9eQ",
-      "url": "https://www.youtube.com/shorts/sr3GXhnH9eQ",
-      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
-      "channelId": "UCqCy2cu2RYvnpVDvVZ46oTQ",
-      "channelTitle": "Вероника Е",
-      "publishedAt": "2026-12-12T14:49:33Z",
-      "durationSeconds": 45.0,
       "evidence": null,
       "status": "review"
     }
