@@ -1,14 +1,16 @@
 {
   "schemaVersion": 1,
   "song": "Люли",
-  "updatedAt": "2026-12-13T09:46:56.4326970Z",
+  "updatedAt": "2026-12-15T06:44:49.5950810Z",
   "collectionMode": "discovery",
-  "lastDiscoveryAt": "2026-12-13T09:46:56.4326970Z",
+  "lastDiscoveryAt": "2026-12-15T06:44:49.5950810Z",
   "sourceVideoIds": [],
   "discoveredVideoIds": [
+    "-36H6VzP0r0",
     "0xeTiRvPbwg",
     "F4xoCt1ze04",
     "h1DvzlQaSjY",
+    "kOzASuf24r4",
     "Lr9gtj4068Q",
     "P-0uA3l_37s"
   ],
@@ -16,19 +18,36 @@
   "stats": {
     "inputEntries": 0,
     "sourceUniqueVideos": 0,
-    "previouslyKnownVideos": 5,
+    "previouslyKnownVideos": 7,
     "channelMatches": 0,
-    "uniqueInputVideos": 5,
+    "uniqueInputVideos": 7,
     "unavailableVideos": 0,
     "excludedArtistVideos": 0,
     "excludedChannelVideos": 0,
-    "videoCount": 5,
+    "videoCount": 7,
     "authorCount": 4,
-    "views": 628,
-    "viewsKnownCount": 5
+    "views": 1755,
+    "viewsKnownCount": 7
   },
   "unavailableVideoIds": [],
   "authors": [
+    {
+      "channelId": "UC-LO8VPdb2ZCENweVguDDHA",
+      "name": "Александр О",
+      "url": "https://www.youtube.com/channel/UC-LO8VPdb2ZCENweVguDDHA",
+      "avatar": "https://yt3.ggpht.com/nrHszFBeGf-FaF_B-vNtva60AHyheYxcX2KsjxHZk09YwkHeQDWBcGYmBmsu5BdXqkQy3ReV5w=s88-c-k-c0x00ffffff-no-rj",
+      "videoCount": 2,
+      "views": 1155,
+      "viewsKnownCount": 2,
+      "likes": 38,
+      "likesKnownCount": 2,
+      "bestVideoId": "-36H6VzP0r0",
+      "videoIds": [
+        "-36H6VzP0r0",
+        "Lr9gtj4068Q"
+      ],
+      "rank": 1
+    },
     {
       "channelId": "UC0MstVtiKbM1bt4BnOG5Hnw",
       "name": "Максим Авдошин",
@@ -44,22 +63,6 @@
         "h1DvzlQaSjY",
         "F4xoCt1ze04"
       ],
-      "rank": 1
-    },
-    {
-      "channelId": "UC-LO8VPdb2ZCENweVguDDHA",
-      "name": "Александр О",
-      "url": "https://www.youtube.com/channel/UC-LO8VPdb2ZCENweVguDDHA",
-      "avatar": "https://yt3.ggpht.com/nrHszFBeGf-FaF_B-vNtva60AHyheYxcX2KsjxHZk09YwkHeQDWBcGYmBmsu5BdXqkQy3ReV5w=s88-c-k-c0x00ffffff-no-rj",
-      "videoCount": 1,
-      "views": 98,
-      "viewsKnownCount": 1,
-      "likes": 11,
-      "likesKnownCount": 1,
-      "bestVideoId": "Lr9gtj4068Q",
-      "videoIds": [
-        "Lr9gtj4068Q"
-      ],
       "rank": 2
     },
     {
@@ -67,14 +70,15 @@
       "name": "Александр О",
       "url": "https://www.youtube.com/channel/UCDBymABVm4XkDakCPIE3RjA",
       "avatar": "https://yt3.ggpht.com/eO2MxcXJSb7C6TXU2I4h7eRCHEEfHqKSBqeIBGQwPAB_fR0jVQY5F3mI8CKx7vzIUDz2Ofrcndg=s88-c-k-c0x00ffffff-no-rj",
-      "videoCount": 1,
-      "views": 56,
-      "viewsKnownCount": 1,
-      "likes": 6,
-      "likesKnownCount": 1,
+      "videoCount": 2,
+      "views": 93,
+      "viewsKnownCount": 2,
+      "likes": 8,
+      "likesKnownCount": 2,
       "bestVideoId": "P-0uA3l_37s",
       "videoIds": [
-        "P-0uA3l_37s"
+        "P-0uA3l_37s",
+        "kOzASuf24r4"
       ],
       "rank": 3
     },
@@ -84,9 +88,9 @@
       "url": "https://www.youtube.com/channel/UCxqfJ_LUXUhQaKcdCCth4xw",
       "avatar": "https://yt3.ggpht.com/ypASSz8fbPm9aJuau6wXJgSKu7k0PFlP9pvDFGStUdkS_a92Elqoyr2BGBzQLzo8fXjPdgJSoT8=s88-c-k-c0x00ffffff-no-rj",
       "videoCount": 1,
-      "views": 9,
+      "views": 42,
       "viewsKnownCount": 1,
-      "likes": 4,
+      "likes": 10,
       "likesKnownCount": 1,
       "bestVideoId": "0xeTiRvPbwg",
       "videoIds": [
@@ -97,6 +101,19 @@
   ],
   "videos": [
     {
+      "id": "-36H6VzP0r0",
+      "url": "https://www.youtube.com/shorts/-36H6VzP0r0",
+      "title": "Ника Моисеева - Улыбайся @nikamoiseeva  #никамоисеева #ника #музыка #music #cover #shorts #песни",
+      "channelId": "UC-LO8VPdb2ZCENweVguDDHA",
+      "channelTitle": "Александр О",
+      "publishedAt": "2026-12-14T01:00:18Z",
+      "durationSeconds": 30,
+      "observedAt": "2026-12-15T06:44:49.5905330Z",
+      "views": 1027,
+      "likes": 19,
+      "thumbnail": "https://i.ytimg.com/vi/-36H6VzP0r0/hqdefault.jpg"
+    },
+    {
       "id": "0xeTiRvPbwg",
       "url": "https://www.youtube.com/shorts/0xeTiRvPbwg",
       "title": "Ника Моисеева - По пьяни @nikamoiseeva #никамоисеева #ника #музыка #music #cover #shorts #песни",
@@ -104,9 +121,9 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-13T01:00:36Z",
       "durationSeconds": 39,
-      "observedAt": "2026-12-13T09:46:56.4238835Z",
-      "views": 9,
-      "likes": 4,
+      "observedAt": "2026-12-15T06:44:49.5905330Z",
+      "views": 42,
+      "likes": 10,
       "thumbnail": "https://i.ytimg.com/vi/0xeTiRvPbwg/hqdefault.jpg"
     },
     {
@@ -117,7 +134,7 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-05T15:11:10Z",
       "durationSeconds": 25,
-      "observedAt": "2026-12-13T09:46:56.4238835Z",
+      "observedAt": "2026-12-15T06:44:49.5905330Z",
       "views": 96,
       "likes": 2,
       "thumbnail": "https://i.ytimg.com/vi/F4xoCt1ze04/hqdefault.jpg"
@@ -130,10 +147,23 @@
       "channelTitle": "Максим Авдошин",
       "publishedAt": "2026-12-09T07:12:31Z",
       "durationSeconds": 20,
-      "observedAt": "2026-12-13T09:46:56.4238835Z",
+      "observedAt": "2026-12-15T06:44:49.5905330Z",
       "views": 369,
       "likes": 12,
       "thumbnail": "https://i.ytimg.com/vi/h1DvzlQaSjY/hqdefault.jpg"
+    },
+    {
+      "id": "kOzASuf24r4",
+      "url": "https://www.youtube.com/shorts/kOzASuf24r4",
+      "title": "Ника Моисеева - Малиновый звон @nikamoiseeva #никамоисеева #ника #музыка #music #cover #shorts",
+      "channelId": "UCDBymABVm4XkDakCPIE3RjA",
+      "channelTitle": "Александр О",
+      "publishedAt": "2026-12-15T01:00:27Z",
+      "durationSeconds": 34,
+      "observedAt": "2026-12-15T06:44:49.5905330Z",
+      "views": 17,
+      "likes": 2,
+      "thumbnail": "https://i.ytimg.com/vi/kOzASuf24r4/hqdefault.jpg"
     },
     {
       "id": "Lr9gtj4068Q",
@@ -143,9 +173,9 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-11T01:00:10Z",
       "durationSeconds": 56,
-      "observedAt": "2026-12-13T09:46:56.4238835Z",
-      "views": 98,
-      "likes": 11,
+      "observedAt": "2026-12-15T06:44:49.5905330Z",
+      "views": 128,
+      "likes": 19,
       "thumbnail": "https://i.ytimg.com/vi/Lr9gtj4068Q/hqdefault.jpg"
     },
     {
@@ -156,8 +186,8 @@
       "channelTitle": "Александр О",
       "publishedAt": "2026-12-12T01:00:01Z",
       "durationSeconds": 39,
-      "observedAt": "2026-12-13T09:46:56.4238835Z",
-      "views": 56,
+      "observedAt": "2026-12-15T06:44:49.5905330Z",
+      "views": 76,
       "likes": 6,
       "thumbnail": "https://i.ytimg.com/vi/P-0uA3l_37s/hqdefault.jpg"
     }
