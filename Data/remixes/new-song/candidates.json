@@ -1,10 +1,153 @@
 {
-  "updatedAt": "2026-12-19T02:45:18.2398422Z",
+  "updatedAt": "2026-12-22T14:43:40.7255796Z",
   "projectId": "new-song",
   "matchTerms": [
     "Окаянная"
   ],
   "candidates": [
+    {
+      "id": "WL0abAaze-k",
+      "url": "https://www.youtube.com/shorts/WL0abAaze-k",
+      "title": "А вы знали, о чём поётся в этой песне? #переводпесни #ностальгия #музыка #mammamaria #ricchiepoveri",
+      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
+      "channelTitle": "MSK239",
+      "publishedAt": "2026-12-22T14:17:24Z",
+      "durationSeconds": 54.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "H0jlAvgg6n8",
+      "url": "https://www.youtube.com/shorts/H0jlAvgg6n8",
+      "title": "А вы знали, о чём поётся в этой песне? #переводпесни #ностальгия #музыка #mammamaria #ricchiepoveri",
+      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
+      "channelTitle": "MSK239",
+      "publishedAt": "2026-12-22T07:25:20Z",
+      "durationSeconds": 54.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "64pq5NYYPK0",
+      "url": "https://www.youtube.com/shorts/64pq5NYYPK0",
+      "title": "21 בדצמבר 2026",
+      "channelId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+      "channelTitle": "michael shtibelman",
+      "publishedAt": "2026-12-21T17:09:43Z",
+      "durationSeconds": 15.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "oMD4gdO7Rlo",
+      "url": "https://www.youtube.com/shorts/oMD4gdO7Rlo",
+      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+      "channelTitle": "🍓Никуля Егошева🍓",
+      "publishedAt": "2026-12-21T15:08:31Z",
+      "durationSeconds": 54.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "MPM0cD2tTdc",
+      "url": "https://www.youtube.com/shorts/MPM0cD2tTdc",
+      "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+      "channelTitle": "🍓Никуля Егошева🍓",
+      "publishedAt": "2026-12-21T15:01:20Z",
+      "durationSeconds": 26.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "CSX9z6J2MJY",
+      "url": "https://www.youtube.com/shorts/CSX9z6J2MJY",
+      "title": "@nikamoiseeva #певица #песни #ника #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCqCy2cu2RYvnpVDvVZ46oTQ",
+      "channelTitle": "Вероника Е",
+      "publishedAt": "2026-12-20T14:22:32Z",
+      "durationSeconds": 48.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "qs3OszFpUOM",
+      "url": "https://www.youtube.com/shorts/qs3OszFpUOM",
+      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+      "channelTitle": "🍓Никуля Егошева🍓",
+      "publishedAt": "2026-12-20T14:12:40Z",
+      "durationSeconds": 33.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "8uKiE1ch5lo",
+      "url": "https://www.youtube.com/shorts/8uKiE1ch5lo",
+      "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+      "channelTitle": "🍓Никуля Егошева🍓",
+      "publishedAt": "2026-12-20T14:10:03Z",
+      "durationSeconds": 33.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "rEuLxho1OWs",
+      "url": "https://www.youtube.com/shorts/rEuLxho1OWs",
+      "title": "@nikamoiseeva #певица #песни #ласточка  #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+      "channelTitle": "🍓Никуля Егошева🍓",
+      "publishedAt": "2026-12-20T02:33:48Z",
+      "durationSeconds": 26.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "QwSKIWtoOXw",
+      "url": "https://www.youtube.com/shorts/QwSKIWtoOXw",
+      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+      "channelTitle": "🍓Никуля Егошева🍓",
+      "publishedAt": "2026-12-19T15:42:25Z",
+      "durationSeconds": 51.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "ZmBPNg0UhU8",
+      "url": "https://www.youtube.com/shorts/ZmBPNg0UhU8",
+      "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+      "channelTitle": "🍓Никуля Егошева🍓",
+      "publishedAt": "2026-12-19T15:29:09Z",
+      "durationSeconds": 10.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "vD9FAEVeKa8",
+      "url": "https://www.youtube.com/shorts/vD9FAEVeKa8",
+      "title": "Знаешь ли ты - МакSим | Кавер: Ника Моисеева",
+      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
+      "channelTitle": "MSK239",
+      "publishedAt": "2026-12-19T11:28:58Z",
+      "durationSeconds": 61.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "0-j3rvBdG3U",
+      "url": "https://www.youtube.com/shorts/0-j3rvBdG3U",
+      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+      "channelTitle": "🍓Никуля Егошева🍓",
+      "publishedAt": "2026-12-18T13:22:59Z",
+      "durationSeconds": 49.0,
+      "evidence": null,
+      "status": "review"
+    },
     {
       "id": "IX0Md3dLdDo",
       "url": "https://www.youtube.com/shorts/IX0Md3dLdDo",
@@ -171,17 +314,6 @@
       "status": "review"
     },
     {
-      "id": "RWjvLa-PB4w",
-      "url": "https://www.youtube.com/shorts/RWjvLa-PB4w",
-      "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
-      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
-      "channelTitle": "🍓Никуля Егошева🍓",
-      "publishedAt": "2026-12-14T15:23:42Z",
-      "durationSeconds": 10.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
       "id": "ZplrBkFxDZw",
       "url": "https://www.youtube.com/shorts/ZplrBkFxDZw",
       "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
@@ -233,17 +365,6 @@
       "channelTitle": "🍓Никуля Егошева🍓",
       "publishedAt": "2026-12-13T15:01:30Z",
       "durationSeconds": 32.0,
-      "evidence": null,
-      "status": "review"
-    },
-    {
-      "id": "0-j3rvBdG3U",
-      "url": "https://www.youtube.com/shorts/0-j3rvBdG3U",
-      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
-      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
-      "channelTitle": "🍓Никуля Егошева🍓",
-      "publishedAt": "2026-12-18T13:22:59Z",
-      "durationSeconds": 49.0,
       "evidence": null,
       "status": "review"
     },
