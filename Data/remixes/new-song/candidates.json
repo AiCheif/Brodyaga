@@ -1,10 +1,21 @@
 {
-  "updatedAt": "2026-12-23T06:43:24.2962727Z",
+  "updatedAt": "2026-12-23T07:43:33.8905896Z",
   "projectId": "new-song",
   "matchTerms": [
     "Окаянная"
   ],
   "candidates": [
+    {
+      "id": "2jLtAR2yVwY",
+      "url": "https://www.youtube.com/shorts/2jLtAR2yVwY",
+      "title": "А вы знали, о чём поётся в этой песне? #переводпесни #ностальгия #музыка #mammamaria #ricchiepoveri",
+      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
+      "channelTitle": "MSK239",
+      "publishedAt": "2026-12-23T07:10:39Z",
+      "durationSeconds": 54.0,
+      "evidence": null,
+      "status": "review"
+    },
     {
       "id": "M_X9ST2MZug",
       "url": "https://www.youtube.com/shorts/M_X9ST2MZug",
