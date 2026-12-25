@@ -1,10 +1,120 @@
 {
-  "updatedAt": "2026-12-23T20:42:28.4981843Z",
+  "updatedAt": "2026-12-25T14:42:29.7951775Z",
   "projectId": "new-song",
   "matchTerms": [
     "Окаянная"
   ],
   "candidates": [
+    {
+      "id": "ETmboHEIseY",
+      "url": "https://www.youtube.com/shorts/ETmboHEIseY",
+      "title": "Ника Моисеева - Неси меня река @nikamoiseeva #никамоисеева #ника #музыка #авторскаяпесня #music",
+      "channelId": "UCDBymABVm4XkDakCPIE3RjA",
+      "channelTitle": "Александр О",
+      "publishedAt": "2026-12-25T01:00:34Z",
+      "durationSeconds": 28.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "y_INBXsvDjk",
+      "url": "https://www.youtube.com/shorts/y_INBXsvDjk",
+      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+      "channelTitle": "🍓Никуля Егошева🍓",
+      "publishedAt": "2026-12-24T20:11:54Z",
+      "durationSeconds": 38.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "WaAp5iyGTWI",
+      "url": "https://www.youtube.com/shorts/WaAp5iyGTWI",
+      "title": "Ника Моисеева @nikamoiseeva #никамоисеева #ника #музыка #кавер #music #cover #shorts #песни",
+      "channelId": "UCDBymABVm4XkDakCPIE3RjA",
+      "channelTitle": "Александр О",
+      "publishedAt": "2026-12-24T17:11:46Z",
+      "durationSeconds": 38.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "pv_Hcih8uOI",
+      "url": "https://www.youtube.com/shorts/pv_Hcih8uOI",
+      "title": "@nikamoiseeva #никамоисеева #cover #franksinatra",
+      "channelId": "UCuaQlv1Zv9iXaKcp1VBH7Bg",
+      "channelTitle": "michael shtibelman",
+      "publishedAt": "2026-12-24T17:11:36Z",
+      "durationSeconds": 38.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "oC0v_gIIwEw",
+      "url": "https://www.youtube.com/shorts/oC0v_gIIwEw",
+      "title": "А вы знали, о чём поётся в этой легенде? #переводпесни #музыка #music #letitsnow #franksinatra #рек",
+      "channelId": "UClRIVrM8SwxakMMWQ_rEvdA",
+      "channelTitle": "MSK239",
+      "publishedAt": "2026-12-24T17:08:36Z",
+      "durationSeconds": 38.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "VdhIyxzQ72M",
+      "url": "https://www.youtube.com/shorts/VdhIyxzQ72M",
+      "title": "@nikamoiseeva #певица #песни #кавер #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+      "channelTitle": "🍓Никуля Егошева🍓",
+      "publishedAt": "2026-12-24T14:31:20Z",
+      "durationSeconds": 46.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "hFuvBCviWwE",
+      "url": "https://www.youtube.com/shorts/hFuvBCviWwE",
+      "title": "@nikamoiseeva #певица #песни #авторская #music #love #shorts #top #hit #youtubeshorts #trending",
+      "channelId": "UCHSGOVGVfRvOczx11qzZ5Tw",
+      "channelTitle": "🍓Никуля Егошева🍓",
+      "publishedAt": "2026-12-24T13:46:34Z",
+      "durationSeconds": 25.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "5jFXicuc3PQ",
+      "url": "https://www.youtube.com/shorts/5jFXicuc3PQ",
+      "title": "\"Всё впереди\" Стихи Елены Березенковой #еленаберезенкова  #стихи #видео  #ии @nikamoiseeva",
+      "channelId": "UCN1t5vaSbOIPHtgJzcqxt6A",
+      "channelTitle": "Елена Березенкова",
+      "publishedAt": "2026-12-24T12:25:44Z",
+      "durationSeconds": 161.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "n6gXAmnthFM",
+      "url": "https://www.youtube.com/shorts/n6gXAmnthFM",
+      "title": "Ельза ин Кёниграйх #funny",
+      "channelId": "UCDp2RtgtLpnxcDkdFQ9GmiQ",
+      "channelTitle": "Nikolai Solo",
+      "publishedAt": "2026-12-24T10:02:11Z",
+      "durationSeconds": 16.0,
+      "evidence": null,
+      "status": "review"
+    },
+    {
+      "id": "4Hh3Oohy2HU",
+      "url": "https://www.youtube.com/shorts/4Hh3Oohy2HU",
+      "title": "Великий обман",
+      "channelId": "UCDp2RtgtLpnxcDkdFQ9GmiQ",
+      "channelTitle": "Nikolai Solo",
+      "publishedAt": "2026-12-24T04:47:29Z",
+      "durationSeconds": 131.0,
+      "evidence": null,
+      "status": "review"
+    },
     {
       "id": "M3vY3P508Tk",
       "url": "https://www.youtube.com/shorts/M3vY3P508Tk",
